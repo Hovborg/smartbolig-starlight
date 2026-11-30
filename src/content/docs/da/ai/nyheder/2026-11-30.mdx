@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 30. november 2026: openclaw 2026.12.1-beta.1"
+description: "Dagens AI-overblik har openclaw 2026.12.1-beta.1 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-11-30
+lastUpdated: 2026-11-30
+heroImage:
+  src: "/images/ai-news/2026-11-30.jpg"
+  alt: "Redaktionel illustration om openclaw 2026.12.1-beta.1"
+  caption: "Redaktionel illustration om openclaw 2026.12.1-beta.1"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.1-beta.1"
+  storyFingerprint: "c999fdf2a395c83394cd082f0b463fae236ffcd95d94d784291636934e17b058"
+  issueFingerprint: "216e61e5aabc6981126d3dea9027452d244a8243e54bba05fdfa28004b6dc101"
+  sourceSetFingerprint: "daabbc231e321e11030b6013db06bc267384422a77359cbf3aaf018a2bb6f7a2"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.1"
+    - "https://mistral.ai/news/mistral-multimodal-embed"
+    - "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
+    - "https://openai.com/business/customer-stories/intentful-dots"
+sidebar:
+  label: "30. november 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="216e61e5aabc6981126d3dea9027452d244a8243e54bba05fdfa28004b6dc101">Af SmartBolig.net Redaktionen · <time datetime="2026-11-30">30. november 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">Mistral har udgivet Mistral Multimodal Embed, en open-weight-model med 1,2B parametre, der embedder billeder, videoer og flersproget tekst i ét fælles embedding-rum. Google introducerer en indstilling til Search Services History, som lader folk beholde historikken slået til og samtidig fravælge, at fremtidig aktivitet i Search-tjenester bruges til at træne generative AI-modeller. Udgivelsen openclaw 2026.12.1-beta.1 ændrer Git-installationer og pakkeopdateringer, og Intentfuls CEO bruger en dot ved navn Aria, bygget på ChatGPT, til at undersøge websites og udarbejde tilbud.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenClaw releases: openclaw 2026.12.1-beta.1
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 28. nov. 2026. Udgivelsen 2026.12.1-beta.1 ændrer Git-installationer til at bruge forberedte udgivelser og en resident launcher og lader pakkeopdateringer forberede uden at stoppe den Gateway, der betjener. Den tilføjer genbrug af prompt-cachen under komprimering, hvor automatisk komprimering starter ved 85% af kontekstvinduet, samt deling af en agent fra dens menu, forhåndsvisning af en Template uden at udfolde filer i chatten og Session Share over udgående WSS.
+
+> Kort kildeuddrag: 2026.12.1-beta.1 Highlights Updates: Git installations use prepared releases and a resident launcher, while package updates prepare without stopping the serving…
+
+**Hvorfor det er relevant:** Kilden siger, at Lean Gateways deler kerne-worker-kode i én host og tillader worker-vækst inden for et hukommelsesbudget for at reducere hukommelsespres på små maskiner. Den siger også, at pakkeopdateringer forberedes uden at stoppe den Gateway, der betjener.
+
+**Sådan verificerer du det:** Sammenlign den installerede version med 2026.12.1-beta.1, og læs udgivelsesnoterne for de angivne issue-numre, herunder #203194 og #203497.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet og angiver ikke en dato for en stabil udgivelse, regional tilgængelighed, pris eller om disse ændringer gælder for alle installationer. Den angiver heller ikke størrelsen på hukommelsesbudgettet.
+
+Kilde: [openclaw 2026.12.1-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.1)
+
+### 2. Mistral AI News: Introducing Mistral Multimodal Embed
+
+**Hvad ændrede sig:** Mistral AI News offentliggjorde opdateringen 30. nov. 2026. Mistral har udgivet Mistral Multimodal Embed, også kaldet Clipstral, en open-weight-model med 1.2B parametre, der embedder billeder, videoer og flersproget tekst i ét fælles embedding-rum. Vægtene og inferenskoden ligger på Hugging Face under Apache 2.0-licensen.
+
+> Kort kildeuddrag: Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment. Research Introducing…
+
+**Hvorfor det er relevant:** Kilden siger, at et fælles embedding-rum gør store mediesamlinger søgbare, og at søgning, klassificering og deduplikering reduceres til et hurtigt nearest-neighbour-opslag. Den nævner søgning, klassificering og kuratering af datasæt som de tilsigtede anvendelser.
+
+**Sådan verificerer du det:** Slå modellen op på Hugging Face, og bekræft, at vægtene og inferenskoden er udgivet der under Apache 2.0-licensen, og at den tekniske rapport findes sammen med dem.
+
+**Usikkerhed:** Teksten er afkortet og siger ikke, om Mistral tilbyder en hostet API eller tjeneste, hvad den i så fald ville koste, eller i hvilke regioner den ville være tilgængelig.
+
+Kilde: [Introducing Mistral Multimodal Embed](https://mistral.ai/news/mistral-multimodal-embed)
+
+### 3. Google AI Blog: We're rolling out a new model training control for Search Services History.
+
+**Hvad ændrede sig:** Google AI Blog offentliggjorde opdateringen 30. nov. 2026. Google introducerer en ny indstilling til Search Services History, som lader dig beholde historikken slået til og fravælge, at din fremtidige aktivitet i Search-tjenester, herunder Google Search, Maps og Shopping, bruges til at træne generative AI-modeller.
+
+> Kort kildeuddrag: Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search,…
+
+**Hvorfor det er relevant:** Kilden siger, at indstillingen giver mere granulær kontrol over dine data, så du kan beholde Search Services History slået til og samtidig fravælge, at fremtidig aktivitet i Search-tjenester bruges til træning af generative AI-modeller.
+
+**Sådan verificerer du det:** Åbn din Search Services History-side, og kontrollér, om den nye modeltræningskontrol er tilgængelig, og hvad den er indstillet til.
+
+**Usikkerhed:** Teksten angiver ikke præcise udrulningsdatoer eller rækkefølgen af lande, og den beskriver ikke grænser for indstillingen.
+
+Kilde: [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls)
+
+### 4. OpenAI News: How Intentful uses dots to make more time for growth
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 24. nov. 2026. Marina Petrova, CEO og medstifter af Intentful, bruger en dot ved navn Aria, bygget på ChatGPT, til at undersøge websites og udarbejde tilbud. Ifølge kilden gennemgik Aria omkring 300 website-sitemaps, hentede priser fra tidligere aftaler via ChatGPT-plugins, herunder HubSpot-data, og hjalp med at lave et tilbud på én side på timer i stedet for dage. Aria tjekker også Gmail og Slack for beskeder, der kræver hendes opmærksomhed, og kan åbne og tildele opgaver i Asana.
+
+> Kort kildeuddrag: Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues. November 24, 2026…
+
+**Hvorfor det er relevant:** Kilden fremstiller det som sparet tid for en lille virksomhedsstifter: mindre research, filjagt og formatering af præsentationer og mere plads til strategisk arbejde. Marina Petrova siger, at hun selv vælger, hvilke oplysninger Aria må tilgå, og altid selv gennemgår udgående e-mail.
+
+**Sådan verificerer du det:** Kilden nævner ChatGPT-plugins til Gmail, Slack, HubSpot, Asana og Google Drive. Tjek, hvilke af dem din egen ChatGPT-opsætning har forbundet, før du forventer samme arbejdsgang.
+
+**Usikkerhed:** Teksten siger ikke, hvad en dot koster, hvilke planer eller regioner den er tilgængelig i, eller om en anden bruger kan sætte de samme plugins og skabeloner op. Siden er afkortet.
+
+Kilde: [How Intentful uses dots to make more time for growth](https://openai.com/business/customer-stories/intentful-dots)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.1-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.1) | 28. nov. 2026 |
+| Mistral AI News | [Introducing Mistral Multimodal Embed](https://mistral.ai/news/mistral-multimodal-embed) | 30. nov. 2026 |
+| Google AI Blog | [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls) | 30. nov. 2026 |
+| OpenAI News | [How Intentful uses dots to make more time for growth](https://openai.com/business/customer-stories/intentful-dots) | 24. nov. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
