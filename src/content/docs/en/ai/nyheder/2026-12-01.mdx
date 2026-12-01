@@ -1,0 +1,113 @@
+---
+title: "AI News, 1 December 2026: openclaw 2026.12.1-beta.2"
+description: "Today's AI brief leads with openclaw 2026.12.1-beta.2 and draws on 4 official sources."
+date: 2026-12-01
+lastUpdated: 2026-12-01
+heroImage:
+  src: "/images/ai-news/2026-12-01.jpg"
+  alt: "Editorial illustration about openclaw 2026.12.1-beta.2"
+  caption: "Editorial illustration about openclaw 2026.12.1-beta.2"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.1-beta.2"
+  storyFingerprint: "654484970bb84be7a31bab440d2d6803df850723c176b8bf9513c412f240cef3"
+  issueFingerprint: "1313cf6c639458539895c185377409b05c1f2811fc531a3350048112db1e3120"
+  sourceSetFingerprint: "923e08385e6520b2276ab4a0e6500979611f29d0e2aebe08aae7b70f61fa9f99"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+    - "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan"
+    - "https://openai.com/business/customer-stories/netomi-2026"
+sidebar:
+  label: "1 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="1313cf6c639458539895c185377409b05c1f2811fc531a3350048112db1e3120">By SmartBolig.net Editorial · <time datetime="2026-12-01">1 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">Google's Antigravity team has rolled out Gemini 4 Neon, Hydrogen and Carbon in Antigravity, along with Orchestrator, /swarm and Remote Agents across the desktop app, CLI and IDE extensions. OpenClaw 2026.12.1-beta.2 tightens email triggers so the authenticated sender mailbox must match the allowlisted address, and Claude Code v2.1.333 adds REVIEW.md support to /code-review. Netomi has built an Agentic Digital Experience Studio on OpenAI models for global enterprises.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. OpenClaw releases: openclaw 2026.12.1-beta.2
+
+**What changed:** OpenClaw releases published the update on 29 Nov 2026. OpenClaw 2026.12.1-beta.2 changes email triggers so the authenticated sender mailbox must match the allowlisted address. It recovers the end of oversized tool results, compacts long chats again, and keeps existing automation command approvals through upgrades. Baseline setup no longer writes workspace starter files or initializes Git, and one-shot runs skip the bootstrap ritual.
+
+> Short source excerpt: 2026.12.1-beta.2 Highlights Email triggers now require the authenticated sender mailbox to match the allowlisted address. &#40; #206758 &#41; Thanks @<wbr/>daniel-lxs…
+
+**Why it matters:** For users of email triggers, the change narrows which senders can start an automation: the authenticated mailbox must be on the allowlist. For setup, scripts that edited workspace starter files immediately after baseline setup should provide their own files; the first persistent conversation preserves existing files.
+
+**How to verify it:** Check that the installed version is 2026.12.1-beta.2 before expecting the listed changes.
+
+**Uncertainty:** The text does not state general availability, pricing, or which platforms the release supports. It also does not say whether every fix applies to all providers.
+
+Source: [openclaw 2026.12.1-beta.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2)
+
+### 2. Claude Code releases: v2.1.333
+
+**What changed:** Claude Code releases published the update on 30 Nov 2026. Claude Code v2.1.333 adds REVIEW.md support to /code-review, so local reviews follow the root REVIEW.md on the repository's default branch. Claude can now stop one running agent of a workflow while the others continue. The gateway's 429 for a reached spend limit now carries error.details.error&#95;code: spend&#95;limit&#95;reached, and CLAUDE&#95;CODE&#95;DISABLE&#95;POWERSHELL&#95;PARSER&#95;OVERLAP=1 stops a slow PowerShell parser before its retry starts. /plugin gains a Built-in tab.
+
+> Short source excerpt: What's changed Added REVIEW.md support to /code-review : local reviews now follow the root REVIEW.md on your repository's default branch…
+
+**Why it matters:** Mods get new calls such as $.session.load, $.fs.remove and $.http.stream, and a Built-in tab in /plugin lists built-in plugins by group. The gateway 429 for a reached spend limit now names spend&#95;limit&#95;reached, and a self-hosted runner shows a one-time notice when a subagent is resumed by a new process.
+
+**How to verify it:** Check that the installed version is v2.1.333, then open /plugin and look for the Built-in tab, which the notes say lists built-in plugins by group with plain names.
+
+**Uncertainty:** The provided text is cut off mid-sentence, so the rest of the v2.1.333 changes are not visible here. It is also left open when the changes roll out and which plans the gateway spend-limit error code applies to.
+
+Source: [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
+
+### 3. Google AI Blog: How agents are reshaping software engineering
+
+**What changed:** Google AI Blog published the update on 30 Nov 2026. Google Antigravity's team rolled out Gemini 4 Neon, Hydrogen and Carbon in Antigravity, plus the agentic features Orchestrator, /swarm and Remote Agents, across the desktop app, CLI and IDE extensions. Orchestrator switches between Carbon and Hydrogen inside a single task. On Terminal-Bench 4.0, Orchestrator reaches near-Carbon success rates while finishing tasks 19% faster and using 24% less quota.
+
+> Short source excerpt: Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering. How agents are…
+
+**Why it matters:** The features target software engineers working in Google Antigravity. Remote Agents run independently in cloud virtual machines, so you can start a refactor or feature build, check progress asynchronously from a browser and return to passed tests and a pull request.
+
+**How to verify it:** Open the Antigravity desktop app, the CLI or an IDE extension and check whether Orchestrator, /swarm and Remote Agents are available, and which of the Gemini 4 models Neon, Hydrogen and Carbon you can select.
+
+**Uncertainty:** The text does not say in which regions or plans the features are available, whether they are preview or generally available, what they cost, or what limits /swarm and Remote Agents have. The page text is also truncated.
+
+Source: [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan)
+
+### 4. OpenAI News: Netomi unlocks the agentic web for the enterprise
+
+**What changed:** OpenAI News published the update on 30 Nov 2026. Netomi built an Agentic Digital Experience Studio using OpenAI models for global enterprises. The source names three technical breakthroughs: stream-based agentic systems, graph-structured digital world models and primed reasoning. It ingests signals from customer data, in-session behavior and real-world conditions, and includes Cortex for natural-language requests and an Experience Simulator for pre-deployment tests.
+
+> Short source excerpt: Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.…
+
+**Why it matters:** For global enterprises, the source says ADX Studio lets teams run the entire digital presence as one intelligent system that adapts to each customer under the brand’s direction. Cortex supports natural-language requests, and the Experience Simulator tests changes before deployment.
+
+**How to verify it:** Ask Netomi whether a proposed deployment includes the three named breakthroughs, Cortex and the Experience Simulator, and whether it uses OpenAI models as the source states.
+
+**Uncertainty:** The provided text is truncated and does not state pricing, general availability, which OpenAI models are used, or performance limits for ADX Studio.
+
+Source: [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.1-beta.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2) | 29 Nov 2026 |
+| Claude Code releases | [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) | 30 Nov 2026 |
+| Google AI Blog | [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan) | 30 Nov 2026 |
+| OpenAI News | [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) | 30 Nov 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.

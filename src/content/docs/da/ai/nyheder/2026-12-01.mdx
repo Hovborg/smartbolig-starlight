@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 1. december 2026: openclaw 2026.12.1-beta.2"
+description: "Dagens AI-overblik har openclaw 2026.12.1-beta.2 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-01
+lastUpdated: 2026-12-01
+heroImage:
+  src: "/images/ai-news/2026-12-01.jpg"
+  alt: "Redaktionel illustration om openclaw 2026.12.1-beta.2"
+  caption: "Redaktionel illustration om openclaw 2026.12.1-beta.2"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.1-beta.2"
+  storyFingerprint: "654484970bb84be7a31bab440d2d6803df850723c176b8bf9513c412f240cef3"
+  issueFingerprint: "1313cf6c639458539895c185377409b05c1f2811fc531a3350048112db1e3120"
+  sourceSetFingerprint: "923e08385e6520b2276ab4a0e6500979611f29d0e2aebe08aae7b70f61fa9f99"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+    - "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan"
+    - "https://openai.com/business/customer-stories/netomi-2026"
+sidebar:
+  label: "1. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="1313cf6c639458539895c185377409b05c1f2811fc531a3350048112db1e3120">Af SmartBolig.net Redaktionen · <time datetime="2026-12-01">1. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">Googles Antigravity-team har rullet Gemini 4 Neon, Hydrogen og Carbon ud i Antigravity sammen med Orchestrator, /swarm og Remote Agents på tværs af desktop-appen, CLI'en og IDE-udvidelserne. OpenClaw 2026.12.1-beta.2 strammer e-mailudløsere, så den autentificerede afsendermailboks skal matche adressen på allowlisten, og Claude Code v2.1.333 tilføjer REVIEW.md-understøttelse til /code-review. Netomi har bygget en Agentic Digital Experience Studio på OpenAI-modeller til globale virksomheder.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenClaw releases: openclaw 2026.12.1-beta.2
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 29. nov. 2026. OpenClaw 2026.12.1-beta.2 ændrer e-mailudløsere, så den autentificerede afsendermailboks skal matche den adresse, der står på allowlisten. Versionen gendanner slutningen af for store værktøjsresultater, komprimerer lange chats igen og bevarer eksisterende godkendelser af automatiseringskommandoer gennem opgraderinger. Basisopsætning skriver ikke længere workspace-startfiler eller initialiserer Git, og one-shot-kørsler springer bootstrap-ritualet over.
+
+> Kort kildeuddrag: 2026.12.1-beta.2 Highlights Email triggers now require the authenticated sender mailbox to match the allowlisted address. &#40; #206758 &#41; Thanks @<wbr/>daniel-lxs…
+
+**Hvorfor det er relevant:** For brugere af e-mailudløsere indsnævrer ændringen, hvilke afsendere der kan starte en automatisering: den autentificerede mailboks skal stå på allowlisten. For opsætning bør scripts, der redigerede workspace-startfiler umiddelbart efter basisopsætning, selv levere deres egne filer; den første vedvarende samtale bevarer eksisterende filer.
+
+**Sådan verificerer du det:** Kontrollér, at den installerede version er 2026.12.1-beta.2, før du forventer de nævnte ændringer.
+
+**Usikkerhed:** Teksten angiver ikke generel tilgængelighed, pris eller hvilke platforme udgivelsen understøtter. Den siger heller ikke, om hver rettelse gælder for alle udbydere.
+
+Kilde: [openclaw 2026.12.1-beta.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2)
+
+### 2. Claude Code releases: v2.1.333
+
+**Hvad ændrede sig:** Claude Code releases offentliggjorde opdateringen 30. nov. 2026. Claude Code v2.1.333 tilføjer REVIEW.md-understøttelse til /code-review, så lokale gennemgange følger den REVIEW.md, der ligger i roden af repositoriets standardbranch. Claude kan nu stoppe én kørende agent i et workflow, mens de øvrige fortsætter. Gatewayens 429 for en nået forbrugsgrænse indeholder nu error.details.error&#95;code: spend&#95;limit&#95;reached, og CLAUDE&#95;CODE&#95;DISABLE&#95;POWERSHELL&#95;PARSER&#95;OVERLAP=1 stopper en langsom PowerShell-parser, før dens genforsøg starter. /plugin får en Built-in-fane.
+
+> Kort kildeuddrag: What's changed Added REVIEW.md support to /code-review : local reviews now follow the root REVIEW.md on your repository's default branch…
+
+**Hvorfor det er relevant:** Mods får nye kald som $.session.load, $.fs.remove og $.http.stream, og en Built-in-fane i /plugin viser indbyggede plugins grupperet. Gatewayens 429 for en nået forbrugsgrænse angiver nu spend&#95;limit&#95;reached, og en self-hosted runner viser et engangsvarsel, når en subagent genoptages af en ny proces.
+
+**Sådan verificerer du det:** Kontrollér, at den installerede version er v2.1.333, og åbn derefter /plugin og se efter Built-in-fanen, som noterne siger viser indbyggede plugins grupperet med enkle navne.
+
+**Usikkerhed:** Den medfølgende tekst er afskåret midt i en sætning, så resten af ændringerne i v2.1.333 ikke er synlig her. Det står også åbent, hvornår ændringerne udrulles, og hvilke planer gatewayens fejlkode for forbrugsgrænse gælder for.
+
+Kilde: [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
+
+### 3. Google AI Blog: How agents are reshaping software engineering
+
+**Hvad ændrede sig:** Google AI Blog offentliggjorde opdateringen 30. nov. 2026. Googles Antigravity-team har rullet Gemini 4 Neon, Hydrogen og Carbon ud i Antigravity sammen med agentfunktionerne Orchestrator, /swarm og Remote Agents på tværs af desktop-appen, CLI'en og IDE-udvidelserne. Orchestrator skifter mellem Carbon og Hydrogen inden for samme opgave. På Terminal-Bench 4.0 når Orchestrator næsten samme succesrate som Carbon, mens opgaverne løses 19 % hurtigere med 24 % mindre kvote.
+
+> Kort kildeuddrag: Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering. How agents are…
+
+**Hvorfor det er relevant:** Funktionerne er rettet mod softwareingeniører, der arbejder i Google Antigravity. Remote Agents kører uafhængigt i virtuelle maskiner i skyen, så du kan starte en refaktorering eller opbygning af en funktion, følge fremdriften asynkront fra en browser og vende tilbage til beståede tests og en pull request.
+
+**Sådan verificerer du det:** Åbn Antigravity-desktopappen, CLI'en eller en IDE-udvidelse, og se efter, om Orchestrator, /swarm og Remote Agents er tilgængelige, og hvilke af Gemini 4-modellerne Neon, Hydrogen og Carbon du kan vælge.
+
+**Usikkerhed:** Teksten siger ikke, i hvilke regioner eller planer funktionerne er tilgængelige, om de er preview eller alment tilgængelige, hvad de koster, eller hvilke grænser /swarm og Remote Agents har. Sideteksten er desuden afskåret.
+
+Kilde: [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan)
+
+### 4. OpenAI News: Netomi unlocks the agentic web for the enterprise
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 30. nov. 2026. Netomi har bygget en Agentic Digital Experience Studio på OpenAI-modeller til globale virksomheder. Kilden nævner tre tekniske gennembrud: stream-baserede agentiske systemer, grafstrukturerede modeller for den digitale verden og primed reasoning. Den indlæser signaler fra kundedata, adfærd i sessionen og forhold i den virkelige verden og omfatter Cortex til anmodninger i naturligt sprog og en Experience Simulator til test før udrulning.
+
+> Kort kildeuddrag: Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.…
+
+**Hvorfor det er relevant:** For globale virksomheder angiver kilden, at ADX Studio lader teams drive hele den digitale tilstedeværelse som ét intelligent system, der tilpasser sig den enkelte kunde under brandets retning. Cortex understøtter anmodninger i naturligt sprog, og Experience Simulator tester ændringer før udrulning.
+
+**Sådan verificerer du det:** Spørg Netomi, om en mulig udrulning omfatter de tre nævnte gennembrud, Cortex og Experience Simulator, og om den bruger OpenAI-modeller, som kilden angiver.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet og angiver ikke pris, generel tilgængelighed, hvilke OpenAI-modeller der bruges, eller ydeevnegrænser for ADX Studio.
+
+Kilde: [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.1-beta.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2) | 29. nov. 2026 |
+| Claude Code releases | [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) | 30. nov. 2026 |
+| Google AI Blog | [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan) | 30. nov. 2026 |
+| OpenAI News | [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) | 30. nov. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
