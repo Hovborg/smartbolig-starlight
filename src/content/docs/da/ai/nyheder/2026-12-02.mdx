@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 2. december 2026: openclaw 2026.12.1-beta.3"
+description: "Dagens AI-overblik har openclaw 2026.12.1-beta.3 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-02
+lastUpdated: 2026-12-02
+heroImage:
+  src: "/images/ai-news/2026-12-02.jpg"
+  alt: "Redaktionel illustration om openclaw 2026.12.1-beta.3"
+  caption: "Redaktionel illustration om openclaw 2026.12.1-beta.3"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.1-beta.3"
+  storyFingerprint: "ef782e28b0a708d45a825916bca894678d41f6487b5198b8b25e7ede8535d88a"
+  issueFingerprint: "92e8a04d4145b63cf31216b4d2cb30a51ef36bd34f6493a1e371a0f3d6ad4012"
+  sourceSetFingerprint: "50982430f6f963d5253f9422d02ae2b7e25d03891f4c89d931df5525e8e5b6c1"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.3"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
+    - "https://www.home-assistant.io/blog/2026/12/01/companion-app-ending-support-for-android-6"
+    - "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+sidebar:
+  label: "2. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="92e8a04d4145b63cf31216b4d2cb30a51ef36bd34f6493a1e371a0f3d6ad4012">Af SmartBolig.net Redaktionen · <time datetime="2026-12-02">2. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">Google DeepMind oplyser, at Dataset Curator og Citation Checker nu er tilgængelige i Antigravity som en del af Scientific Literature-pluginet, til at udtrække data fra PDF'er og revidere citater. Udgaven dækker også openclaws pålidelighedsrettelser i 2026.12.1-beta.3, søgefeltet til modeller og Windows Arm-support i Claude Code v2.1.334 samt Home Assistants Companion-app, der stopper understøttelsen af Android 6.0 fra version 2026.11.2.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenClaw releases: openclaw 2026.12.1-beta.3
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 30. nov. 2026. Version 2026.12.1-beta.3 af openclaw oplister rettelser til gateway recovery, isolering af samtaler, plugin-tilladelser, meddelelseslevering og chatoutput. Webhook-leverancer forbliver tilgængelige, mens crash-loop safe mode sætter kanaler på pause, og Claude-forgreninger og deres komprimering holdes adskilt fra den overordnede chat.
+
+> Kort kildeuddrag: 2026.12.1-beta.3 Highlights Changes Fixes Gateway recovery: Keep webhook deliveries available while crash-loop safe mode pauses channels. &#40; #208356 &#41; Related…
+
+**Hvorfor det er relevant:** Noterne beskriver pålidelighedsrettelser: webhook-leverancer forbliver tilgængelige, mens crash-loop safe mode sætter kanaler på pause, og agenten får besked, når en kanal afviser dens svar. Kilden angiver ikke nogen målgruppe.
+
+**Sådan verificerer du det:** Sammenlign den installerede version med 2026.12.1-beta.3, den build disse noter beskriver, og læs punkterne for de angivne sagsnumre som #208356 og #208048.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet, så de senere afsnit af noterne ikke er med her. Kilden angiver ikke udrulningstidspunkt, generel tilgængelighed ud over beta-betegnelsen eller pris.
+
+Kilde: [openclaw 2026.12.1-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.3)
+
+### 2. Claude Code releases: v2.1.334
+
+**Hvad ændrede sig:** Claude Code releases offentliggjorde opdateringen 1. dec. 2026. Claude Code v2.1.334 tilføjer et søgefelt til /model, når listen rummer mere end 25 modeller, og matcher navne og model-ID'er. /config får en Auto-compact-række, hvor du kan se og ændre den størrelse, som /autocompact sætter. Windows-computere med Arm får /desktop og claude --desktop. Udgivelsen retter også forespørgsler, der fejlede med thinking slået fra på modeller, som ikke accepterer at få det slået fra: Claude Code sender nu igen uden den indstilling.
+
+> Kort kildeuddrag: What's changed Added a search box to /model when the list has more than 25 models, matching names and model…
+
+**Hvorfor det er relevant:** Ændringerne er for folk, der arbejder i Claude Code: et søgefelt til lange modellister, en /config-række til auto-compact-størrelsen og /desktop på Windows-computere med Arm. Rettelsen af thinking gælder forespørgsler til modeller, som ikke accepterer at få thinking slået fra.
+
+**Sådan verificerer du det:** Efter opdateringen kan du åbne /model med en liste på mere end 25 modeller og kontrollere, at søgefeltet matcher navne og model-ID'er. Åbn /config, og se efter Auto-compact-rækken.
+
+**Usikkerhed:** Teksten er afkortet, så senere punkter mangler. Den siger ikke, hvilke planer eller områder der får /desktop til Windows med Arm, eller om Auto-compact-rækken har begrænsninger.
+
+Kilde: [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)
+
+### 3. Home Assistant Blog: Companion app: Ending support for Android 6.0
+
+**Hvad ændrede sig:** Home Assistant Blog offentliggjorde opdateringen 1. dec. 2026. Fra Companion-appens version 2026.11.2 understøtter Home Assistant ikke længere Android 6.0. Den sidste understøttede version til Android 6.0 er 2026.11.1. Fra 2026.11.2 og frem er den mindste understøttede Android-version Android 7.0.
+
+> Kort kildeuddrag: To build a better Home Assistant Companion app for everyone, we’re updating which Android versions the app supports. Openness is…
+
+**Hvorfor det er relevant:** På enheder med Android 6.0 forbliver Companion-appen installeret og fungerer som normalt, men den modtager ikke nye opdateringer. Version 2026.11.1 er fortsat tilgængelig i Play Store og som APK-filer på GitHub.
+
+**Sådan verificerer du det:** Tjek den installerede Companion-appversion og enhedens Android-version. På Android 6.0 er version 2026.11.1 den sidste understøttede Companion-appversion; 2026.11.2 er den første version med Android 7.0 som minimum.
+
+**Usikkerhed:** Teksten angiver ikke udgivelsesdatoen for version 2026.11.2 eller, om udrulningen vil foregå i etaper. Den siger heller ikke, om en senere Android-version vil blive minimumskrav.
+
+Kilde: [Companion app: Ending support for Android 6.0](https://www.home-assistant.io/blog/2026/12/01/companion-app-ending-support-for-android-6)
+
+### 4. Google DeepMind Blog: Accurate scientific data curation and citation verification with Google Antigravity
+
+**Hvad ændrede sig:** Google DeepMind Blog offentliggjorde opdateringen 1. dec. 2026. Google DeepMind oplyser, at to nye Scientific Literature-tilpasninger nu er tilgængelige i Antigravity som en del af Scientific Literature-pluginet: Dataset Curator og Citation Checker. Dataset Curator udtrækker kvantitative og kvalitative data fra PDF'er, figurer og supplerende materialer og knytter datapunkter til deres kilder. Citation Checker reviderer artikler ved at verificere bibliografiske poster mod autoritative databaser og kontrollere, om den citerede tekst logisk understøtter hver påstand i teksten.
+
+> Kort kildeuddrag: New Scientific Literature customizations to turn papers into datasets and verified manuscripts. December 1, 2026 Science Accurate scientific data curation…
+
+**Hvorfor det er relevant:** Kilden siger, at tilpasningerne skal hjælpe forskere med at bruge mindre tid på at gennemgå dokumenter. Den siger, at Dataset Curator komprimerer uger med manuel kuratering i regneark til timer, mens Citation Checker hjælper forfattere, bedømmere og læsere med at fange muligt hallucinerede referencer og ubegrundede tilskrivninger.
+
+**Sådan verificerer du det:** Åbn Scientific Literature-pluginet i Antigravity, og bekræft, at Dataset Curator og Citation Checker er angivet som tilgængelige tilpasninger.
+
+**Usikkerhed:** Teksten angiver ikke regional tilgængelighed, priser, brugsgrænser eller hvilke planer der omfatter tilpasningerne. Den er afskåret midt i benchmarkresultaterne, så de fulde præstationsresultater ikke fremgår.
+
+Kilde: [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.1-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.3) | 30. nov. 2026 |
+| Claude Code releases | [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) | 1. dec. 2026 |
+| Home Assistant Blog | [Companion app: Ending support for Android 6.0](https://www.home-assistant.io/blog/2026/12/01/companion-app-ending-support-for-android-6) | 1. dec. 2026 |
+| Google DeepMind Blog | [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity) | 1. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
