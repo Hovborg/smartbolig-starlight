@@ -1,0 +1,113 @@
+---
+title: "AI News, 3 December 2026: Home Assistant Blog 2026.12: Under cover 🪟"
+description: "Today's AI brief leads with Home Assistant Blog 2026.12: Under cover 🪟 and draws on 4 official sources."
+date: 2026-12-03
+lastUpdated: 2026-12-03
+heroImage:
+  src: "/images/ai-news/2026-12-03.jpg"
+  alt: "Editorial illustration about Home Assistant Blog 2026.12: Under cover 🪟"
+  caption: "Editorial illustration about Home Assistant Blog 2026.12: Under cover 🪟"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "Home Assistant Blog 2026.12: Under cover 🪟"
+  storyFingerprint: "7ddf6aa20fb1cc1f4763db69536305a29176361392218907bd47b056833320cd"
+  issueFingerprint: "e65ef0906ddf843b909cf24fee501a1a18341d6a50e17e482e21fceb6233cb9d"
+  sourceSetFingerprint: "1eb5ff13ac78bd68e0d8dc45f14c4223887c559a5e8330839565caab1b831b92"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://www.home-assistant.io/blog/2026/12/02/release-202612"
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.4"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+    - "https://openai.com/index/expanding-our-salesforce-partnership"
+sidebar:
+  label: "3 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="e65ef0906ddf843b909cf24fee501a1a18341d6a50e17e482e21fceb6233cb9d">By SmartBolig.net Editorial · <time datetime="2026-12-03">3 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">OpenAI and Salesforce are expanding their partnership, with the enhanced Salesforce plugin now in beta in ChatGPT adding Marketing Cloud and Revenue Cloud workflows alongside new Sales Cloud skills. Salesforce will make ChatGPT Enterprise and Codex available to all its developers and knowledge workers. Also in this issue: Home Assistant 2026.12 makes the Home Assistant Cloud rename to Home Assistant Link official, OpenClaw 2026.12.1-beta.4 changes gateway restarts and reconnects, and Claude Code v2.1.335 adds claude mcp add --web.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. Home Assistant Blog: 2026.12: Under cover 🪟
+
+**What changed:** Home Assistant Blog published the update on 2 Dec 2026. Home Assistant 2026.12 makes the rename of Home Assistant Cloud to Home Assistant Link official: same service, and the source says there is nothing for users to do. The release also adds a new cover dialog that draws your actual cover and is controlled by grabbing that drawing, plus button triggers for double press, triple press and press and hold.
+
+> Short source excerpt: Home Assistant 2026.12&#33; 🎉 Two months ago, I told you Home Assistant Cloud was on its way to becoming Home…
+
+**Why it matters:** The source says the service itself is unchanged, so existing users of Home Assistant Cloud do not need to do anything because of the rename. It also states the new button presses are groundwork and that not every integration supports them yet, so support depends on the integration behind your remote.
+
+**How to verify it:** Check that your installation runs 2026.12, then open one of your covers to see whether the new dialog draws that cover. Check also whether the integration behind your remote supports the new press types.
+
+**Uncertainty:** The text is truncated and does not say which integrations support the new button presses, what the next-generation voice in Labs changes, or what the AI assistant for setup does. It also does not say whether the rename affects the subscription price.
+
+Source: [2026.12: Under cover 🪟](https://www.home-assistant.io/blog/2026/12/02/release-202612)
+
+### 2. OpenClaw releases: openclaw 2026.12.1-beta.4
+
+**What changed:** OpenClaw releases published the update on 2 Dec 2026. OpenClaw 2026.12.1-beta.4 changes gateway restarts and reconnects so that accepted messages stay queued across graceful restarts, retry notices warn when earlier work may already have run, and channel turns can continue after a scheduled account reconnect. The bundled GBrain adapter is no longer included; the notes say to connect GBrain as a generic MCP server instead, and that OpenClaw Knowledge is unaffected.
+
+> Short source excerpt: 2026.12.1-beta.4 Highlights Gateway restarts and reconnects: Accepted messages stay queued across graceful restarts, retry notices warn when earlier work may…
+
+**Why it matters:** The notes describe these changes for gateway restarts and reconnects, for service installs where root updates preserve the service account's state, and for one-shot automations whose retries survive pause, resume and interrupted manual runs.
+
+**How to verify it:** If you use GBrain, check that you connect it as a generic MCP server, since the notes say the bundled adapter is no longer included. You can also run openclaw doctor --fix, which the notes say can report when startup repairs have nothing to do.
+
+**Uncertainty:** The provided text is truncated, so the full list of plugin and export changes is not visible. It does not say when the beta becomes a stable release, nor which regions or plans it is available to.
+
+Source: [openclaw 2026.12.1-beta.4](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.4)
+
+### 3. Claude Code releases: v2.1.335
+
+**What changed:** Claude Code releases published the update on 3 Dec 2026. Claude Code v2.1.335 adds claude mcp add --web, which adds a remote MCP server as a claude.ai connector from the terminal on paid plans. It also adds Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments, and /desktop plus claude --desktop on Linux desktops. A new /access command shows the verification programs a claude.ai account is in, such as the Cyber Verification Program.
+
+> Short source excerpt: What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal,…
+
+**Why it matters:** The source names paid plans for the MCP connector option and Linux desktops for /desktop and claude --desktop. The /access command is for viewing verification programs a claude.ai account is in.
+
+**How to verify it:** Run claude mcp add --web on a paid plan to add a remote MCP server as a claude.ai connector, or run /access to see which verification programs your claude.ai account is in.
+
+**Uncertainty:** The text is truncated and does not state rollout timing, regional availability, price or limits for these changes. It also does not state a cost, privacy or reliability effect for private users.
+
+Source: [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
+
+### 4. OpenAI News: OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
+
+**What changed:** OpenAI News published the update on 2 Dec 2026. OpenAI and Salesforce are expanding their partnership. The enhanced Salesforce plugin is now in beta in ChatGPT and adds Marketing Cloud and Revenue Cloud workflows alongside new Sales Cloud skills. Go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI's proactive agents. Salesforce will make ChatGPT Enterprise and Codex available to all its developers and knowledge workers.
+
+> Short source excerpt: OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the…
+
+**Why it matters:** For teams that already use Salesforce, the source says they can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without moving their data or replacing the processes they already use.
+
+**How to verify it:** In ChatGPT, ask your workspace admin whether the Salesforce plugin is enabled for your plan and workspace, and whether write actions are turned on.
+
+**Uncertainty:** The text does not say when the beta ends, when general availability comes, what it costs, or which regions are covered. The availability section is truncated.
+
+Source: [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| Home Assistant Blog | [2026.12: Under cover 🪟](https://www.home-assistant.io/blog/2026/12/02/release-202612) | 2 Dec 2026 |
+| OpenClaw releases | [openclaw 2026.12.1-beta.4](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.4) | 2 Dec 2026 |
+| Claude Code releases | [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) | 3 Dec 2026 |
+| OpenAI News | [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership) | 2 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.

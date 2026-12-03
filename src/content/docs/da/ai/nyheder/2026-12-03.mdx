@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 3. december 2026: Home Assistant Blog 2026.12: Under cover 🪟"
+description: "Dagens AI-overblik har Home Assistant Blog 2026.12: Under cover 🪟 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-03
+lastUpdated: 2026-12-03
+heroImage:
+  src: "/images/ai-news/2026-12-03.jpg"
+  alt: "Redaktionel illustration om Home Assistant Blog 2026.12: Under cover 🪟"
+  caption: "Redaktionel illustration om Home Assistant Blog 2026.12: Under cover 🪟"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "Home Assistant Blog 2026.12: Under cover 🪟"
+  storyFingerprint: "7ddf6aa20fb1cc1f4763db69536305a29176361392218907bd47b056833320cd"
+  issueFingerprint: "e65ef0906ddf843b909cf24fee501a1a18341d6a50e17e482e21fceb6233cb9d"
+  sourceSetFingerprint: "1eb5ff13ac78bd68e0d8dc45f14c4223887c559a5e8330839565caab1b831b92"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://www.home-assistant.io/blog/2026/12/02/release-202612"
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.4"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+    - "https://openai.com/index/expanding-our-salesforce-partnership"
+sidebar:
+  label: "3. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="e65ef0906ddf843b909cf24fee501a1a18341d6a50e17e482e21fceb6233cb9d">Af SmartBolig.net Redaktionen · <time datetime="2026-12-03">3. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">OpenAI og Salesforce udvider deres partnerskab, og det forbedrede Salesforce-plugin er nu i beta i ChatGPT og tilføjer arbejdsgange fra Marketing Cloud og Revenue Cloud samt nye Sales Cloud-færdigheder. Salesforce vil gøre ChatGPT Enterprise og Codex tilgængeligt for alle sine udviklere og vidensmedarbejdere. I denne udgave: Home Assistant 2026.12 gør omdøbningen af Home Assistant Cloud til Home Assistant Link officiel, OpenClaw 2026.12.1-beta.4 ændrer genstart og genopkobling af gateway, og Claude Code v2.1.335 tilføjer claude mcp add --web.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. Home Assistant Blog: 2026.12: Under cover 🪟
+
+**Hvad ændrede sig:** Home Assistant Blog offentliggjorde opdateringen 2. dec. 2026. Home Assistant 2026.12 gør omdøbningen af Home Assistant Cloud til Home Assistant Link officiel: samme tjeneste, og ifølge kilden er der intet, brugerne skal gøre. Udgivelsen tilføjer også en ny cover-dialog, der tegner din faktiske cover, og som styres ved at gribe fat i tegningen, samt knaptriggere for dobbelt tryk, trippelt tryk og tryk og hold.
+
+> Kort kildeuddrag: Home Assistant 2026.12&#33; 🎉 Two months ago, I told you Home Assistant Cloud was on its way to becoming Home…
+
+**Hvorfor det er relevant:** Kilden siger, at selve tjenesten er uændret, så eksisterende brugere af Home Assistant Cloud ikke skal gøre noget på grund af omdøbningen. Den siger også, at de nye knaptryk er et fundament, og at ikke alle integrationer understøtter dem endnu, så støtten afhænger af integrationen bag din fjernbetjening.
+
+**Sådan verificerer du det:** Tjek, at din installation kører 2026.12, og åbn en af dine covers for at se, om den nye dialog tegner den. Tjek også, om integrationen bag din fjernbetjening understøtter de nye tryktyper.
+
+**Usikkerhed:** Teksten er afkortet og siger ikke, hvilke integrationer der understøtter de nye knaptryk, hvad næste generation af stemmestyring i Labs ændrer, eller hvad AI-assistenten til opsætning gør. Den siger heller ikke, om omdøbningen påvirker abonnementsprisen.
+
+Kilde: [2026.12: Under cover 🪟](https://www.home-assistant.io/blog/2026/12/02/release-202612)
+
+### 2. OpenClaw releases: openclaw 2026.12.1-beta.4
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 2. dec. 2026. OpenClaw 2026.12.1-beta.4 ændrer genstart og genopkobling af gateway, så accepterede beskeder forbliver i kø under kontrollerede genstarter, advarsler om gentagelse siger til, når tidligere arbejde måske allerede er kørt, og kanalsamtaler kan fortsætte efter en planlagt genopkobling af kontoen. Den medfølgende GBrain-adapter er ikke længere inkluderet; noterne siger, at GBrain i stedet skal forbindes som en generisk MCP-server, og at OpenClaw Knowledge ikke påvirkes.
+
+> Kort kildeuddrag: 2026.12.1-beta.4 Highlights Gateway restarts and reconnects: Accepted messages stay queued across graceful restarts, retry notices warn when earlier work may…
+
+**Hvorfor det er relevant:** Noterne beskriver disse ændringer for genstart og genopkobling af gateway, for serviceinstallationer hvor root-opdateringer bevarer servicekontoens tilstand, og for one-shot-automatiseringer, hvis gentagelser overlever pause, genoptagelse og afbrudte manuelle kørsler.
+
+**Sådan verificerer du det:** Hvis du bruger GBrain, kan du kontrollere, at du forbinder det som en generisk MCP-server, da noterne siger, at den medfølgende adapter ikke længere er inkluderet. Du kan også køre openclaw doctor --fix, som noterne siger kan rapportere, når opstartsreparationer ikke har noget at lave.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet, så den fulde liste over ændringer til plugins og eksport er ikke synlig. Den siger ikke, hvornår betaen bliver en stabil udgivelse, eller hvilke regioner eller planer den er tilgængelig for.
+
+Kilde: [openclaw 2026.12.1-beta.4](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.4)
+
+### 3. Claude Code releases: v2.1.335
+
+**Hvad ændrede sig:** Claude Code releases offentliggjorde opdateringen 3. dec. 2026. Claude Code v2.1.335 tilføjer claude mcp add --web, som tilføjer en ekstern MCP-server som en claude.ai-connector fra terminalen på betalte planer. Den tilføjer også Tab-fuldførelse til argumenterne /model, /effort, /mcp, /advisor, /tui og /color samt /desktop og claude --desktop på Linux-skriveborde. En ny /access-kommando viser, hvilke verifikationsprogrammer en claude.ai-konto er med i, for eksempel Cyber Verification Program.
+
+> Kort kildeuddrag: What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal,…
+
+**Hvorfor det er relevant:** Kilden nævner betalte planer til MCP-connector-muligheden og Linux-skriveborde til /desktop og claude --desktop. /access-kommandoen er til at se verifikationsprogrammer, som en claude.ai-konto er med i.
+
+**Sådan verificerer du det:** Kør claude mcp add --web på en betalt plan for at tilføje en ekstern MCP-server som en claude.ai-connector, eller kør /access for at se, hvilke verifikationsprogrammer din claude.ai-konto er med i.
+
+**Usikkerhed:** Teksten er afkortet og angiver ikke udrulningstidspunkt, regional tilgængelighed, pris eller grænser for disse ændringer. Den angiver heller ikke en effekt på pris, privatliv eller driftssikkerhed for private brugere.
+
+Kilde: [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
+
+### 4. OpenAI News: OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 2. dec. 2026. OpenAI og Salesforce udvider deres partnerskab. Det forbedrede Salesforce-plugin er nu i beta i ChatGPT og tilføjer arbejdsgange fra Marketing Cloud og Revenue Cloud samt nye Sales Cloud-færdigheder. Go-to-market-teams kan tale kundeoplysninger igennem med stemmen i ChatGPT og delegere løbende arbejde til dots, OpenAIs proaktive agenter. Salesforce vil gøre ChatGPT Enterprise og Codex tilgængeligt for alle sine udviklere og vidensmedarbejdere.
+
+> Kort kildeuddrag: OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the…
+
+**Hvorfor det er relevant:** For teams, der allerede bruger Salesforce, siger kilden, at de kan bruge mindre tid på at samle kundeoplysninger og mere tid på at reagere på kundernes behov, forbedre kampagner og føre aftaler fremad, uden at flytte deres data eller erstatte de processer, de allerede bruger.
+
+**Sådan verificerer du det:** I ChatGPT kan du spørge din workspace-administrator, om Salesforce-pluginet er aktiveret for din plan og dit workspace, og om skrivehandlinger er slået til.
+
+**Usikkerhed:** Teksten siger ikke, hvornår betaen slutter, hvornår den bliver alment tilgængelig, hvad den koster, eller hvilke regioner der er dækket. Afsnittet om tilgængelighed er afkortet.
+
+Kilde: [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| Home Assistant Blog | [2026.12: Under cover 🪟](https://www.home-assistant.io/blog/2026/12/02/release-202612) | 2. dec. 2026 |
+| OpenClaw releases | [openclaw 2026.12.1-beta.4](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.4) | 2. dec. 2026 |
+| Claude Code releases | [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) | 3. dec. 2026 |
+| OpenAI News | [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership) | 2. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
