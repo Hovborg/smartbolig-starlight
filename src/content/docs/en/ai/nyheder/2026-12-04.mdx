@@ -1,0 +1,113 @@
+---
+title: "AI News, 4 December 2026: OpenAI Codex 0.174.0"
+description: "Today's AI brief leads with OpenAI Codex 0.174.0 and draws on 4 official sources."
+date: 2026-12-04
+lastUpdated: 2026-12-04
+heroImage:
+  src: "/images/ai-news/2026-12-04.jpg"
+  alt: "Editorial illustration about OpenAI Codex 0.174.0"
+  caption: "Editorial illustration about OpenAI Codex 0.174.0"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "OpenAI Codex 0.174.0"
+  storyFingerprint: "ce671626f0003ba5d93837906997f7e3f5a9c9d81883d0aa924cf12ea5bc2aa8"
+  issueFingerprint: "270b11cc68a3ab3433e3e933878cdc64a411ed1239d3d8f70e818e2d316b7795"
+  sourceSetFingerprint: "0dac5dad7c1ba29927127cb1c9a42f8ca8a001d6e0de11519e0c4fbe292f40ed"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
+    - "https://github.com/ollama/ollama/releases/tag/v0.40.20"
+sidebar:
+  label: "4 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="270b11cc68a3ab3433e3e933878cdc64a411ed1239d3d8f70e818e2d316b7795">By SmartBolig.net Editorial · <time datetime="2026-12-04">4 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">Codex 0.174.0 adds codex --cloud to start a Cloud chat and codex resume --cloud to reopen one, with --env selecting an environment that the terminal remembers per project; the Agent Command Center lists local and connected Cloud tasks together. The issue also covers OpenClaw 2026.12.2 update and install fixes, Claude Code v2.1.336 organization-managed hooks and status line settings, and Ollama v0.40.20 adding Medgemma 2 and Molmo 3.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. OpenAI Codex releases: 0.174.0
+
+**What changed:** OpenAI Codex releases published the update on 4 Dec 2026. Codex 0.174.0 adds codex --cloud to start a Cloud chat and codex resume --cloud to reopen one, with --env to choose an environment; the terminal remembers the environment per project. The Agent Command Center lists local and connected Cloud tasks together, and /status opens a tabbed report with usage, rate limits and confirmed permissions. OpenAI models default to Auto for reasoning summaries in the terminal.
+
+> Short source excerpt: New Features Start a Cloud chat with codex --cloud , or reopen one with codex resume --cloud . Use --env…
+
+**Why it matters:** The source does not say who the release is for or what it changes for private users; it only lists new features and bug fixes in version 0.174.0.
+
+**How to verify it:** Run codex --cloud to start a Cloud chat, or open /status to see the tabbed report with usage, rate limits and the active chat's confirmed permissions.
+
+**Uncertainty:** The text does not say how widely 0.174.0 has rolled out, whether the Cloud features require a paid plan, or which terminals count as supported for Markdown image previews.
+
+Source: [0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0)
+
+### 2. OpenClaw releases: openclaw 2026.12.2
+
+**What changed:** OpenClaw releases published the update on 4 Dec 2026. OpenClaw 2026.12.2 changes updates and installs: in-place updates no longer demand a full copy of your state, plugin advisories can no longer stall update finalization, and service-account installs get safe ownership guidance. Long provider error messages no longer stall the Gateway, and neither do missing-file reads in very large folders or a full worktree cap; new sessions no longer hang.
+
+> Short source excerpt: 2026.12.2 Highlights Updates finish on tight disks and service installs. In-place updates no longer demand a full copy of your…
+
+**Why it matters:** The source presents these as fixes for people who run OpenClaw themselves: updates can finish on tight disks, and a plugin advisory no longer holds up the final step of an update. The Gateway stays responsive and new sessions no longer hang.
+
+**How to verify it:** Check which OpenClaw version you are running and compare it with 2026.12.2. The notes list the pull request numbers for each change, such as #207448 and #207563 for the update fixes, so you can match them.
+
+**Uncertainty:** The text is cut off partway through the MiniMax media generation section, so those changes are only partly described. It does not say how the release is distributed, whether updates happen automatically, or which platforms get it first.
+
+Source: [openclaw 2026.12.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.2)
+
+### 3. Claude Code releases: v2.1.336
+
+**What changed:** Claude Code releases published the update on 3 Dec 2026. Claude Code v2.1.336 adds hooks and a status line to settings applied from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console. Base URL support is added for Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in those organizations, plus identity provider sign-in for an Amazon Bedrock proxy via /login after an admin registers the /gateway-sign-in/callback address. /help command lists gain search, and Claude Code Desktop's terminal on macOS and Linux gets clickable file names and labelled links.
+
+> Short source excerpt: What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in…
+
+**Why it matters:** The source names organizations managed in Anthropic's Enterprise Admin Console as the target for the hooks, status line, base URL and identity provider changes. The source does not state a consequence for individual users or home setups, and it does not say which plans receive the /help search or the Desktop terminal links.
+
+**How to verify it:** Check that the installed version is v2.1.336, then open /help and use the search in the command list that the source describes. For the Desktop terminal change, look for clickable file names and labelled links on macOS or Linux.
+
+**Uncertainty:** The provided text is truncated, so later entries in the release notes are unknown. The source does not say when the changes roll out, which regions or plans they reach, or whether any of them cost extra.
+
+Source: [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)
+
+### 4. Ollama releases: v0.40.20
+
+**What changed:** Ollama releases published the update on 4 Dec 2026. Ollama v0.40.20 adds Medgemma 2, which the release describes as Google's open model for health AI built for clinical workflows, and Molmo 3, Ai2's open vision-language family in 4B and 8B sizes with multi-image, 3D and spatial understanding plus pointing and segmentation.
+
+> Short source excerpt: Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ollama run…
+
+**Why it matters:** Molmo 3 is supported on Apple silicon in this release, and the release says support for other platforms is coming. Medgemma 2 is described as built for real-world clinical workflows.
+
+**How to verify it:** Check that your Ollama install reports v0.40.20, then on Apple silicon run ollama run molmo3 as the release lists it, and ollama run medgemma2 for the health model.
+
+**Uncertainty:** The text gives no date for Molmo 3 support on other platforms, no size or licence details for Medgemma 2, and no specifics on the Gemma 4 image budget and tool call changes.
+
+Source: [v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| OpenAI Codex releases | [0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 4 Dec 2026 |
+| OpenClaw releases | [openclaw 2026.12.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.2) | 4 Dec 2026 |
+| Claude Code releases | [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) | 3 Dec 2026 |
+| Ollama releases | [v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20) | 4 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.

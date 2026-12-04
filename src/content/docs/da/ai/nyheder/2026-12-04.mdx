@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 4. december 2026: OpenAI Codex 0.174.0"
+description: "Dagens AI-overblik har OpenAI Codex 0.174.0 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-04
+lastUpdated: 2026-12-04
+heroImage:
+  src: "/images/ai-news/2026-12-04.jpg"
+  alt: "Redaktionel illustration om OpenAI Codex 0.174.0"
+  caption: "Redaktionel illustration om OpenAI Codex 0.174.0"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "OpenAI Codex 0.174.0"
+  storyFingerprint: "ce671626f0003ba5d93837906997f7e3f5a9c9d81883d0aa924cf12ea5bc2aa8"
+  issueFingerprint: "270b11cc68a3ab3433e3e933878cdc64a411ed1239d3d8f70e818e2d316b7795"
+  sourceSetFingerprint: "0dac5dad7c1ba29927127cb1c9a42f8ca8a001d6e0de11519e0c4fbe292f40ed"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
+    - "https://github.com/ollama/ollama/releases/tag/v0.40.20"
+sidebar:
+  label: "4. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="270b11cc68a3ab3433e3e933878cdc64a411ed1239d3d8f70e818e2d316b7795">Af SmartBolig.net Redaktionen · <time datetime="2026-12-04">4. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">Codex 0.174.0 tilføjer codex --cloud til at starte en Cloud-chat og codex resume --cloud til at genåbne en, med --env til at vælge et miljø, som terminalen husker for hvert projekt; Agent Command Center viser lokale og tilsluttede Cloud-opgaver sammen. I dag dækker vi også rettelserne til opdateringer og installationer i OpenClaw 2026.12.2, indstillingerne for organisationer, der administreres i Anthropics Enterprise Admin Console, i Claude Code v2.1.336 og Ollama v0.40.20, der tilføjer Medgemma 2 og Molmo 3.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenAI Codex releases: 0.174.0
+
+**Hvad ændrede sig:** OpenAI Codex releases offentliggjorde opdateringen 4. dec. 2026. Codex 0.174.0 tilføjer codex --cloud til at starte en Cloud-chat og codex resume --cloud til at genåbne en, med --env til at vælge et miljø; terminalen husker miljøet for hvert projekt. Agent Command Center viser lokale og tilsluttede Cloud-opgaver sammen, og /status åbner en rapport med faner med forbrug, hastighedsgrænser og bekræftede tilladelser. OpenAI-modeller bruger som standard Auto til resonneringsresuméer i terminalen.
+
+> Kort kildeuddrag: New Features Start a Cloud chat with codex --cloud , or reopen one with codex resume --cloud . Use --env…
+
+**Hvorfor det er relevant:** Kilden angiver ikke, hvem udgivelsen er rettet mod, eller hvad den ændrer for private brugere; den oplister kun nye funktioner og fejlrettelser i version 0.174.0.
+
+**Sådan verificerer du det:** Kør codex --cloud for at starte en Cloud-chat, eller åbn /status for at se rapporten med faner, der viser forbrug, hastighedsgrænser og den aktive chats bekræftede tilladelser.
+
+**Usikkerhed:** Teksten siger ikke, hvor udbredt 0.174.0 er blevet, om Cloud-funktionerne kræver et betalt abonnement, eller hvilke terminaler der regnes som understøttede til Markdown-billeder.
+
+Kilde: [0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0)
+
+### 2. OpenClaw releases: openclaw 2026.12.2
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 4. dec. 2026. OpenClaw 2026.12.2 ændrer opdateringer og installationer: opdateringer på stedet kræver ikke længere en fuld kopi af din tilstand, plugin-advarsler kan ikke længere blokere færdiggørelsen af en opdatering, og installationer med servicekonto får sikker vejledning om ejerskab. Lange fejlmeddelelser fra udbydere blokerer ikke længere Gatewayen, og det gør læsning af manglende filer i meget store mapper eller et fuldt worktree-loft heller ikke; nye sessioner hænger ikke længere.
+
+> Kort kildeuddrag: 2026.12.2 Highlights Updates finish on tight disks and service installs. In-place updates no longer demand a full copy of your…
+
+**Hvorfor det er relevant:** Kilden beskriver disse som rettelser til dem, der selv kører OpenClaw: opdateringer kan gennemføres på diske med lidt plads, og en plugin-advarsel holder ikke længere det sidste trin i en opdatering tilbage. Gatewayen forbliver responsiv, og nye sessioner hænger ikke længere.
+
+**Sådan verificerer du det:** Tjek, hvilken OpenClaw-version du kører, og sammenlign den med 2026.12.2. Noterne angiver pull request-numre for hver ændring, for eksempel #207448 og #207563 til opdateringsrettelserne, så du kan sammenholde dem.
+
+**Usikkerhed:** Teksten er afskåret midt i afsnittet om MiniMax-mediegenerering, så de ændringer er kun delvist beskrevet. Det fremgår ikke, hvordan udgivelsen distribueres, om opdateringer sker automatisk, eller hvilke platforme der får den først.
+
+Kilde: [openclaw 2026.12.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.2)
+
+### 3. Claude Code releases: v2.1.336
+
+**Hvad ændrede sig:** Claude Code releases offentliggjorde opdateringen 3. dec. 2026. Claude Code v2.1.336 tilføjer hooks og en statuslinje til indstillinger, som anvendes fra en organisation, der administreres i Anthropics Enterprise Admin Console, inklusive hooks, der allerede er gemt i konsollen. Der tilføjes understøttelse af en base-URL til Amazon Bedrock-, Mantle-, Google Cloud's Agent Platform- og Microsoft Foundry-forbindelser i disse organisationer samt identitetsudbyder-login til en Amazon Bedrock-proxy via /login, når en administrator har registreret adressen /gateway-sign-in/callback. Søgning tilføjes i /help-kommandolister, og terminalen i Claude Code Desktop på macOS og Linux får klikbare filnavne og mærkede links.
+
+> Kort kildeuddrag: What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in…
+
+**Hvorfor det er relevant:** Kilden angiver organisationer, der administreres i Anthropics Enterprise Admin Console, som målgruppen for ændringerne af hooks, statuslinje, base-URL og identitetsudbyder. Kilden beskriver ingen konsekvens for private brugere eller opsætninger i hjemmet og siger ikke, hvilke abonnementer der får søgningen i /help eller links i Desktop-terminalen.
+
+**Sådan verificerer du det:** Tjek, at den installerede version er v2.1.336, og åbn derefter /help og brug søgningen i kommandolisten, som kilden beskriver. For ændringen i Desktop-terminalen kan du se efter klikbare filnavne og mærkede links på macOS eller Linux.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet, så senere punkter i udgivelsesnoterne er ukendte. Kilden siger ikke, hvornår ændringerne rulles ud, hvilke regioner eller abonnementer de når, eller om nogen af dem koster ekstra.
+
+Kilde: [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)
+
+### 4. Ollama releases: v0.40.20
+
+**Hvad ændrede sig:** Ollama releases offentliggjorde opdateringen 4. dec. 2026. Ollama v0.40.20 tilføjer Medgemma 2, som udgivelsen beskriver som Googles åbne model til sundheds-AI bygget til kliniske arbejdsgange, og Molmo 3, Ai2s åbne vision-sprog-familie i 4B- og 8B-størrelser med multi-billede-, 3D- og rumlig forståelse samt pointing og segmentering.
+
+> Kort kildeuddrag: Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ollama run…
+
+**Hvorfor det er relevant:** Molmo 3 understøttes på Apple silicon i denne udgivelse, og udgivelsen skriver, at support til andre platforme er på vej. Medgemma 2 beskrives som bygget til kliniske arbejdsgange i den virkelige verden.
+
+**Sådan verificerer du det:** Tjek, at din Ollama-installation viser v0.40.20, og kør derefter ollama run molmo3 på Apple silicon, som udgivelsen angiver, samt ollama run medgemma2 til sundhedsmodellen.
+
+**Usikkerhed:** Teksten angiver ingen dato for Molmo 3-support på andre platforme, ingen størrelses- eller licensoplysninger for Medgemma 2 og ingen detaljer om ændringerne i Gemma 4-billedbudgettet og værktøjskald.
+
+Kilde: [v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenAI Codex releases | [0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 4. dec. 2026 |
+| OpenClaw releases | [openclaw 2026.12.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.2) | 4. dec. 2026 |
+| Claude Code releases | [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) | 3. dec. 2026 |
+| Ollama releases | [v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20) | 4. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
