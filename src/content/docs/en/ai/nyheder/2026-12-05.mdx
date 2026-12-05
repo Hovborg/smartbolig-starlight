@@ -1,0 +1,129 @@
+---
+title: "AI News, 5 December 2026: openclaw 2026.12.3"
+description: "Today's AI brief leads with openclaw 2026.12.3 and draws on 5 official sources. Read source links and caveats in the article."
+date: 2026-12-05
+lastUpdated: 2026-12-05
+heroImage:
+  src: "/images/ai-news/2026-12-05.jpg"
+  alt: "Editorial illustration about openclaw 2026.12.3"
+  caption: "Editorial illustration about openclaw 2026.12.3"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.3"
+  storyFingerprint: "9796d1f8e257ca5cff3bbf5a52b4d2655649654ed8be2507ec66c8a4044f32cb"
+  issueFingerprint: "60a3ba26df5d7b2547654099f5fb7ae47b4302c0d1a2c94c8fb793fbfda2a9c8"
+  sourceSetFingerprint: "c532ed907c33b9ebed53d24b58f864f83dcd3d85e7cbd722ce94c310d9af716e"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+    - "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    - "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+    - "https://mistral.ai/news/glm-5-4"
+sidebar:
+  label: "5 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="60a3ba26df5d7b2547654099f5fb7ae47b4302c0d1a2c94c8fb793fbfda2a9c8">By SmartBolig.net Editorial · <time datetime="2026-12-05">5 December 2026</time> · 5 selected sources</p>
+
+<p class="ai-news-lede">OpenAI is bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area, the UK and Switzerland, alongside an updated mobile experience and ChatGPT Wallet checkout for Plus and Pro users in the U.S. Z.ai's GLM-5.4 is available on Mistral Cloud from day zero, and Google offers mid-conversation system instruction and tool changes in preview in the Gemini API. OpenClaw and Claude Code both ship changes to plugin installation.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. OpenClaw releases: openclaw 2026.12.3
+
+**What changed:** OpenClaw releases published the update on 5 Dec 2026. OpenClaw 2026.12.3 adds plugin install safety: a plugin from an interrupted install cannot load until its capabilities have been approved. WhatsApp and Matrix deny messages when an allowlist has no usable entries. Talk offers Gemini 4 Live and Gemini 4 Live Translate, while the default Google Talk model is unchanged.
+
+> Short source excerpt: 2026.12.3 Highlights Plugin install safety. A plugin from an interrupted install cannot load until its capabilities have been approved. &#40;…
+
+**Why it matters:** The release concerns people running OpenClaw with plugins, WhatsApp or Matrix channels, and Talk: an interrupted plugin install stays blocked until its capabilities are approved, and channels with an empty allowlist refuse messages.
+
+**How to verify it:** Check the installed version against 2026.12.3, then read the release notes for the plugin install safety and messaging access rule entries to see whether your setup is affected.
+
+**Uncertainty:** The provided text is truncated and does not state rollout timing, region or price, nor whether the Gemini 4 Talk options are a preview or limited to certain plans.
+
+Source: [openclaw 2026.12.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.3)
+
+### 2. Claude Code releases: v2.1.337
+
+**What changed:** Claude Code releases published the update on 4 Dec 2026. Claude Code v2.1.337 adds /plugin install in the terminal: you type or paste a git, https or owner/repo address to install a plugin and use it right away. The release also adds "Run in background" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers, and adds built&#95;in to the MCP server details that hooks receive.
+
+> Short source excerpt: What's changed Added overflowY="scroll" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress ,…
+
+**Why it matters:** The source says a plugin installed this way can be used right away. It also says background: false in a skill's frontmatter keeps that skill in the conversation, and that the background option is not available on third-party providers.
+
+**How to verify it:** Check the installed version against v2.1.337, then open the terminal and type /plugin install to see whether it accepts a git, https or owner/repo address as the release notes describe.
+
+**Uncertainty:** The text does not say which plugin sources are accepted beyond the three address forms, whether the background option applies to all skills, or when the release reaches everyone.
+
+Source: [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337)
+
+### 3. OpenAI News: Bringing dots to more people in ChatGPT
+
+**What changed:** OpenAI News published the update on 2 Dec 2026. OpenAI says dots are now available with ChatGPT Plus worldwide and that availability is expanding across plans to the European Economic Area, the UK and Switzerland. Dots are available globally on Plus, Pro, Business Standard and Business Premium plans, and are enabled by default on ChatGPT Enterprise. OpenAI also describes an updated mobile experience for Plus, Pro and Business users, where users can pin favorite features and find a new More tab, and ChatGPT Wallet checkout for Plus and Pro users in the U.S.
+
+> Short source excerpt: Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps,…
+
+**Why it matters:** OpenAI presents dots as proactive assistants that take on ongoing responsibilities, learn what matters to the user and act before being asked. Its examples include catching an internet bill increase, noticing a TV price drop and starting a refund request after approval, watching apartment listings, and drafting work follow-ups. The source lists Plus, Pro and Business plans among those with access.
+
+**How to verify it:** Check your ChatGPT plan and region against the source's availability statements, then open the ChatGPT app and tap your dot's profile to see what is in progress and what it is keeping an eye on in the background.
+
+**Uncertainty:** The text gives no dates for the EEA, UK and Switzerland expansion, the dot's own email address or meeting help. It does not state Wallet pricing, and the page is truncated.
+
+Source: [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
+
+### 4. Google AI Blog: Introducing mid-conversation instructions in the Gemini API
+
+**What changed:** Google AI Blog published the update on 3 Dec 2026. Google says mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API. Developers can send a system&#95;input step at any turn, and earlier turns stay cached.
+
+> Short source excerpt: Update system instructions and tools mid-conversation while preserving your prompt cache. Introducing mid-conversation instructions in the Gemini API Dec 03,…
+
+**Why it matters:** For developers running long-running agents, the source says this avoids re-reading the entire conversation and the added cost and latency that come from invalidating the prompt cache.
+
+**How to verify it:** Check that the client uses api&#95;version v1beta and that a system&#95;input step is placed directly before user&#95;input with previous&#95;interaction&#95;id set to the previous turn's ID.
+
+**Uncertainty:** The text does not say when the preview ends, when general availability arrives, what it costs, which regions it covers, or what usage limits apply.
+
+Source: [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates)
+
+### 5. Mistral AI News: GLM-5.4 is now available on Mistral Cloud, on day zero.
+
+**What changed:** Mistral AI News published the update on 2 Dec 2026. Z.ai's GLM-5.4 is available on Mistral Cloud from day zero, the source says. It is the first model built on Z.ai's Loop Transformer architecture, which reuses 28 layers of the GLM-5 base model across two iterations. It supports image input, thinking mode, function calling, structured output and context caching, with a context window of up to 1M tokens and up to 128K output tokens. Model ID is zai-glm-5-4 on EU regional endpoints.
+
+> Short source excerpt: Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window. Engineering GLM-5.4 is now…
+
+**Why it matters:** The source names coding agents, multi-step agents and visual coding as the intended uses, and says customers already building with GLM-5.3 can reach the new model through the same Mistral Cloud API. It lists the same list API pricing as GLM-5.3: $1.4 per million input tokens, $0.14 cached input and $4.4 output.
+
+**How to verify it:** Look for model ID zai-glm-5-4 in Mistral Cloud and compare the listed prices with the source: $1.4 per million input tokens, $0.14 cached input and $4.4 output.
+
+**Uncertainty:** The text does not say whether GLM-5.4 will be offered outside EU regional endpoints, what throughput or rate limits apply, or how committed usage and dedicated capacity are priced.
+
+Source: [GLM-5.4 is now available on Mistral Cloud, on day zero.](https://mistral.ai/news/glm-5-4)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.3) | 5 Dec 2026 |
+| Claude Code releases | [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) | 4 Dec 2026 |
+| OpenAI News | [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | 2 Dec 2026 |
+| Google AI Blog | [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) | 3 Dec 2026 |
+| Mistral AI News | [GLM-5.4 is now available on Mistral Cloud, on day zero.](https://mistral.ai/news/glm-5-4) | 2 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.

@@ -1,0 +1,129 @@
+---
+title: "AI-nyheder, 5. december 2026: openclaw 2026.12.3"
+description: "Dagens AI-overblik har openclaw 2026.12.3 som hovedhistorie og bygger på 5 officielle kilder."
+date: 2026-12-05
+lastUpdated: 2026-12-05
+heroImage:
+  src: "/images/ai-news/2026-12-05.jpg"
+  alt: "Redaktionel illustration om openclaw 2026.12.3"
+  caption: "Redaktionel illustration om openclaw 2026.12.3"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.3"
+  storyFingerprint: "9796d1f8e257ca5cff3bbf5a52b4d2655649654ed8be2507ec66c8a4044f32cb"
+  issueFingerprint: "60a3ba26df5d7b2547654099f5fb7ae47b4302c0d1a2c94c8fb793fbfda2a9c8"
+  sourceSetFingerprint: "c532ed907c33b9ebed53d24b58f864f83dcd3d85e7cbd722ce94c310d9af716e"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+    - "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    - "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+    - "https://mistral.ai/news/glm-5-4"
+sidebar:
+  label: "5. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="60a3ba26df5d7b2547654099f5fb7ae47b4302c0d1a2c94c8fb793fbfda2a9c8">Af SmartBolig.net Redaktionen · <time datetime="2026-12-05">5. december 2026</time> · 5 udvalgte kilder</p>
+
+<p class="ai-news-lede">OpenAI bringer dots til ChatGPT Plus over hele verden og udvider tilgængeligheden på tværs af abonnementer til Det Europæiske Økonomiske Samarbejdsområde, Storbritannien og Schweiz sammen med en opdateret mobiloplevelse og betaling med ChatGPT Wallet til Plus- og Pro-brugere i USA. Z.ai's GLM-5.4 er tilgængelig på Mistral Cloud fra dag et, og Google tilbyder ændringer af systeminstruktioner og værktøjer midt i en samtale i preview i Gemini API. Både OpenClaw og Claude Code udgiver ændringer til plugin-installation.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenClaw releases: openclaw 2026.12.3
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 5. dec. 2026. OpenClaw 2026.12.3 tilføjer sikkerhed ved plugin-installation: et plugin fra en afbrudt installation kan ikke indlæses, før dets kapaciteter er godkendt. WhatsApp og Matrix afviser beskeder, når en allowlist ikke har brugbare poster. Talk tilbyder Gemini 4 Live og Gemini 4 Live Translate, mens standardmodellen for Google Talk er uændret.
+
+> Kort kildeuddrag: 2026.12.3 Highlights Plugin install safety. A plugin from an interrupted install cannot load until its capabilities have been approved. &#40;…
+
+**Hvorfor det er relevant:** Udgivelsen vedrører folk, der kører OpenClaw med plugins, WhatsApp- eller Matrix-kanaler og Talk: en afbrudt plugin-installation forbliver blokeret, indtil dens kapaciteter er godkendt, og kanaler med en tom allowlist afviser beskeder.
+
+**Sådan verificerer du det:** Tjek den installerede version mod 2026.12.3, og læs derefter udgivelsesnoterne for punkterne om plugin-installationssikkerhed og adgangsregler for beskeder for at se, om din opsætning er berørt.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet og angiver ikke udrulningstidspunkt, region eller pris, og heller ikke om Gemini 4-mulighederne i Talk er en forhåndsvisning eller begrænset til bestemte planer.
+
+Kilde: [openclaw 2026.12.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.3)
+
+### 2. Claude Code releases: v2.1.337
+
+**Hvad ændrede sig:** Claude Code releases offentliggjorde opdateringen 4. dec. 2026. Claude Code v2.1.337 tilføjer /plugin install i terminalen: man skriver eller indsætter en git-, https- eller owner/repo-adresse for at installere et plugin og bruge det med det samme. Udgivelsen tilføjer også "Run in background" for en kørende skill i Desktop-, cloud- og Remote Control-sessioner, undtagen hos tredjepartsudbydere, og tilføjer built&#95;in til de MCP-serveroplysninger, som hooks modtager.
+
+> Kort kildeuddrag: What's changed Added overflowY="scroll" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress ,…
+
+**Hvorfor det er relevant:** Kilden siger, at et plugin, der installeres på denne måde, kan bruges med det samme. Den siger også, at background: false i en skills frontmatter holder skillen i samtalen, og at baggrundsindstillingen ikke er tilgængelig hos tredjepartsudbydere.
+
+**Sådan verificerer du det:** Tjek den installerede version mod v2.1.337, og skriv derefter /plugin install i terminalen for at se, om den accepterer en git-, https- eller owner/repo-adresse, som udgivelsesnoterne beskriver.
+
+**Usikkerhed:** Teksten siger ikke, hvilke pluginkilder der accepteres ud over de tre adresseformer, om baggrundsindstillingen gælder for alle skills, eller hvornår udgivelsen når alle.
+
+Kilde: [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337)
+
+### 3. OpenAI News: Bringing dots to more people in ChatGPT
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 2. dec. 2026. OpenAI siger, at dots nu er tilgængelige med ChatGPT Plus over hele verden, og at tilgængeligheden udvides på tværs af abonnementer til Det Europæiske Økonomiske Samarbejdsområde, Storbritannien og Schweiz. Dots er tilgængelige globalt på Plus, Pro, Business Standard og Business Premium, og er aktiveret som standard på ChatGPT Enterprise. OpenAI beskriver også en opdateret mobiloplevelse til Plus-, Pro- og Business-brugere, hvor brugerne kan fastgøre favoritfunktioner og finde en ny More-fane, samt betaling med ChatGPT Wallet til Plus- og Pro-brugere i USA.
+
+> Kort kildeuddrag: Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps,…
+
+**Hvorfor det er relevant:** OpenAI præsenterer dots som proaktive assistenter, der påtager sig løbende opgaver, lærer, hvad der betyder noget for brugeren, og handler, før de bliver spurgt. Eksemplerne omfatter at fange en stigning i internetregningen, opdage en prisnedsættelse på et tv og starte en refusionsanmodning efter godkendelse, holde øje med lejligheder og udarbejde opfølgninger på arbejdet. Kilden nævner Plus-, Pro- og Business-abonnementer blandt dem med adgang.
+
+**Sådan verificerer du det:** Tjek din ChatGPT-plan og din region mod kildens oplysninger om tilgængelighed, og åbn derefter ChatGPT-appen, og tryk på din dot-profil for at se, hvad der er i gang, og hvad den holder øje med i baggrunden.
+
+**Usikkerhed:** Teksten angiver ingen datoer for udvidelsen til Det Europæiske Økonomiske Samarbejdsområde, Storbritannien og Schweiz, dotens egen e-mailadresse eller hjælp til møder. Den angiver ikke prisen for Wallet, og siden er afkortet.
+
+Kilde: [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
+
+### 4. Google AI Blog: Introducing mid-conversation instructions in the Gemini API
+
+**Hvad ændrede sig:** Google AI Blog offentliggjorde opdateringen 3. dec. 2026. Google siger, at ændringer af systeminstruktioner og værktøjer midt i en samtale er tilgængelige i preview i Gemini API via Interactions API. Udviklere kan sende et system&#95;input-trin ved en hvilken som helst tur, og tidligere ture forbliver i cachen.
+
+> Kort kildeuddrag: Update system instructions and tools mid-conversation while preserving your prompt cache. Introducing mid-conversation instructions in the Gemini API Dec 03,…
+
+**Hvorfor det er relevant:** For udviklere, der kører langvarige agenter, siger kilden, at dette undgår at læse hele samtalen igen og de ekstra omkostninger og den forsinkelse, som opstår ved at ugyldiggøre prompt-cachen.
+
+**Sådan verificerer du det:** Kontrollér, at klienten bruger api&#95;version v1beta, og at et system&#95;input-trin placeres direkte før user&#95;input med previous&#95;interaction&#95;id sat til den foregående turs ID.
+
+**Usikkerhed:** Teksten siger ikke, hvornår previewen slutter, hvornår den bliver alment tilgængelig, hvad den koster, hvilke regioner den dækker, eller hvilke brugsgrænser der gælder.
+
+Kilde: [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates)
+
+### 5. Mistral AI News: GLM-5.4 is now available on Mistral Cloud, on day zero.
+
+**Hvad ændrede sig:** Mistral AI News offentliggjorde opdateringen 2. dec. 2026. Z.ai's GLM-5.4 er tilgængelig på Mistral Cloud fra dag et, skriver kilden. Det er den første model bygget på Z.ai's Loop Transformer-arkitektur, som genbruger 28 lag fra GLM-5-basismodellen over to iterationer. Modellen understøtter billedinput, thinking mode, function calling, structured output og context caching med et kontekstvindue på op til 1M tokens og op til 128K output tokens. Model-ID er zai-glm-5-4 på EU-regionale endpoints.
+
+> Kort kildeuddrag: Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window. Engineering GLM-5.4 is now…
+
+**Hvorfor det er relevant:** Kilden nævner coding agents, multi-step agents og visuel kodning som de tilsigtede anvendelser og skriver, at kunder, der allerede bygger med GLM-5.3, kan nå den nye model via samme Mistral Cloud API. Den angiver samme list API-pris som GLM-5.3: $1.4 per million input tokens, $0.14 for cached input og $4.4 for output.
+
+**Sådan verificerer du det:** Slå model-ID zai-glm-5-4 op i Mistral Cloud, og sammenlign de viste priser med kilden: $1.4 per million input tokens, $0.14 for cached input og $4.4 for output.
+
+**Usikkerhed:** Teksten siger ikke, om GLM-5.4 bliver udbudt uden for EU-regionale endpoints, hvilke gennemstrømnings- eller ratelimitter der gælder, eller hvordan committed usage og dedicated capacity prissættes.
+
+Kilde: [GLM-5.4 is now available on Mistral Cloud, on day zero.](https://mistral.ai/news/glm-5-4)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.3) | 5. dec. 2026 |
+| Claude Code releases | [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) | 4. dec. 2026 |
+| OpenAI News | [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | 2. dec. 2026 |
+| Google AI Blog | [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) | 3. dec. 2026 |
+| Mistral AI News | [GLM-5.4 is now available on Mistral Cloud, on day zero.](https://mistral.ai/news/glm-5-4) | 2. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
