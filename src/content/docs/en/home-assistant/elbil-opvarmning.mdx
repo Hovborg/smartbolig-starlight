@@ -1,13 +1,13 @@
 ---
 title: EV Preheating in Winter
-description: Automatic preheating of your electric vehicle when temperatures drop. Save battery and step into a warm car every morning with Home Assistant.
+description: Schedule EV preheating for departure, and use Home Assistant to monitor temperature and battery and send notifications.
 ---
 
 import { Steps, Aside, Tabs, TabItem, Card, CardGrid, Badge } from '@astrojs/starlight/components';
 
 <Badge text="Easy" variant="success" /> <Badge text="15 min" variant="note" />
 
-Never step into a freezing car again! This guide shows how to automatically preheat your electric vehicle when temperatures drop - while saving battery by only heating when necessary.
+Plan preheating for when you need to leave. Use the car’s built-in departure schedule when available, and let Home Assistant show temperature and battery level or send a notification.
 
 ## Why Automatic Preheating?
 
@@ -56,51 +56,19 @@ With a typical EV integration you get these entities:
 
 | Entity | Type | Description |
 |--------|------|-------------|
-| `climate.car_climate` | Climate | Turn climate on/off |
 | `sensor.car_inside_temperature` | Sensor | Interior temperature |
 | `sensor.car_outside_temperature` | Sensor | Exterior temperature |
 | `sensor.car_battery_level` | Sensor | Battery level in % |
 | `sensor.car_charging` | Sensor | Charging status |
-| `select.car_seat_heater_*` | Select | Seat heater (off/low/medium/high) |
 
 ## Automations
 
 ### 1. Automatic Heating Below Freezing
 
-The most important automation - turn on climate automatically when it's freezing:
+Do not use frost alone to start and stop cabin climate. Instead, set a departure time in the car or the manufacturer’s app when supported. On a Tesla Model 3 (2017–2023), use **Schedule → Precondition**. The car works out when to start preparing the cabin and battery. [See Tesla’s scheduled preconditioning instructions](https://www.tesla.com/ownersmanual/2017_2023_model3/da_dk/GUID-76995CEC-6402-4BFF-99FA-CEFA36E64A19.html).
 
-```yaml
-automation:
-  - alias: "Car: Heating below 0 degrees"
-    description: "Turns on car climate when temperature is below 0°C for 1 minute"
-    mode: single
-    trigger:
-      - platform: numeric_state
-        entity_id: sensor.car_inside_temperature
-        below: 0
-        for:
-          minutes: 1
-    condition:
-      # Only if battery is above 40%
-      - condition: numeric_state
-        entity_id: sensor.car_battery_level
-        above: 40
-    action:
-      # Turn on climate
-      - action: climate.turn_on
-        target:
-          entity_id: climate.car_climate
-      # Wait 15 minutes
-      - delay:
-          minutes: 15
-      # Turn off again
-      - action: climate.turn_off
-        target:
-          entity_id: climate.car_climate
-```
-
-<Aside type="caution" title="Battery condition">
-We check that the battery is above 40% before heating. Adjust this value to your needs - you don't want to drain the battery completely!
+<Aside type="caution" title="Did you install the old frost automation?">
+Disable the old example that switches climate off after 15 minutes. A climate-off command can also end Dog Mode if you enabled it in the meantime. Check other climate automations for the same conflict.
 </Aside>
 
 ### 2. Cold Car Notification (at night)
@@ -132,131 +100,15 @@ automation:
 
 ### 3. Cooling in High Temperature (summer)
 
-Bonus: Keep the car cool in summer:
-
-```yaml
-automation:
-  - alias: "Car: Cooling above 30 degrees"
-    description: "Turns on AC when temperature is above 30°C"
-    mode: single
-    trigger:
-      - platform: numeric_state
-        entity_id: sensor.car_inside_temperature
-        above: 30
-        for:
-          seconds: 20
-    condition:
-      - condition: numeric_state
-        entity_id: sensor.car_battery_level
-        above: 40
-    action:
-      - service: climate.set_temperature
-        target:
-          entity_id: climate.car_climate
-        data:
-          temperature: 20
-          hvac_mode: "cool"
-
-  - alias: "Car: Turn off cooling below 20 degrees"
-    description: "Turns off AC when temperature is below 20°C"
-    mode: single
-    trigger:
-      - platform: numeric_state
-        entity_id: sensor.car_inside_temperature
-        below: 20
-        for:
-          minutes: 2
-    action:
-      - service: climate.turn_off
-        target:
-          entity_id: climate.car_climate
-```
+Use the car’s own schedule or app to cool the cabin before departure. If you only need to know that the car is hot, use a Home Assistant notification without sending climate commands.
 
 ### 4. Morning Preheating on Weekdays
 
-Preheat the car automatically before work:
-
-```yaml
-automation:
-  - alias: "Car: Morning preheating"
-    description: "Preheats the car at 07:00 on weekdays when cold"
-    mode: single
-    trigger:
-      - platform: time
-        at: "07:00:00"
-    condition:
-      - condition: time
-        weekday:
-          - mon
-          - tue
-          - wed
-          - thu
-          - fri
-      # Only if it's cold
-      - condition: numeric_state
-        entity_id: sensor.car_inside_temperature
-        below: 10
-      # Only if battery is OK
-      - condition: numeric_state
-        entity_id: sensor.car_battery_level
-        above: 30
-    action:
-      - action: climate.turn_on
-        target:
-          entity_id: climate.car_climate
-      - service: notify.mobile_app_your_phone
-        data:
-          title: "Car is preheating"
-          message: >
-            Temp: {{ states("sensor.car_inside_temperature") }}°C
-            → Ready in 15 min
-      - delay:
-          minutes: 15
-      - action: climate.turn_off
-        target:
-          entity_id: climate.car_climate
-```
+Select the relevant weekdays and departure time in the car’s schedule. If your car has no departure schedule, Home Assistant can remind you to start climate manually in the manufacturer’s app.
 
 ### 5. Seat Heaters When Cold
 
-Turn on seat heaters automatically with climate:
-
-```yaml
-automation:
-  - alias: "Car: Seat heaters when freezing"
-    description: "Turns on seat heaters when climate activates in freezing conditions"
-    mode: single
-    trigger:
-      - platform: state
-        entity_id: climate.car_climate
-        to: "heat_cool"
-    condition:
-      - condition: numeric_state
-        entity_id: sensor.car_inside_temperature
-        below: 5
-    action:
-      # Turn on seat heaters on both front seats
-      - service: select.select_option
-        target:
-          entity_id: select.car_seat_heater_front_left
-        data:
-          option: "high"
-      - service: select.select_option
-        target:
-          entity_id: select.car_seat_heater_front_right
-        data:
-          option: "high"
-      # Set to medium after 5 min
-      - delay:
-          minutes: 5
-      - service: select.select_option
-        target:
-          entity_id:
-            - select.car_seat_heater_front_left
-            - select.car_seat_heater_front_right
-        data:
-          option: "medium"
-```
+Use the car’s seat-heater settings if supported. Seat heating is not a substitute for clearing the windows.
 
 ## Dashboard Cards
 
@@ -275,26 +127,13 @@ entities:
   - entity: sensor.car_battery_level
     name: Battery
     icon: mdi:battery
-  - entity: climate.car_climate
-    name: Climate
   - entity: sensor.car_charging
     name: Charging
 ```
 
 ### Climate Control Card
 
-```yaml
-type: thermostat
-entity: climate.car_climate
-name: Car Climate
-features:
-  - type: climate-preset-modes
-    preset_modes:
-      - "off"
-      - "on"
-      - "dog"
-      - "camp"
-```
+Use the car’s app for climate control. The dashboard example here only displays readings and charging status.
 
 ### Gauge Card
 
@@ -314,53 +153,11 @@ needle: true
 
 ## Tesla-Specific Preset Modes
 
-Tesla has special preset modes:
-
-| Mode | Description |
-|------|-------------|
-| `off` | Climate off |
-| `on` | Normal heating/cooling |
-| `dog` | Dog mode - maintains comfortable temp and shows message on screen |
-| `camp` | Camp mode - maintains climate and power to devices |
-
-```yaml
-# Activate dog mode
-service: climate.set_preset_mode
-target:
-  entity_id: climate.car_climate
-data:
-  preset_mode: "dog"
-```
-
-<Aside type="tip" title="Dog Mode">
-Perfect when leaving your dog in the car briefly. The screen shows "My owner will be back soon" and the temperature is kept comfortable.
-</Aside>
+Use the car’s built-in Dog Mode and follow [Tesla’s safety instructions](https://www.tesla.com/ownersmanual/2017_2023_model3/da_dk/GUID-4F3599A1-20D9-4A49-B4A0-5261F957C096.html). Confirm in the Tesla app that Dog Mode stays active and monitor cabin temperature. Do not rely on a Home Assistant automation as a substitute. A remote climate-off command can also end Dog Mode.
 
 ## Helpers for Advanced Control
 
-### Input for Heating Time
-
-```yaml
-input_datetime:
-  car_heating_time:
-    name: "Car heating time"
-    has_date: false
-    has_time: true
-    icon: mdi:car-clock
-```
-
-### Input for Minimum Battery
-
-```yaml
-input_number:
-  car_min_battery_heating:
-    name: "Minimum battery for heating"
-    min: 20
-    max: 80
-    step: 5
-    unit_of_measurement: "%"
-    icon: mdi:battery-alert
-```
+If you want a reminder before departure, use a time helper to trigger a notification. It should not turn vehicle climate on or off.
 
 ## Tips
 
@@ -369,7 +166,7 @@ If you have solar panels, the [guide to solar panels and a battery](/en/home-ass
 ### Optimize Battery Usage
 
 1. **Preheat while plugged in** - Use grid power, not battery
-2. **Set time limit** - 15-20 minutes is typically enough
+2. **Schedule for departure**: Let the car work out when to start.
 3. **Check battery first** - Avoid heating at low battery
 4. **Use seat heaters** - Uses less power than cabin heating
 
@@ -398,7 +195,7 @@ If you have solar panels, the [guide to solar panels and a battery](/en/home-ass
 </Aside>
 
 <Aside type="tip" title="Too much battery usage?">
-Reduce heating time from 15 to 10 minutes, or set a higher battery threshold (e.g., 50% instead of 40%).
+Check the car’s departure schedule and whether it can precondition while plugged in.
 </Aside>
 
 ## Next Steps
