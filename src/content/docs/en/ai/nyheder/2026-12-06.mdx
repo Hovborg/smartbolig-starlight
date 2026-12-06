@@ -1,0 +1,113 @@
+---
+title: "AI News, 6 December 2026: openclaw 2026.10.35"
+description: "Today's AI brief leads with openclaw 2026.10.35 and draws on 4 official sources."
+date: 2026-12-06
+lastUpdated: 2026-12-06
+heroImage:
+  src: "/images/ai-news/2026-12-06.jpg"
+  alt: "Editorial illustration about openclaw 2026.10.35"
+  caption: "Editorial illustration about openclaw 2026.10.35"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.10.35"
+  storyFingerprint: "9d6e8749f3eb81f1124889b8ee5f6013e3e7179767389e64ae6aed7534ec059e"
+  issueFingerprint: "d385fa73aa61c22d8f6a1b36d687686967d765269ce95c118827562e75dbe3b8"
+  sourceSetFingerprint: "66443c13ce43783714df46bb32095bb26762761ad5c592de647bbcb2675fcc4f"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.10.35"
+    - "https://openai.com/business/customer-stories/momentic"
+    - "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    - "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026"
+sidebar:
+  label: "6 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="d385fa73aa61c22d8f6a1b36d687686967d765269ce95c118827562e75dbe3b8">By SmartBolig.net Editorial · <time datetime="2026-12-06">6 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">Anthropic's Jared Kaplan published Anthropic's pretraining loss curve in response to OpenAI chief scientist Jakub Pachocki's proposal that labs adopt common limits based on loss and other measurements, listing three drawbacks of loss as a limit. The issue also covers OpenClaw 2026.10.35, a gateway-only extended-stable release focused on reliability and security fixes, Momentic's self-maintaining test suites powered by GPT-6.2 Sol and GPT-6 Luna, and Google's analysis of Gemini holiday trends.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. OpenClaw releases: openclaw 2026.10.35
+
+**What changed:** OpenClaw releases published the update on 6 Dec 2026. OpenClaw 2026.10.35 is a gateway-only extended-stable release, which the source calls its current equivalent to LTS. It updates the Gateway and official npm plugins from 2026.10.34 and includes the core npm package and Gateway Docker images, but no native-app releases. The source states that the latest version at the time of this release is 2026.12.3.
+
+> Short source excerpt: This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from the end…
+
+**Why it matters:** The release targets Gateway deployments: the source describes it as gateway-only and says the patch focuses on reliability and security fixes rather than new features, including security hardening for agent progress narration and fixes for Gateway crashes, restarts and provider requests.
+
+**How to verify it:** Check which version your Gateway and official npm plugins run: the source says this patch updates them from 2026.10.34, and that it ships no native-app releases, so native apps are not part of this update.
+
+**Uncertainty:** The provided text is truncated in the model-selection section, so the full list of changes there is unknown. The source does not say when native-app releases will follow or how the rollout is scheduled.
+
+Source: [openclaw 2026.10.35](https://github.com/openclaw/openclaw/releases/tag/v2026.10.35)
+
+### 2. OpenAI News: Momentic builds software tests that adapt as products change
+
+**What changed:** OpenAI News published the update on 2 Dec 2026. Momentic, a North America technology startup, uses GPT-6.2 Sol and GPT-6 Luna to power self-maintaining software test suites. Its agents identify new workflows, update tests when workflows change, diagnose failures and repair them. The same models power Mo, an AI QA engineer that tests web, mobile and desktop apps, plans test cases on GPT-6.2 Sol and runs them in parallel with GPT-6 Luna handling actions, and returns reproduced bugs with repro steps, network and console logs and a video recording.
+
+> Short source excerpt: Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.…
+
+**Why it matters:** The source frames this for engineering teams: Momentic says its agents take on test maintenance and discovery of new flows so engineers do not have to manage every change themselves, freeing them to build. In QA Bench, a public benchmark, Mo found 4.6x as many labeled bugs as Claude Code's best setup.
+
+**How to verify it:** The source calls QA Bench a public benchmark where agents test four popular open-source apps with the same brief and time limit and no access to the source code, scored against bugs labeled by humans. A reader can read that benchmark to see how the 4.6x figure was scored.
+
+**Uncertainty:** The text is truncated and does not say what the self-maintaining suites cost, when they became generally available, or which regions and plans they cover. It also does not give per-test accuracy or limits.
+
+Source: [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic)
+
+### 3. Anthropic News: Measuring model capabilities for pacing the frontier
+
+**What changed:** Anthropic News published the update on 4 Dec 2026. Anthropic's Jared Kaplan published Anthropic's pretraining loss curve, responding to OpenAI chief scientist Jakub Pachocki, who proposed labs adopt common limits based on loss and other measurements. Kaplan lists three drawbacks of loss as a limit: it misses capability gains from reinforcement learning, it is easy to game, and limiting pretraining loss would push labs toward more RL.
+
+> Short source excerpt: Measuring model capabilities for pacing the frontier Published Dec 4, 2026 Topics Scaling laws Benchmarks Training Transparency Race to the…
+
+**Why it matters:** The article is aimed at AI labs and researchers discussing shared measures for pacing frontier development. Kaplan argues loss alone does not determine capability: Claude 3.5, 3.6 and 3.7 Sonnet have near-identical pretraining loss but AECI scores of 130, 133 and 140.
+
+**How to verify it:** In the article's Figure 2, compare the AECI values listed for Claude 3.5, 3.6 and 3.7 Sonnet, 130, 133 and 140, against the statement that their pretraining losses are near-identical.
+
+**Uncertainty:** The provided text is truncated before Kaplan's overall recommendations. It does not say whether Anthropic has committed to any limit, what thresholds would apply, or how a combined capability metric would be defined.
+
+Source: [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+
+### 4. Google AI Blog: 3 Gemini holiday trends — and prompts to try
+
+**What changed:** Google AI Blog published the update on 3 Dec 2026. Google published an analysis of aggregate, de-identified Gemini app data from the past month across the U.S., showing three holiday themes: gift shopping, travel planning and last-minute ingredient swaps. Gift queries for moms outpaced those for dads by roughly three to two, and popular budgets included $100 for significant others and $25 for group gift exchanges. On Thanksgiving Day, ingredient-swap questions ran nearly four times their typical daily level, peaking between 11 a.m. and noon ET.
+
+> Short source excerpt: See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.…
+
+**Why it matters:** Google says the Gemini app tools help save time on shopping, planning and preparing meals, and that the published prompts can be tried to stay organized and reduce stress during the busy season. The data covers U.S. users of the Gemini app.
+
+**How to verify it:** Open the Gemini app and try one of the prompts the post lists, for example the Secret Santa prompt asking for five crowd-pleasing gifts under $25 for a coworker, and see whether the answer stays within that budget.
+
+**Uncertainty:** The text does not describe how the aggregate data was collected or weighted, whether the trends extend beyond the U.S., or which Gemini versions and languages the prompts work in. The final prompt is cut off, so its remaining content is unknown.
+
+Source: [3 Gemini holiday trends — and prompts to try](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.10.35](https://github.com/openclaw/openclaw/releases/tag/v2026.10.35) | 6 Dec 2026 |
+| OpenAI News | [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic) | 2 Dec 2026 |
+| Anthropic News | [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | 4 Dec 2026 |
+| Google AI Blog | [3 Gemini holiday trends — and prompts to try](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) | 3 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.

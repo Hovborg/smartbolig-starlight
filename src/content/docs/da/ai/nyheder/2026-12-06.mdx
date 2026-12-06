@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 6. december 2026: openclaw 2026.10.35"
+description: "Dagens AI-overblik har openclaw 2026.10.35 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-06
+lastUpdated: 2026-12-06
+heroImage:
+  src: "/images/ai-news/2026-12-06.jpg"
+  alt: "Redaktionel illustration om openclaw 2026.10.35"
+  caption: "Redaktionel illustration om openclaw 2026.10.35"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.10.35"
+  storyFingerprint: "9d6e8749f3eb81f1124889b8ee5f6013e3e7179767389e64ae6aed7534ec059e"
+  issueFingerprint: "d385fa73aa61c22d8f6a1b36d687686967d765269ce95c118827562e75dbe3b8"
+  sourceSetFingerprint: "66443c13ce43783714df46bb32095bb26762761ad5c592de647bbcb2675fcc4f"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.10.35"
+    - "https://openai.com/business/customer-stories/momentic"
+    - "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    - "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026"
+sidebar:
+  label: "6. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="d385fa73aa61c22d8f6a1b36d687686967d765269ce95c118827562e75dbe3b8">Af SmartBolig.net Redaktionen · <time datetime="2026-12-06">6. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">Anthropics Jared Kaplan har offentliggjort Anthropics kurve for pretraining loss som svar på OpenAIs chefvidenskabsmand Jakub Pachockis forslag om, at laboratorier vedtager fælles grænser baseret på loss og andre målinger, og nævner tre ulemper ved at bruge loss som grænse. Udgaven dækker også OpenClaw 2026.10.35, en gateway-only extended-stable-udgivelse med fokus på pålideligheds- og sikkerhedsrettelser, Momentics selvvedligeholdende testsuiter drevet af GPT-6.2 Sol og GPT-6 Luna samt Googles analyse af juletrends i Gemini.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenClaw releases: openclaw 2026.10.35
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 6. dec. 2026. OpenClaw 2026.10.35 er en gateway-only extended-stable-udgivelse, som kilden kalder deres nuværende svar på LTS. Den opdaterer Gateway og officielle npm-plugins fra 2026.10.34 og indeholder kerne-npm-pakken og Gateway-Docker-images, men ingen native-app-udgivelser. Kilden angiver, at den nyeste version på udgivelsestidspunktet er 2026.12.3.
+
+> Kort kildeuddrag: This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from the end…
+
+**Hvorfor det er relevant:** Udgivelsen er rettet mod Gateway-installationer: kilden beskriver den som gateway-only og skriver, at patchen fokuserer på pålideligheds- og sikkerhedsrettelser frem for nye funktioner, blandt andet sikkerhedshærdning af agent-progress-narration og rettelser til Gateway-nedbrud, genstarter og provider-forespørgsler.
+
+**Sådan verificerer du det:** Tjek, hvilken version din Gateway og dine officielle npm-plugins kører: kilden siger, at denne patch opdaterer dem fra 2026.10.34, og at den ikke indeholder native-app-udgivelser, så native-apps er ikke en del af denne opdatering.
+
+**Usikkerhed:** Den medsendte tekst er afskåret i afsnittet om modelvalg, så den fulde liste af ændringer der er ukendt. Kilden siger ikke, hvornår native-app-udgivelser følger, eller hvordan udrulningen er planlagt.
+
+Kilde: [openclaw 2026.10.35](https://github.com/openclaw/openclaw/releases/tag/v2026.10.35)
+
+### 2. OpenAI News: Momentic builds software tests that adapt as products change
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 2. dec. 2026. Momentic, en teknologistartup i Nordamerika, bruger GPT-6.2 Sol og GPT-6 Luna til at drive selvvedligeholdende softwaresuiter til test. Dets agenter identificerer nye arbejdsgange, opdaterer tests når arbejdsgange ændrer sig, diagnosticerer fejl og reparerer dem. De samme modeller driver Mo, en AI-QA-ingeniør, der tester web-, mobil- og desktop-apps, planlægger testcases på GPT-6.2 Sol og kører dem parallelt, mens GPT-6 Luna håndterer handlinger, og returnerer gengivede fejl med repro-trin, netværks- og konsollogs og en videooptagelse.
+
+> Kort kildeuddrag: Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.…
+
+**Hvorfor det er relevant:** Kilden beskriver dette for ingeniørteams: Momentic siger, at agenterne tager sig af testvedligeholdelse og finder nye arbejdsgange, så ingeniørerne ikke selv skal håndtere hver ændring, hvilket frigør dem til at bygge. I QA Bench, en offentlig benchmark, fandt Mo 4.6x så mange mærkede fejl som Claude Codes bedste opsætning.
+
+**Sådan verificerer du det:** Kilden kalder QA Bench en offentlig benchmark, hvor agenter tester fire populære open source-apps med samme briefing og tidsgrænse og uden adgang til kildekoden, og hvor rapporterne vurderes mod fejl, som mennesker har mærket. Læseren kan gå til den benchmark for at se, hvordan 4.6x-tallet er scoret.
+
+**Usikkerhed:** Teksten er afkortet og siger ikke, hvad de selvvedligeholdende suiter koster, hvornår de blev alment tilgængelige, eller hvilke regioner og planer de dækker. Den angiver heller ikke nøjagtighed pr. test eller grænser.
+
+Kilde: [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic)
+
+### 3. Anthropic News: Measuring model capabilities for pacing the frontier
+
+**Hvad ændrede sig:** Anthropic News offentliggjorde opdateringen 4. dec. 2026. Anthropics Jared Kaplan har offentliggjort Anthropics kurve for pretraining loss som svar på OpenAIs chefvidenskabsmand Jakub Pachocki, der foreslog, at laboratorier vedtager fælles grænser baseret på loss og andre målinger. Kaplan nævner tre ulemper ved at bruge loss som grænse: det fanger ikke de gevinster i formåen, som reinforcement learning giver, det er let at manipulere, og en grænse for pretraining loss vil skubbe laboratorier mod mere RL.
+
+> Kort kildeuddrag: Measuring model capabilities for pacing the frontier Published Dec 4, 2026 Topics Scaling laws Benchmarks Training Transparency Race to the…
+
+**Hvorfor det er relevant:** Artiklen er rettet mod AI-laboratorier og forskere, der drøfter fælles mål for at styre udviklingen af fronten. Kaplan argumenterer for, at loss alene ikke afgør formåen: Claude 3.5, 3.6 og 3.7 Sonnet har næsten identisk pretraining loss, men AECI-score på 130, 133 og 140.
+
+**Sådan verificerer du det:** I artiklens figur 2 kan du sammenligne AECI-værdierne for Claude 3.5, 3.6 og 3.7 Sonnet, 130, 133 og 140, med oplysningen om, at deres pretraining loss er næsten identisk.
+
+**Usikkerhed:** Den medfølgende tekst er afskåret før Kaplans samlede anbefalinger. Den siger ikke, om Anthropic har forpligtet sig til nogen grænse, hvilke tærskler der ville gælde, eller hvordan en samlet måling af formåen skulle defineres.
+
+Kilde: [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+
+### 4. Google AI Blog: 3 Gemini holiday trends — and prompts to try
+
+**Hvad ændrede sig:** Google AI Blog offentliggjorde opdateringen 3. dec. 2026. Google har offentliggjort en analyse af aggregerede, afidentificerede data fra Gemini-appen fra den seneste måned i USA, som viser tre juletemaer: gaveshopping, rejseplanlægning og hurtige ingrediensudskiftninger. Gaverelaterede forespørgsler om mødre overgik dem om fædre med cirka tre til to, og populære budgetter var blandt andet $100 til partnere og $25 til gruppegaver. På Thanksgiving Day var spørgsmål om ingrediensudskiftninger næsten fire gange deres normale daglige niveau og toppede mellem kl. 11 og 12 ET.
+
+> Kort kildeuddrag: See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.…
+
+**Hvorfor det er relevant:** Google skriver, at værktøjerne i Gemini-appen hjælper med at spare tid på shopping, planlægning og madlavning, og at de offentliggjorte prompts kan bruges til at holde overblik og mindske stress i den travle sæson. Dataene dækker brugere af Gemini-appen i USA.
+
+**Sådan verificerer du det:** Åbn Gemini-appen, og prøv en af de prompts, som opslaget viser, for eksempel Secret Santa-prompten, der beder om fem gaver til under $25 til en kollega, og se, om svaret holder sig inden for budgettet.
+
+**Usikkerhed:** Teksten beskriver ikke, hvordan de aggregerede data er indsamlet eller vægtet, om tendenserne rækker ud over USA, eller hvilke Gemini-versioner og sprog prompterne virker i. Den sidste prompt er afskåret, så resten af dens indhold er ukendt.
+
+Kilde: [3 Gemini holiday trends — and prompts to try](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.10.35](https://github.com/openclaw/openclaw/releases/tag/v2026.10.35) | 6. dec. 2026 |
+| OpenAI News | [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic) | 2. dec. 2026 |
+| Anthropic News | [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | 4. dec. 2026 |
+| Google AI Blog | [3 Gemini holiday trends — and prompts to try](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) | 3. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
