@@ -1,0 +1,113 @@
+---
+title: "AI News, 9 December 2026: Claude Code v2.1.340"
+description: "Today's AI brief leads with Claude Code v2.1.340 and draws on 4 official sources."
+date: 2026-12-09
+lastUpdated: 2026-12-09
+heroImage:
+  src: "/images/ai-news/2026-12-09.jpg"
+  alt: "Editorial illustration about Claude Code v2.1.340"
+  caption: "Editorial illustration about Claude Code v2.1.340"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "Claude Code v2.1.340"
+  storyFingerprint: "571d8f31c4d356fecaa73215c9d653cc87a48068d4493599451254235876ee99"
+  issueFingerprint: "9ad8624fd4d9b6cba6492e483f789c51c7ea83da3b342f2513386fc4f209903d"
+  sourceSetFingerprint: "556792ab921fb6f63ae7cef99f4fe13b0611035ca917d0689e4997b9c7df0e6f"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
+    - "https://github.com/openai/codex/releases/tag/rust-v0.175.0"
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.3"
+    - "https://blog.google/products-and-platforms/products/search/nano-banana-3-search"
+sidebar:
+  label: "9 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="9ad8624fd4d9b6cba6492e483f789c51c7ea83da3b342f2513386fc4f209903d">By SmartBolig.net Editorial · <time datetime="2026-12-09">9 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">Google is rolling out Nano Banana 3, which it calls its best and most precise image model yet, globally in Google Search, with support for transparent backgrounds and improvements in instruction following, character consistency and real-world knowledge. Also in this issue: Claude Code v2.1.340 adds lockedEffortLevel to managed settings and Google sign-in for organizations on Vertex AI, Codex 0.175.0 can run Cloud tasks from scripts with codex exec --cloud, and openclaw 2026.12.6-beta.3 brings fixes for sessions, installs and updates.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. Claude Code releases: v2.1.340
+
+**What changed:** Claude Code releases published the update on 8 Dec 2026. Claude Code v2.1.340 adds lockedEffortLevel to managed settings, so admins can lock the effort level for their organization. It adds Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console, used instead of your own gcloud credentials. Gateway adds managed.require&#95;loaded&#95;settings, which refuses requests from people whose Claude Code hasn't loaded the organization's settings, and adds sign-ins, IP addresses and user agents to audit events.
+
+> Short source excerpt: What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in…
+
+**Why it matters:** For organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console, Google sign-in in /login is used instead of your own gcloud credentials. Admins can lock the effort level for their organization, and Gateway refuses requests from Claude Code installations that have not loaded the organization's settings.
+
+**How to verify it:** Check that Claude Code reports version v2.1.340, then look in managed settings for lockedEffortLevel and in the Gateway settings for managed.require&#95;loaded&#95;settings, the two keys the source names.
+
+**Uncertainty:** The text does not say when v2.1.340 rolls out, which four Claude Desktop settings besides chatTabEnabled get startup warnings, or what the truncated sections on the self-hosted runner contain. It also does not say whether lockedEffortLevel or the Gateway keys are available outside managed organizations.
+
+Source: [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)
+
+### 2. OpenAI Codex releases: 0.175.0
+
+**What changed:** OpenAI Codex releases published the update on 9 Dec 2026. Codex 0.175.0 adds running Cloud tasks from scripts with codex exec --cloud, resuming existing Cloud threads and streaming results as JSON. /diff now shows staged, unstaged and untracked changes across the entire worktree, even from a subdirectory. tui.max&#95;conversation&#95;width in config.toml limits conversation and prompt box width on wide terminals. Agent Plugins can declare hooks in plugin.json using the existing hook approval flow. The legacy codex cloud and codex apply commands were removed.
+
+> Short source excerpt: New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as…
+
+**Why it matters:** For users who run Codex from scripts or a terminal: Cloud tasks can now be started non-interactively with codex exec --cloud, and the release notes say the legacy codex cloud and codex apply commands were removed, with codex exec --cloud given as the replacement for non-interactive Cloud runs.
+
+**How to verify it:** Run /diff from a subdirectory of a repository and check whether staged, unstaged and untracked changes across the entire worktree are listed.
+
+**Uncertainty:** The text does not say which platforms or plans codex exec --cloud requires, whether the removed commands still work anywhere, or what hooks in plugin.json can do beyond using the existing approval flow.
+
+Source: [0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0)
+
+### 3. OpenClaw releases: openclaw 2026.12.6-beta.3
+
+**What changed:** OpenClaw releases published the update on 8 Dec 2026. openclaw 2026.12.6-beta.3 is a beta release with fixes for sessions, installs and updates. Fresh cloud sessions keep their first queued turn, child waits stay closed after the requester finishes, and large session lists return complete pages. Git installs verify the requested commit, npm installs stay on the selected registry and beta version, and a second OpenClaw installation no longer causes a false update refusal. The release also lists fixes for gateway policy on direct tool calls, WhatsApp approvals, Discord queued replies and diagnostics redaction.
+
+> Short source excerpt: 2026.12.6-beta.3 Highlights More reliable sessions. Fresh cloud sessions keep their first queued turn, child waits stay closed after the requester…
+
+**Why it matters:** The release notes present these as reliability fixes: sessions, installs and updates are described as more reliable. The changes target people running OpenClaw, including Git and npm installs and setups with a second OpenClaw installation. The source does not describe consequences for other users.
+
+**How to verify it:** Check the installed version against 2026.12.6-beta.3, and if you install from npm, confirm the install stays on the registry and beta version you selected. For Git installs, the notes say the requested commit is verified.
+
+**Uncertainty:** The text is truncated, so the full list of changes is not visible. It does not say when the beta becomes a stable release, which regions or platforms are covered, or whether any of these fixes change behaviour for existing setups.
+
+Source: [openclaw 2026.12.6-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.3)
+
+### 4. Google AI Blog: Create and edit images in Search with Nano Banana 3, our best image model yet.
+
+**What changed:** Google AI Blog published the update on 8 Dec 2026. Nano Banana 3, which Google calls its best and most precise image model yet, is rolling out globally in Google Search. It adds support for transparent backgrounds and improvements in instruction following, character consistency and real-world knowledge. Users can ask Search to create an image, upload one through the plus &#40;+&#41; menu in the Search box or AI Mode, or use the Create option in Google Lens.
+
+> Short source excerpt: Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's…
+
+**Why it matters:** Google says the model was built to give people more precision and control, so they can edit and refine images until they look just right. The company also says transparent backgrounds make it easier to get the exact image you want, directly in Search.
+
+**How to verify it:** Ask Google Search to create an image, or look for the plus &#40;+&#41; menu in the Search box or in AI Mode, where an image can be uploaded for editing. The Create option in Google Lens is the third entry point the post names.
+
+**Uncertainty:** The text does not say whether the global rollout is complete, which countries or accounts get it first, whether there is a price or usage limit, or how long uploaded images are kept.
+
+Source: [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| Claude Code releases | [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) | 8 Dec 2026 |
+| OpenAI Codex releases | [0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0) | 9 Dec 2026 |
+| OpenClaw releases | [openclaw 2026.12.6-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.3) | 8 Dec 2026 |
+| Google AI Blog | [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search) | 8 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.
