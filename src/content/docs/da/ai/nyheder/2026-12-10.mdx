@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 10. december 2026: openclaw 2026.12.9-beta.3"
+description: "Dagens AI-overblik har openclaw 2026.12.9-beta.3 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-10
+lastUpdated: 2026-12-10
+heroImage:
+  src: "/images/ai-news/2026-12-10.jpg"
+  alt: "Redaktionel illustration om openclaw 2026.12.9-beta.3"
+  caption: "Redaktionel illustration om openclaw 2026.12.9-beta.3"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.9-beta.3"
+  storyFingerprint: "6b0cbd381b3f8d56bd4020926853067aed9af55b9c0b34acd0846e497d367e23"
+  issueFingerprint: "00f8c9adaad88f8abda647883ac4620f9eea13e5b81def8198ac8ccb0a93375f"
+  sourceSetFingerprint: "9554dd29ee37f398d574290cfd581d8d1fb2d8165325b10390f1ecc7926c1ef6"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.3"
+    - "https://github.com/openai/codex/releases/tag/rust-v0.176.0"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+    - "https://www.home-assistant.io/blog/2026/12/10/wago-joins-works-with-home-assistant"
+sidebar:
+  label: "10. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="00f8c9adaad88f8abda647883ac4620f9eea13e5b81def8198ac8ccb0a93375f">Af SmartBolig.net Redaktionen · <time datetime="2026-12-10">10. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">Dagens udgave handler om openclaw 2026.12.9-beta.3, der holder applikationspreviews adskilt fra Gatewayen og begrænser enhedsopsætningskoder til administratorer, sammen med Codex 0.176.0, hvor godkendelsesanmodninger nu som standard går direkte til dig, og Claude Code v2.1.341, der tilføjer customHeadersHelper til gateways, der har brug for et kortlivet token. WAGO er også blevet en del af Works with Home Assistant med seks Matter-baserede enheder.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenClaw releases: openclaw 2026.12.9-beta.3
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 10. dec. 2026. Version 2026.12.9-beta.3 af openclaw oplister disse ændringer: applikationspreviews holdes adskilt fra Gatewayen, kun administratorer kan oprette enhedsopsætningskoder, og lange streaming-svar, afsluttede agentkørsler og fuldførte Codex-ture beholder mindre hukommelse i Gatewayen. Store sessionslister forbliver responsive, og subagent-batches returnerer komplette svar, mens en overordnet chat fortsætter. MCP viser inputformularer, når et værktøj beder om mere information, og CLI-transskription accepterer MP4-optagelser med kun lyd.
+
+> Kort kildeuddrag: 2026.12.9-beta.3 Highlights Application previews stay separate from the Gateway &#40; #217182 &#41; Thanks @<wbr/>joshavant . Only administrators can create device…
+
+**Hvorfor det er relevant:** Kilden beskriver disse som pålideligheds- og arbejdsgangseffekter: mindre hukommelse holdt i Gatewayen til lange svar og afsluttede kørsler, sessionslister der forbliver responsive, og Windows-backups der kan færdiggøres, mens Codex er optaget. Enhedsopsætningskoder er begrænset til administratorer.
+
+**Sådan verificerer du det:** Kontroller, at den installerede build er 2026.12.9-beta.3, og læs derefter udgivelsesnoterne for de anførte punkter, for eksempel #215520 om enhedsopsætningskoder og #216362 om hukommelse i Gatewayen.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet. Den siger ikke, hvornår eller om ændringerne når en stabil udgivelse, hvilke platforme der er dækket, eller hvad betaen koster.
+
+Kilde: [openclaw 2026.12.9-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.3)
+
+### 2. OpenAI Codex releases: 0.176.0
+
+**Hvad ændrede sig:** OpenAI Codex releases offentliggjorde opdateringen 10. dec. 2026. Codex 0.176.0 ændrer godkendelser: anmodninger går nu direkte til dig som standard, og automatisk gennemgang er stadig tilgængelig via approvals&#95;reviewer. Arkiverede chats kan søges fra Agents-oversigten, deres historik kan gennemses, og R gendanner dem. Flere billedfiler kan indsættes på én gang og ses i transcript-pageren. Med config&#95;tools aktiveret kan foreslået reasoning effort og subagent-grænser redigeres og godkendes for den aktuelle session eller gemmes som standarder. Skift mellem tråde dropper ikke længere dele af streamende svar eller sender ventende input til den forkerte samtale.
+
+> Kort kildeuddrag: New Features Approval requests now go directly to you by default. Automatic review remains available through approvals&#95;reviewer . &#40; #66480…
+
+**Hvorfor det er relevant:** Udgivelsesnoterne beskriver pålidelighedsrettelser: skift mellem tråde dropper ikke længere dele af streamende svar eller sender ventende input til den forkerte samtale, og cloud-sessioner gendanner fuldførte svar og ventende input efter genopkobling. Godkendelsesanmodninger går nu direkte til dig som standard, mens automatisk gennemgang stadig er tilgængelig via approvals&#95;reviewer.
+
+**Sådan verificerer du det:** Tjek den installerede Codex-version mod 0.176.0, og se derefter på dine godkendelsesindstillinger: noterne siger, at anmodninger nu går direkte til dig som standard, og at automatisk gennemgang stadig er tilgængelig via approvals&#95;reviewer. Noterne nævner også søgning i arkiverede chats under Agents-oversigten.
+
+**Usikkerhed:** Teksten er afkortet, så hele changeloggen og dokumentationsopdateringerne er ikke synlige. Noterne siger ikke, hvornår 0.176.0 udrulles, hvilke planer eller regioner den gælder for, eller hvordan godkendelsesstandarden konfigureres ud over approvals&#95;reviewer.
+
+Kilde: [0.176.0](https://github.com/openai/codex/releases/tag/rust-v0.176.0)
+
+### 3. Claude Code releases: v2.1.341
+
+**Hvad ændrede sig:** Claude Code releases offentliggjorde opdateringen 9. dec. 2026. Claude Code v2.1.341 tilføjer customHeadersHelper, en indstilling til en kommando, der tilføjer HTTP-headere til modelforespørgsler, til gateways der har brug for et kortlivet token. Versionen retter også sessioner, der startede i auto-tilstand, når "defaultMode": "default" står på topniveau i administrerede eller brugerindstillinger; de starter nu i manuel tilstand, og retter at plugins og skills ikke blev synkroniseret, når telemetri er slået fra.
+
+> Kort kildeuddrag: What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that…
+
+**Hvorfor det er relevant:** Den nye indstilling er til gateways, der har brug for et kortlivet token. For brugere, hvor "defaultMode": "default" står på topniveau i administrerede eller brugerindstillinger, starter sessioner nu i manuel tilstand i stedet for auto-tilstand. Versionen retter også, at plugins og skills ikke blev synkroniseret, når telemetri er slået fra.
+
+**Sådan verificerer du det:** Tjek, at du kører v2.1.341, og læs derefter udgivelsesnoterne for det punkt, du er afhængig af. Hvis du bruger en gateway, der har brug for et kortlivet token, kan du lede efter indstillingen customHeadersHelper, som kilden nævner.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet, så den fulde liste over ændringer er ikke synlig. Kilden siger ikke, hvornår versionen når alle brugere, hvilke platforme hver rettelse dækker, eller hvad de afskårne afsnit af noterne indeholder.
+
+Kilde: [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)
+
+### 4. Home Assistant Blog: WAGO joins Works with Home Assistant
+
+**Hvad ændrede sig:** Home Assistant Blog offentliggjorde opdateringen 10. dec. 2026. WAGO er blevet en del af Works with Home Assistant-programmet med seks Matter-baserede enheder: tre produkter, hver i en Wi-Fi- og en Thread-version. Listen omfatter WAGO Home Relay 6 A &#40;2DI/2DO&#41;, Home Relay 16 A &#40;1DI/1DO&#41; og Home Blind Control 3 A &#40;2DI/2DO&#41;, med varenumre angivet for Europa. Modulerne er kompakte og indbygningsmonterede og kan installeres bag eksisterende kontakter og stikkontakter, og vægkontakten virker fortsat.
+
+> Kort kildeuddrag: Works with Home Assistant grows again with a brand new partner as we welcome WAGO to the program 🎉 The…
+
+**Hvorfor det er relevant:** Kilden skriver, at serien er bygget til elektrikere og installatører, men er tilgængelig for alle, og at enhederne lader Home Assistant styre lys, stikkontakter og persienner, mens vægkontakten fortsat virker. Den angiver også, at modulerne er VDE-certificerede og udviklet efter IEC 62443-4-1-cyberprocesser, og at WAGO har forpligtet sig til langsigtet support og løbende firmwareopdateringer.
+
+**Sådan verificerer du det:** Tjek den certificerede enhedsliste på Works with Home Assistant-siden for de seks WAGO-varenumre, for eksempel 2757-1109 til Wi-Fi-versionen af Home Relay 6 A og 2757-1110 til Thread-versionen. Til Thread-enheder skriver kilden, at du skal bruge en Thread border router for at få dem ind i Home Assistant.
+
+**Usikkerhed:** Teksten angiver ikke priser, udgivelsesdato eller hvornår enhederne bliver tilgængelige ud over varenumrene markeret med Europa. Den oplyser heller ikke, hvilke installationskrav kilden henviser til, eller hvilke Home Assistant-versioner der understøtter enhederne.
+
+Kilde: [WAGO joins Works with Home Assistant](https://www.home-assistant.io/blog/2026/12/10/wago-joins-works-with-home-assistant)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.9-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.3) | 10. dec. 2026 |
+| OpenAI Codex releases | [0.176.0](https://github.com/openai/codex/releases/tag/rust-v0.176.0) | 10. dec. 2026 |
+| Claude Code releases | [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) | 9. dec. 2026 |
+| Home Assistant Blog | [WAGO joins Works with Home Assistant](https://www.home-assistant.io/blog/2026/12/10/wago-joins-works-with-home-assistant) | 10. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
