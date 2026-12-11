@@ -29,32 +29,19 @@ When power consumption drops from high (over 10W) to low (under 5W) for more tha
 
 ## 📦 What You Need
 
-| Component | Examples | Price |
-|-----------|----------|-------|
-| **Smart plug with power monitoring** | Shelly Plug S, NOUS A1Z, TP-Link KP115 | $20-35 |
+Use an existing washing machine power sensor in Home Assistant if you have one. The examples below use a sensor that reports power in watts (W).
 
-<Aside type="caution" title="Important: Capacity!">
-Washing machines can draw up to **2500W**. Make sure your smart plug is rated for at least **16A / 3680W**!
+If your washer's integration already reports a program-finished event, you can use that event as the trigger instead of measuring power. Run a full cycle to confirm the event is reported when the program actually ends.
+
+<Aside type="caution" title="Check the load and protective earth before connecting">
+Only put a plug-in meter between the outlet and washer if the manufacturers' instructions allow it for your exact washer and meter. Check the ratings for the applicable load type. A current or power rating for a resistive load alone is not enough. If the washer requires protective earth, make sure that connection is maintained all the way through. If in doubt, leave the washer connected as directed in its manual and do not use the plug-in meter.
 </Aside>
-
-### Recommended Smart Plugs
-
-| Model | Max W | Protocol | Recommendation |
-|-------|-------|----------|----------------|
-| **Shelly Plug S** | 2300W (10 A) | WiFi | ⚠️ Only machines below 2300 W |
-| **NOUS A1Z** | 3680W | Zigbee | ✅ Good price, Zigbee |
-| **TP-Link KP115** | 1800W | WiFi | ⚠️ Maybe too low capacity |
 
 ## 🔧 Setup
 
-### Step 1: Connect Smart Plug
+### Step 1: Find the Power Sensor
 
-<Steps>
-1. Plug smart plug into outlet
-2. Connect washing machine to smart plug
-3. Add plug to Home Assistant
-4. Verify you have a **power sensor** (W)
-</Steps>
+Find the washing machine's power sensor in Home Assistant and confirm it reports watts (W). These examples only read the sensor; they do not switch the washer on or off.
 
 ### Step 2: Find Your Values
 
@@ -243,7 +230,7 @@ Same principle can be used for:
 | **Oven** | Over 100W | Under 10W |
 | **3D printer** | Over 50W | Under 10W |
 
-If you want the machine to start in the cheapest hours, see the [guide to the cheapest hours for washing and dishes](/en/automationer/billige-timer/). You will find more kitchen appliances in the [smart kitchen guide](/en/produkter/smart-koekken/).
+You will find more kitchen appliances in the [smart kitchen guide](/en/produkter/smart-koekken/).
 
 ## 🚀 Next Steps
 

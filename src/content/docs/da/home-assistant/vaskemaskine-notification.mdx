@@ -29,33 +29,19 @@ Når strømforbruget falder fra høj (over 10W) til lav (under 5W) i mere end 3 
 
 ## 📦 Hvad du skal bruge
 
-| Komponent | Eksempler | Pris ca. |
-|-----------|-----------|----------|
-| **Smart stik med strømmåling** | Shelly Plug S, NOUS A1Z, Frient, TP-Link KP115 | 150-250 kr |
+Brug en eksisterende effektsensor til vaskemaskinen i Home Assistant, hvis du har en. Eksemplerne nedenfor bruger en sensor, der viser effekt i watt (W).
 
-<Aside type="caution" title="Vigtigt: Kapacitet!">
-Vaskemaskiner kan trække op til **2500W**. Sørg for at dit smart stik er rated til mindst **16A / 3680W**!
+Hvis din vaskemaskines integration allerede melder, at programmet er færdigt, kan du bruge den hændelse som udløser i stedet for at måle strømforbruget. Kontrollér ved en hel vask, at hændelsen faktisk kommer, når programmet er slut.
+
+<Aside type="caution" title="Tjek belastning og jordforbindelse inden tilslutning">
+Sæt kun en stikmåler mellem stikkontakten og vaskemaskinen, hvis producenternes vejledninger tillader det for den konkrete maskine og måler. Tjek den relevante belastningstype og mærkedata. Et ampere- eller watt-tal for resistiv belastning alene er ikke nok. Hvis maskinen kræver jord, skal jordforbindelsen bevares hele vejen. Se [Sikkerhedsstyrelsens vejledning](https://www.sik.dk/privat/goer-det-sikkert/el/brug-elprodukter-sikkert/bevar-jordforbindelsen-naar-du-tilslutter-haarde-hvidevarer). Hvis du er i tvivl, så lad maskinen være tilsluttet som angivet i dens vejledning, og undlad at bruge måleren.
 </Aside>
-
-### Anbefalede smart stik
-
-| Model | Max W | Protokol | Anbefaling |
-|-------|-------|----------|------------|
-| **Shelly Plug S** | 2300W (10 A) | WiFi | ⚠️ Kun maskiner under 2300 W |
-| **NOUS A1Z** | 3680W | Zigbee | ✅ God pris, Zigbee |
-| **Frient Smart Plug Mini** | 2300W (10 A) | Zigbee | ⚠️ Kun maskiner under 2300 W |
-| **TP-Link KP115** | 1800W | WiFi | ⚠️ Måske for lav kapacitet |
 
 ## 🔧 Opsætning
 
-### Trin 1: Tilslut smart stik
+### Trin 1: Find effektsensoren
 
-<Steps>
-1. Sæt smart stikket i stikkontakten
-2. Tilslut vaskemaskinen til smart stikket
-3. Tilføj stikket til Home Assistant
-4. Verificer at du har en **power sensor** (W)
-</Steps>
+Find vaskemaskinens effektsensor i Home Assistant, og kontrollér, at den viser watt (W). Eksemplerne aflæser kun sensoren; de tænder eller slukker ikke maskinen.
 
 ### Trin 2: Find dine værdier
 
@@ -399,7 +385,7 @@ Samme princip kan bruges til:
 | **Ovn** | Over 100W | Under 10W |
 | **3D printer** | Over 50W | Under 10W |
 
-Vil du lade maskinen starte i de billigste timer, så se [guiden til de billigste timer for vask og opvask](/da/automationer/billige-timer/). Flere apparater til køkkenet finder du i [guiden til smart køkken](/da/produkter/smart-koekken/).
+Flere apparater til køkkenet finder du i [guiden til smart køkken](/da/produkter/smart-koekken/).
 
 ## 🚀 Næste skridt
 
