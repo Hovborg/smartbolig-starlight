@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 11. december 2026: openclaw 2026.12.9-beta.2"
+description: "Dagens AI-overblik har openclaw 2026.12.9-beta.2 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-11
+lastUpdated: 2026-12-11
+heroImage:
+  src: "/images/ai-news/2026-12-11.jpg"
+  alt: "Redaktionel illustration om openclaw 2026.12.9-beta.2"
+  caption: "Redaktionel illustration om openclaw 2026.12.9-beta.2"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.9-beta.2"
+  storyFingerprint: "e49e118401527602ace8278e63d85d4b382a3ac1a8556e82bf0acccfeccd3ebd"
+  issueFingerprint: "5916fcb21c16c3332f89abd41b4cb2159d968a83c4bf681890bb949f539454c9"
+  sourceSetFingerprint: "7c40eb7973435f484c2100a2432d307ad6e2dfd4861aadd6a2fc2556536ddeb3"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.2"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+    - "https://github.com/openai/codex/releases/tag/rust-v0.177.0"
+    - "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+sidebar:
+  label: "11. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="5916fcb21c16c3332f89abd41b4cb2159d968a83c4bf681890bb949f539454c9">Af SmartBolig.net Redaktionen · <time datetime="2026-12-11">11. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">OpenAI har offentliggjort estimater for vand, strøm og udledninger bag en ChatGPT- eller Codex-forespørgsel, baseret på rigtige forespørgsler og data fra datacentre i juli 2026, hvor en medianforespørgsel ligger på 0,33 watt-timer strøm og 0,002 milliliter vand på datacentret. I samme udgave: OpenClaw 2026.12.9-beta.2, Claude Code v2.1.345 og Codex 0.177.0.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenClaw releases: openclaw 2026.12.9-beta.2
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 9. dec. 2026. OpenClaw 2026.12.9-beta.2 er en beta-udgivelse. Geninstallerer du fra en branch, bevares ikke-push'ede commits. Hvis systemtjenesten ikke kan starte den nye Gateway, gendanner en pakkeopdatering den tidligere version. Backups bevarer committet Codex-tilstand og trådhistorik. Faner i Control UI fryser ikke længere på den berørte Solid-runtime. SQLite 3.55 kan igen åbne eksisterende OpenClaw-databaser med FTS5-indekser. Gemte automatiseringer og CLI-scripts beholder den anmodendes faktiske tilladelser og sandbox-rolle. Den medfølgende Codex app-server er opdateret til 0.175.0.
+
+> Kort kildeuddrag: 2026.12.9-beta.2 Highlights Git reinstall keeps your unpushed commits when you reinstall from a branch &#40; #216574 , #216559 &#41; Thanks…
+
+**Hvorfor det er relevant:** Noterne angiver, at en geninstallering fra en branch bevarer ikke-push'ede commits, og at en pakkeopdatering gendanner den tidligere version, hvis systemtjenesten ikke kan starte den nye Gateway. Et afvist write-værktøj giver ikke længere implicit tilladelse til apply&#95;patch, og øjeblikkelige exec-afvisninger rapporterer SYSTEM&#95;RUN&#95;DENIED.
+
+**Sådan verificerer du det:** Tjek, at den installerede version er 2026.12.9-beta.2, og læs udgivelsesnoterne for de angivne sagsnumre, fx #216574 for Git-geninstalleringen og #215144 for gendannelse ved pakkeopdatering.
+
+**Usikkerhed:** Teksten er afkortet, så den fulde liste over ændringer er ukendt. Den siger ikke, hvornår en stabil udgivelse følger, hvilke platforme eller installationer der er berørt, eller hvilke Solid-runtime-versioner frysningen i fanerne ramte.
+
+Kilde: [openclaw 2026.12.9-beta.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.2)
+
+### 2. Claude Code releases: v2.1.345
+
+**Hvad ændrede sig:** Claude Code releases offentliggjorde opdateringen 10. dec. 2026. Claude Code v2.1.345 gør det muligt at genoptage workflows, der fejlede eller blev stoppet, ved at trykke p i /workflows, hvor agenter, der allerede er færdige, ikke kører igen, samt Shift-klik for at markere tekst i fuldskærmstilstand. Abonnenter får nu en meddelelse om, at fast mode trækker på usage credits. Beskeder, som safeguards flagger som kryptanalyse, skifter automatisk fra Fable 5.2 til Fable 5.1 og fra Opus 5.5 til Opus 5. /login får Workforce Identity &#40;Vertex AI&#41; og Microsoft Entra ID &#40;Foundry&#41;-login for organisationer i Anthropics Enterprise Admin Console.
+
+> Kort kildeuddrag: What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents…
+
+**Hvorfor det er relevant:** For abonnenter vises den nye meddelelse ved opstart, når fast mode er slået til, og i /fast, om at tilstanden trækker på usage credits. For organisationer, der administreres i Enterprise Admin Console, bruger /login nu Workforce Identity eller Microsoft Entra ID i stedet for gcloud eller az. Med den nye sandbox-indstilling er det kun administratorer, der kan udelukke kommandoer fra sandboxen.
+
+**Sådan verificerer du det:** Tryk p i /workflows, efter du har stoppet en workflow, for at se, om den genoptages, og om agenter, der allerede er færdige, forbliver inaktive.
+
+**Usikkerhed:** Teksten er afkortet, så senere rettelser og tilføjelser er ukendte. Den siger ikke, hvilke planer eller regioner der får de nye loginmetoder, hvad usage credits koster, eller om genoptagelse af workflows virker for alle slags workflows.
+
+Kilde: [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)
+
+### 3. OpenAI Codex releases: 0.177.0
+
+**Hvad ændrede sig:** OpenAI Codex releases offentliggjorde opdateringen 11. dec. 2026. Codex 0.177.0 tilføjer søgning efter installerede ChatGPT-plugins med /plugins i Cloud og omtaler via autocomplete. Brugerne kan skifte mellem samtaler, sidechats og Command Center-opgaver, mens live-output og editor-tilstand bevares. Vim-tilstand får numeriske tællinger som 3w og 2dd samt P-, X- og S-bindinger. Dot-samtaler viser automatiske reviewkort og opgavestatus. OpenTelemetry-signaler kan eksporteres gennem en managed gateway med eksisterende legitimationsoplysninger. Rettelser dækker styringsbeskeder under automatisk komprimering og fem minutter til indlæsning af projektinstruktioner.
+
+> Kort kildeuddrag: New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. &#40; #66558 , #66567 ,…
+
+**Hvorfor det er relevant:** Udgivelsesnoterne angiver, at de fem minutter til indlæsning af projektinstruktioner forhindrer for tidlige timeouts i langsomme miljøer. Ændringerne vedrører Codex-brugere i Cloud, TUI, Vim-tilstand og Dot-samtaler samt brugere, der eksporterer OpenTelemetry gennem en managed gateway.
+
+**Sådan verificerer du det:** Kontroller, at den installerede Codex-version er 0.177.0, og brug derefter udgivelsesnoterne til at bekræfte de anførte ændringer som /plugins i Cloud og Vim-bindingerne.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet. Den angiver ikke udrulningstidspunkt, regional tilgængelighed, pris eller om ændringerne gælder for alle Codex-brugere eller kun nogle planer. Den angiver heller ikke grænser for søgning efter plugins eller OpenTelemetry-eksport.
+
+Kilde: [0.177.0](https://github.com/openai/codex/releases/tag/rust-v0.177.0)
+
+### 4. OpenAI News: How much water and electricity does AI use?
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 9. dec. 2026. OpenAI har offentliggjort estimater for vand, strøm og udledninger ved at besvare en ChatGPT- eller Codex-forespørgsel, baseret på rigtige forespørgsler og data fra datacentre i juli 2026. Medianforespørgsel: 0,33 watt-timer strøm, 0,002 milliliter vand på datacentret, 0,91 milliliter vand til at producere strømmen &#40;kun amerikanske lokationer&#41; og 0,15 gram CO₂-ækvivalent &#40;kun amerikanske lokationer&#41;. Gennemsnit: 2,9 watt-timer, 0,97 milliliter, 11 milliliter og 1,5 gram. OpenAI mener, at det er den første brancheundersøgelse, der rapporterer både vand på datacentret og vand brugt til at producere strømmen.
+
+> Kort kildeuddrag: New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and…
+
+**Hvorfor det er relevant:** OpenAI skriver, at de store forskelle i offentliggjorte tal skyldes, at undersøgelser måler forskellige ting: nogle tæller kun direkte forbrug på datacentret, andre medregner også vand brugt til at producere strømmen, og hver især bruger forskellige antagelser, lokationer og energikilder. Kilden siger også, at forbruget afhænger af forespørgslen, hvor store kodearbejder bruger langt mere end enkle spørgsmål.
+
+**Sådan verificerer du det:** Læs den fulde tekniske rapport for at se, om en given talstørrelse kun dækker vand brugt på datacentret eller også vand brugt til at producere strømmen, og om tallet er median, gennemsnit eller 90-percentil.
+
+**Usikkerhed:** Den medsendte tekst er afskåret i afsnittet om forbrug i stor skala, så sammenligningen med en milliard forespørgsler er ufuldstændig. Vand til at producere strøm og udledninger opgives kun for amerikanske lokationer; teksten siger ikke, hvad tallene er andre steder.
+
+Kilde: [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.9-beta.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.2) | 9. dec. 2026 |
+| Claude Code releases | [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) | 10. dec. 2026 |
+| OpenAI Codex releases | [0.177.0](https://github.com/openai/codex/releases/tag/rust-v0.177.0) | 11. dec. 2026 |
+| OpenAI News | [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use) | 9. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.

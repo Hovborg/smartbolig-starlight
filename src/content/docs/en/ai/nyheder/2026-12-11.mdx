@@ -1,0 +1,113 @@
+---
+title: "AI News, 11 December 2026: openclaw 2026.12.9-beta.2"
+description: "Today's AI brief leads with openclaw 2026.12.9-beta.2 and draws on 4 official sources."
+date: 2026-12-11
+lastUpdated: 2026-12-11
+heroImage:
+  src: "/images/ai-news/2026-12-11.jpg"
+  alt: "Editorial illustration about openclaw 2026.12.9-beta.2"
+  caption: "Editorial illustration about openclaw 2026.12.9-beta.2"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.9-beta.2"
+  storyFingerprint: "e49e118401527602ace8278e63d85d4b382a3ac1a8556e82bf0acccfeccd3ebd"
+  issueFingerprint: "5916fcb21c16c3332f89abd41b4cb2159d968a83c4bf681890bb949f539454c9"
+  sourceSetFingerprint: "7c40eb7973435f484c2100a2432d307ad6e2dfd4861aadd6a2fc2556536ddeb3"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.2"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+    - "https://github.com/openai/codex/releases/tag/rust-v0.177.0"
+    - "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+sidebar:
+  label: "11 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="5916fcb21c16c3332f89abd41b4cb2159d968a83c4bf681890bb949f539454c9">By SmartBolig.net Editorial · <time datetime="2026-12-11">11 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">OpenAI has published estimates of the water, electricity and emissions behind a ChatGPT or Codex query, based on real requests and data-center records from July 2026, with a median query at 0.33 watt-hours of electricity and 0.002 millilitres of water at the data center. Also in this issue: OpenClaw 2026.12.9-beta.2, Claude Code v2.1.345 and Codex 0.177.0.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. OpenClaw releases: openclaw 2026.12.9-beta.2
+
+**What changed:** OpenClaw releases published the update on 9 Dec 2026. OpenClaw 2026.12.9-beta.2 is a beta release. Reinstalling from a branch keeps unpushed commits. If the system service cannot start the new Gateway, a package update restores the previous version. Backups preserve committed Codex state and thread history. Control UI tabs no longer freeze on the affected Solid runtime. SQLite 3.55 can open existing OpenClaw databases with FTS5 indexes again. Saved automations and CLI scripts retain the requester's actual permissions and sandbox role. The bundled Codex app-server is updated to 0.175.0.
+
+> Short source excerpt: 2026.12.9-beta.2 Highlights Git reinstall keeps your unpushed commits when you reinstall from a branch &#40; #216574 , #216559 &#41; Thanks…
+
+**Why it matters:** The notes state that reinstalling from a branch keeps unpushed commits, and that a package update restores the previous version if the system service cannot start the new Gateway. A denied write tool no longer implicitly permits apply&#95;patch, and immediate exec denials report SYSTEM&#95;RUN&#95;DENIED.
+
+**How to verify it:** Check that the installed version is 2026.12.9-beta.2, then read the release notes for the issue numbers listed, such as #216574 for the Git reinstall change and #215144 for package update recovery.
+
+**Uncertainty:** The text is truncated, so the full list of changes is unknown. It does not say when a stable release follows, which platforms or installs are affected, or which Solid runtime versions the tab freeze affected.
+
+Source: [openclaw 2026.12.9-beta.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.2)
+
+### 2. Claude Code releases: v2.1.345
+
+**What changed:** Claude Code releases published the update on 10 Dec 2026. Claude Code v2.1.345 adds resuming failed or stopped workflows by pressing p in /workflows, where agents that had finished do not run again, and Shift-click text selection in fullscreen mode. Subscribers now see a notice that fast mode draws from usage credits. Messages that safeguards flag as cryptanalysis switch automatically from Fable 5.2 to Fable 5.1 and from Opus 5.5 to Opus 5. /login gains Workforce Identity &#40;Vertex AI&#41; and Microsoft Entra ID &#40;Foundry&#41; sign-in for organizations managed in Anthropic's Enterprise Admin Console.
+
+> Short source excerpt: What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents…
+
+**Why it matters:** For subscribers, the new notice shows at startup when fast mode is on and in /fast that the mode draws from usage credits. For organizations managed in the Enterprise Admin Console, /login now uses Workforce Identity or Microsoft Entra ID instead of gcloud or az. With the new sandbox setting, only admins can exclude commands from the sandbox.
+
+**How to verify it:** Press p in /workflows after you have stopped a workflow, to see whether it resumes and whether agents that had already finished stay idle.
+
+**Uncertainty:** The text is truncated, so later fixes and additions are unknown. It does not say which plans or regions get the new sign-in methods, what usage credits cost, or whether resuming workflows works for every kind of workflow.
+
+Source: [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)
+
+### 3. OpenAI Codex releases: 0.177.0
+
+**What changed:** OpenAI Codex releases published the update on 11 Dec 2026. Codex 0.177.0 adds search for installed ChatGPT plugins with /plugins in Cloud and autocomplete mentions. Users can switch between conversations, side chats and Command Center tasks while preserving live output and editor state. Vim mode gains numeric counts such as 3w and 2dd plus P, X and S bindings. Dot conversations show automation review cards and task statuses. OpenTelemetry signals can be exported through a managed gateway using existing credentials. Bug fixes include steering messages during automatic compaction and five minutes for loading project instructions.
+
+> Short source excerpt: New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. &#40; #66558 , #66567 ,…
+
+**Why it matters:** The release notes state that the five-minute allowance for loading project instructions prevents premature timeouts on slow environments. The changes concern Codex users in Cloud, the TUI, Vim mode and Dot conversations, and users exporting OpenTelemetry through a managed gateway.
+
+**How to verify it:** Check that the installed Codex version is 0.177.0, then use the release notes to confirm the listed changes such as /plugins in Cloud and the Vim bindings.
+
+**Uncertainty:** The provided text is truncated. It does not state rollout timing, regional availability, pricing, or whether the changes apply to all Codex users or only some plans. It also does not give limits for plugin search or OpenTelemetry export.
+
+Source: [0.177.0](https://github.com/openai/codex/releases/tag/rust-v0.177.0)
+
+### 4. OpenAI News: How much water and electricity does AI use?
+
+**What changed:** OpenAI News published the update on 9 Dec 2026. OpenAI published estimates of water, electricity and emissions for answering a ChatGPT or Codex query, based on real requests and data-center records from July 2026. Median query: 0.33 watt-hours electricity, 0.002 milliliters water at the data center, 0.91 milliliters water to generate electricity &#40;U.S. sites only&#41; and 0.15 grams CO₂ equivalent &#40;U.S. sites only&#41;. Average: 2.9 watt-hours, 0.97 milliliters, 11 milliliters and 1.5 grams. OpenAI says it believes this is the first industry study to report both data-center water and water used to generate electricity.
+
+> Short source excerpt: New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and…
+
+**Why it matters:** OpenAI says the wide spread in published figures comes from studies measuring different things: some count only direct data-center use, others also include water used to generate electricity, and each uses different assumptions, locations and energy sources. It also states that consumption depends on the query, with long coding jobs using far more than simple questions.
+
+**How to verify it:** Read the full technical report to see whether a given figure covers only water used at the data center or also water used to generate the electricity, and whether it is the median, average or 90th percentile.
+
+**Uncertainty:** The provided text is truncated in the at-scale section, so the one-billion-query comparison is incomplete. Water used to generate electricity and emissions are given for U.S. sites only; the text does not say what the figures are elsewhere.
+
+Source: [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.9-beta.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.2) | 9 Dec 2026 |
+| Claude Code releases | [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) | 10 Dec 2026 |
+| OpenAI Codex releases | [0.177.0](https://github.com/openai/codex/releases/tag/rust-v0.177.0) | 11 Dec 2026 |
+| OpenAI News | [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use) | 9 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.
