@@ -1,0 +1,113 @@
+---
+title: "AI News, 12 December 2026: Claude Code v2.1.346"
+description: "Today's AI brief leads with Claude Code v2.1.346 and draws on 4 official sources."
+date: 2026-12-12
+lastUpdated: 2026-12-12
+heroImage:
+  src: "/images/ai-news/2026-12-12.jpg"
+  alt: "Editorial illustration about Claude Code v2.1.346"
+  caption: "Editorial illustration about Claude Code v2.1.346"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "Claude Code v2.1.346"
+  storyFingerprint: "99cb2061de3815457c17c8cb6988cda5079c57a85dc7b1236a82a6d3e484367b"
+  issueFingerprint: "4b54bb62d8481b15e0f4f85d52fc9a9178d25611a554cb7712e1cea34c9212e3"
+  sourceSetFingerprint: "d0f22f5fb8a3303c342cdd80853eddef506307acfc264d0c75e5a84283051912"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+    - "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2"
+    - "https://github.com/ollama/ollama/releases/tag/v0.40.22"
+    - "https://openai.com/business/customer-stories/mozilla-firefox-security"
+sidebar:
+  label: "12 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="4b54bb62d8481b15e0f4f85d52fc9a9178d25611a554cb7712e1cea34c9212e3">By SmartBolig.net Editorial · <time datetime="2026-12-12">12 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">Home Assistant has released version 2026.12.2 to fix critical vulnerabilities in orjson, and Nabu Casa has disabled remote access through Home Assistant Link for 2026.12.1 and older as a precaution. Mozilla reports that an agentic GPT-6 Cyber workflow found 146 bugs in Firefox in about three weeks, including 17 high-severity issues. Ollama's MLX runtime now pages inactive conversations to disk, and Claude Code v2.1.346 adds sandbox.allowNewRepositories for macOS.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. Claude Code releases: v2.1.346
+
+**What changed:** Claude Code releases published the update on 11 Dec 2026. Claude Code v2.1.346 adds sandbox.allowNewRepositories for macOS, so sandboxed commands can clone or create git repositories inside the project. claude plugin uninstall and /plugin now warn when a plugin's saved options or secrets may not have been deleted. OTEL&#95;LOG&#95;SYSTEM&#95;PROMPTS puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions, off by default. Spans gain error.type, request settings and tool names, and failed turns now have status error. cc&#95;entrypoint is added to metadata.user&#95;id for requests through an LLM gateway, and CLAUDE&#95;CODE&#95;ATTRIBUTION&#95;HEADER=0 leaves it out.
+
+> Short source excerpt: What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project…
+
+**Why it matters:** The changes concern Claude Code users who run sandboxed commands, plugins or OpenTelemetry monitoring. The source says failed turns now have the status error, so dashboards and alerts that count it should be checked. It also says the plugin uninstall warning tells you what to do next when saved options or secrets may not have been deleted.
+
+**How to verify it:** Check that the installed version is v2.1.346, then run claude plugin uninstall on a plugin and see whether the warning about saved options or secrets appears. You can also confirm that OTEL&#95;LOG&#95;SYSTEM&#95;PROMPTS is off by default, as the release notes state.
+
+**Uncertainty:** The provided text is truncated, so later fixes and additions are unknown. It does not say whether sandbox.allowNewRepositories comes to platforms other than macOS, or when. It also does not describe rollout timing or any pricing.
+
+Source: [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346)
+
+### 2. Home Assistant Blog: Critical security update in Home Assistant 2026.12.2
+
+**What changed:** Home Assistant Blog published the update on 11 Dec 2026. Home Assistant released version 2026.12.2 to fix critical vulnerabilities in orjson, a Python library Home Assistant uses to handle JSON. Security researchers Trail of Bits publicly disclosed the vulnerabilities on December 10, 2026. The source states there is no evidence they were exploited in any Home Assistant instance.
+
+> Short source excerpt: Please update your Home Assistant to 2026.12.2 now to fix critical security vulnerabilities. There is no evidence the vulnerabilities were…
+
+**Why it matters:** As a precaution, Nabu Casa disabled remote access through Home Assistant Link, formerly Home Assistant Cloud, for Home Assistant 2026.12.1 and older. Once you are on 2026.12.2, Link works as normal again, the source says.
+
+**How to verify it:** On Home Assistant OS, open Settings, then the ⋮ menu at the top right, and choose Check for updates. Home Assistant Core 2026.12.2 then becomes available to install, and the check also installs Supervisor 2026.12.2.
+
+**Uncertainty:** The text does not say how quickly the update reaches every installation, and it gives no version numbers for the Music Assistant and ESPHome updates it mentions. The linked security advisory is truncated.
+
+Source: [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2)
+
+### 3. Ollama releases: v0.40.22
+
+**What changed:** Ollama releases published the update on 11 Dec 2026. Ollama v0.40.22 adds conversation paging to its MLX runtime: inactive conversations are paged to disk and restored when you return. A long chat resumes from the last saved checkpoint after the model was unloaded, another model was used, or Ollama restarted, instead of reprocessing the prompt. Paging is automatic and bounded: unused conversations expire after 24 hours, may use up to 10% of the filesystem, and Ollama keeps at least 5% of the disk free. The release also adds local support for deepseek-v4.1-flash on Apple hardware.
+
+> Short source excerpt: Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to…
+
+**Why it matters:** For people running long chats on Apple hardware with the MLX runtime, returning to a conversation no longer means reprocessing the whole prompt, and disk use stays bounded by the 24-hour expiry and the 10% and 5% limits. deepseek-v4.1-flash is for local use on Apple hardware and requires at least 300 GB of VRAM, with a 512G Mac Studio recommended.
+
+**How to verify it:** Check the FAQ that the release points to for the settings that change paging size, expiration or location, or turn paging off. On Apple hardware with at least 300 GB of VRAM you can try ollama run deepseek-v4.1-flash to see whether the model runs locally.
+
+**Uncertainty:** The text is truncated, so later changelog items are incomplete. It does not say whether paging applies to runtimes other than MLX, where the FAQ is, or what the default paging location is.
+
+Source: [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22)
+
+### 4. OpenAI News: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
+
+**What changed:** OpenAI News published the update on 11 Dec 2026. Mozilla used an agentic GPT-6 Cyber workflow on current Firefox code and reported finding 146 bugs in about three weeks, including 17 high-severity issues. Verified findings go through Mozilla's engineering review, where engineers develop final patches and another engineer reviews them before merge.
+
+> Short source excerpt: Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the…
+
+**Why it matters:** For Firefox users, Mozilla says the workflow turns validated findings into security improvements, and its engineers review patches before they are merged. Mozilla reports roughly eight times as many bugs found and roughly eight times as many fixed across its security program in 2026 compared with 2025.
+
+**How to verify it:** Check the Firefox version installed on your system and whether an update is available, since the source says validated findings are merged into Firefox's codebase and fixes were moved into updated Firefox releases.
+
+**Uncertainty:** The text does not say which Firefox versions or platforms the 146 findings affect, when the workflow might be used more widely, or how many of the suggested patches have shipped to users.
+
+Source: [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| Claude Code releases | [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) | 11 Dec 2026 |
+| Home Assistant Blog | [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2) | 11 Dec 2026 |
+| Ollama releases | [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22) | 11 Dec 2026 |
+| OpenAI News | [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) | 11 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.
