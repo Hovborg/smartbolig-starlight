@@ -1,0 +1,113 @@
+---
+title: "AI News, 13 December 2026: openclaw 2026.12.12-beta.2"
+description: "Today's AI brief leads with openclaw 2026.12.12-beta.2 and draws on 4 official sources."
+date: 2026-12-13
+lastUpdated: 2026-12-13
+heroImage:
+  src: "/images/ai-news/2026-12-13.jpg"
+  alt: "Editorial illustration about openclaw 2026.12.12-beta.2"
+  caption: "Editorial illustration about openclaw 2026.12.12-beta.2"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.12-beta.2"
+  storyFingerprint: "51965a6684254942ed2881f3ad0305a79ce407e193a225611127eb077bf123c7"
+  issueFingerprint: "fde463d79f47c28fd3fff86f48c4bf8c9b9e5dc6615b12a7524dac663b98dde8"
+  sourceSetFingerprint: "4107282c8150aa6392fdc6e5c54fd25c3637c44124afab903581a93dd2dcfa53"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2"
+    - "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents"
+    - "https://github.com/openai/codex/releases/tag/rust-v0.177.3"
+    - "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0"
+sidebar:
+  label: "13 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="fde463d79f47c28fd3fff86f48c4bf8c9b9e5dc6615b12a7524dac663b98dde8">By SmartBolig.net Editorial · <time datetime="2026-12-13">13 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">Today's brief leads with Google's pilot giving AI Ultra subscribers a separate monthly allowance to use Gemini 4 models in eligible third-party coding agents through January 9, 2027. It also covers OpenClaw's 2026.12.12-beta.2, which brings GPT-6.3 Astra with the bundled Codex runtime and Persistent reasoning, plus permission and approval changes. Rounding out the issue are release 0.177.3, making GPT-6.3 Astra the default in the bundled catalog and available on Amazon Bedrock and Google Vertex AI, and Gemini CLI's v0.74.0-preview.0 changes to web search and sandbox images.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. OpenClaw releases: openclaw 2026.12.12-beta.2
+
+**What changed:** OpenClaw releases published the update on 12 Dec 2026. OpenClaw released 2026.12.12-beta.2. The notes list GPT-6.3 Astra with the bundled Codex runtime and Persistent reasoning on supported OpenClaw routes, keeping Astra's supported context and speed settings. Audio transcription can use GPT-6.3 Astra when explicitly selected. Chats with an incompatible saved Access choice can continue with compatible Access without automatically raising privileges. Chat recovery keeps partially confirmed replies pending during a graceful restart, and OpenClaw ID remote sessions show live browser and desktop views and render Mermaid diagrams.
+
+> Short source excerpt: 2026.12.12-beta.2 Highlights Use GPT-6.3 Astra with the bundled Codex runtime and select Persistent reasoning on supported OpenClaw routes. OpenClaw keeps…
+
+**Why it matters:** For people running OpenClaw, the notes describe permission and approval changes: package-manager commands require approval rather than qualifying as safe binaries, and group permissions apply the requester's tool and media permissions consistently, including outbound attachments and voice notes.
+
+**How to verify it:** Check which build is installed and confirm it is 2026.12.12-beta.2, then read the release notes for the issue numbers listed under each change, for example #218681 for package-manager command approvals.
+
+**Uncertainty:** The text is truncated and does not say whether the beta is generally available, in which regions it can be used, what it costs, or which routes count as supported for Persistent reasoning.
+
+Source: [openclaw 2026.12.12-beta.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2)
+
+### 2. Google AI Blog: Try your Google AI Ultra plan in eligible coding agents
+
+**What changed:** Google AI Blog published the update on 9 Dec 2026. Google started a pilot where Google AI Ultra subscribers get a separate monthly allowance to use Gemini 4 models inside eligible third-party coding agents: Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi. The pilot runs through January 9, 2027. Connecting unlocks Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen and Gemini 3.5 Flash-Lite, and does not affect existing usage limits in Google Antigravity, the Gemini app or Google AI Studio.
+
+> Short source excerpt: Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and…
+
+**Why it matters:** The source says the allowance is for Ultra subscribers who want to try Gemini 4 models in third-party coding agents, and that heavy everyday coding should stay in Google Antigravity, which keeps the highest weekly usage limits. Connecting grants inference-only permissions and does not give apps access to Gmail, Google Drive, Google Chat, Gemini app chats, Cloud Billing or Gemini API keys.
+
+**How to verify it:** In an eligible agent's model provider settings, select Google AI Ultra plan, then check on Google's sign-in screen that the partner app's name is listed before you connect your personal Google Account. You can disconnect an app afterwards in the app's settings or in your Google Account.
+
+**Uncertainty:** The source does not say how large the monthly allowance is, what happens to the pilot after January 9, 2027, or which partners might be added later; it says supported apps, models, limits and eligible plans may change over time.
+
+Source: [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents)
+
+### 3. OpenAI Codex releases: 0.177.3
+
+**What changed:** OpenAI Codex releases published the update on 11 Dec 2026. In release 0.177.3, GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. The release also hides unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI.
+
+> Short source excerpt: New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and…
+
+**Why it matters:** The change concerns the bundled catalog, where GPT-6.3 Astra is now the default model, and Amazon Bedrock and Google Vertex AI, where it is available.
+
+**How to verify it:** Check the release title 0.177.3 against the changelog range rust-v0.177.1...rust-v0.177.3, and look for the GPT-6.3 Astra entry.
+
+**Uncertainty:** The text does not say whether GPT-6.3 Astra is the default for all users, what the model costs, or which regions are covered. It also does not explain why the named options are unsupported.
+
+Source: [0.177.3](https://github.com/openai/codex/releases/tag/rust-v0.177.3)
+
+### 4. Gemini CLI releases: Release v0.74.0-preview.0
+
+**What changed:** Gemini CLI releases published the update on 8 Dec 2026. Gemini CLI release v0.74.0-preview.0 adds a time limit to web search and stops retries on abort in core. It ships the bundled CLI on a clean multi-stage Node 22 runtime, updates workspace dependencies and sandbox runtime pins, tags superseded sandbox images with update-available lifecycle tags, and omits global npm/npx from the default sandbox image.
+
+> Short source excerpt: What's Changed fix&#40;core&#41;: add a time limit to web search and stop retries on abort by @<wbr/>sanvisasanapuri in #30415 refactor&#40;docker&#41;:…
+
+**Why it matters:** The release is a preview of Gemini CLI, and the listed changes cover the CLI's core web search, its Docker image, workspace dependencies, sandbox runtime pins and sandbox images.
+
+**How to verify it:** Check which version you have installed and compare it with v0.74.0-preview.0; the source lists the full changelog range as v0.73.0-preview.2...v0.74.0-preview.0.
+
+**Uncertainty:** The text does not say how long the web search time limit is, what the npm/npx opt-in involves, or which sandbox images the lifecycle tags apply to.
+
+Source: [Release v0.74.0-preview.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.12-beta.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2) | 12 Dec 2026 |
+| Google AI Blog | [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) | 9 Dec 2026 |
+| OpenAI Codex releases | [0.177.3](https://github.com/openai/codex/releases/tag/rust-v0.177.3) | 11 Dec 2026 |
+| Gemini CLI releases | [Release v0.74.0-preview.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0) | 8 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.
