@@ -1,0 +1,113 @@
+---
+title: "AI News, 15 December 2026: openclaw 2026.11.33"
+description: "Today's AI brief leads with openclaw 2026.11.33 and draws on 4 official sources."
+date: 2026-12-15
+lastUpdated: 2026-12-15
+heroImage:
+  src: "/images/ai-news/2026-12-15.jpg"
+  alt: "Editorial illustration about openclaw 2026.11.33"
+  caption: "Editorial illustration about openclaw 2026.11.33"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.11.33"
+  storyFingerprint: "10c6d2c34ab9161db49f08aa995fc85d08dd658ffcc0c72616449bd27b0d7590"
+  issueFingerprint: "28ef464f4f8855ada67ba3df397ea919e26cfd1a421815d5654de9768f0477a5"
+  sourceSetFingerprint: "923e08385e6520b2276ab4a0e6500979611f29d0e2aebe08aae7b70f61fa9f99"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.11.33"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+    - "https://openai.com/index/meet-skydive"
+    - "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research"
+sidebar:
+  label: "15 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="28ef464f4f8855ada67ba3df397ea919e26cfd1a421815d5654de9768f0477a5">By SmartBolig.net Editorial · <time datetime="2026-12-15">15 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">OpenAI is rolling out Skydive, a new interface in the ChatGPT desktop app for macOS that turns typed or spoken instructions into actions on the computer, and which OpenAI says runs over 10× faster than ChatGPT's existing computer use capabilities. Today's issue also covers Claude Code v2.1.347, which refuses to delete your home folder or the whole disk even in a script, the gateway-only extended-stable release OpenClaw 2026.11.33, and Policy Compass, an AI research assistant Google Research is co-designing with South Africa's Presidency and Stellenbosch University.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. OpenClaw releases: openclaw 2026.11.33
+
+**What changed:** OpenClaw releases published the update on 14 Dec 2026. OpenClaw 2026.11.33 is a gateway-only extended-stable release, which the source calls its current equivalent to LTS. It is OpenClaw from the end of November 2026 plus critical security updates, reliability and performance fixes, and features such as new model support. It brings cumulative Gateway and plugin improvements since 2026.10.34 and selected maintenance fixes on the signed 2026.11.13 baseline. Distribution covers the core npm package, matching official npm plugins and Gateway Docker images; native-app releases are not included.
+
+> Short source excerpt: This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from the end…
+
+**Why it matters:** The release is aimed at Gateway deployments: it adds safer update handling, conversation recovery across Gateway restarts, and webhook retries while the Gateway recovers from repeated startup failures. Native-app releases are not included.
+
+**How to verify it:** Check that the installed OpenClaw version is 2026.11.33 and that the distribution is the core npm package, a matching official npm plugin or a Gateway Docker image, since native-app releases are not included.
+
+**Uncertainty:** The provided text is truncated, so it does not give the full list of changes, the specific security fixes, which models are newly supported, or any rollout schedule, regional availability or pricing. It also does not say whether native apps will receive these changes later.
+
+Source: [openclaw 2026.11.33](https://github.com/openclaw/openclaw/releases/tag/v2026.11.33)
+
+### 2. Claude Code releases: v2.1.347
+
+**What changed:** Claude Code releases published the update on 14 Dec 2026. Claude Code v2.1.347 adds a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level system folder, even in a script. It also adds a prompt to allow an action that auto mode blocked, where ctrl+x y always allows a terminal command and ctrl+x o allows it once. /desktop and claude --desktop are added for people signed in with an API key or a Console account.
+
+> Short source excerpt: What's changed Added /eval-builder &#40;beta on paid Claude plans&#41; to test /code-review on your past pull requests and see if…
+
+**Why it matters:** The check applies to people running Claude Code on macOS, Linux and WSL, but not on self-hosted runners or with a temporary config folder. The allow prompt appears when Claude stops without the action, and /desktop is for people signed in with an API key or a Console account.
+
+**How to verify it:** Check that the installed version is v2.1.347, and look in the release notes for the rm check and the ctrl+x y and ctrl+x o shortcuts before relying on them.
+
+**Uncertainty:** The text is cut off, so the rest of the Enterprise Admin Console sign-in warning is unknown. The source does not say when the account and organization prompt finishes rolling out, or which commands besides rm the new check covers.
+
+Source: [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347)
+
+### 3. OpenAI News: Meet Skydive
+
+**What changed:** OpenAI News published the update on 14 Dec 2026. Skydive is a new interface in the ChatGPT desktop app for macOS that turns typed or spoken instructions into actions on the computer: it can see the screen and click, type and navigate apps, while the user watches and redirects it. OpenAI says it runs at speeds over 10× faster than ChatGPT's existing computer use capabilities, made possible by the GPT-6 model family. It is rolling out to all Pro users outside the EEA, UK and Switzerland, and all Business Premium users globally.
+
+> Short source excerpt: Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it…
+
+**Why it matters:** OpenAI frames the gain as speed and control: Skydive's speed lets you work at the pace of your ideas, while you make the creative decisions and it handles execution. It draws on your existing ChatGPT and Codex usage limits when acting or listening; OpenAI lists 5 hours/week for Pro 100 and Business Premium, 10 for Pro 200, 25 for Pro 500 at Default speed and 2.7 at Fastest.
+
+**How to verify it:** If you have the ChatGPT desktop app for macOS, look for the new icon in the bottom-left corner, to the right of your profile, which OpenAI names as the first step. You can also check whether your plan and region match the rollout: Pro outside the EEA, UK and Switzerland, or Business Premium anywhere.
+
+**Uncertainty:** The text is truncated where OpenAI begins to describe further customization, so what else can be adjusted is not stated. It also does not say when Pro users in the EEA, UK and Switzerland or Windows users will get Skydive, nor what Fastest costs beyond more cost.
+
+Source: [Meet Skydive](https://openai.com/index/meet-skydive)
+
+### 4. Google AI Blog: We’re co-designing an AI research assistant for policymakers.
+
+**What changed:** Google AI Blog published the update on 9 Dec 2026. Google Research is co-designing Policy Compass with South Africa's Presidency and Stellenbosch University's Policy Innovation Lab. It is an early-stage AI research assistant for policymakers, run through a two-year research partnership and a living lab launched in Pretoria, where the teams work alongside Presidency officials on real policy cases.
+
+> Short source excerpt: Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.…
+
+**Why it matters:** The work explores how policymakers can test draft policies against real-world public data and assess their potential economic impact before they reach decision-makers. Google says the guardrails include public data only, traceable sources for every finding, and every decision staying with people.
+
+**How to verify it:** The source points readers to the Google Africa blog for more on Policy Compass and Google's broader AI initiatives in South Africa; read that post to see what the partnership covers beyond this announcement.
+
+**Uncertainty:** The text does not say when Policy Compass might be available, whether it will be open to policymakers outside the partnership, which policy cases are involved, or what it will cost.
+
+Source: [We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.11.33](https://github.com/openclaw/openclaw/releases/tag/v2026.11.33) | 14 Dec 2026 |
+| Claude Code releases | [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) | 14 Dec 2026 |
+| OpenAI News | [Meet Skydive](https://openai.com/index/meet-skydive) | 14 Dec 2026 |
+| Google AI Blog | [We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research) | 9 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.

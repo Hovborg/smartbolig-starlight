@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 15. december 2026: openclaw 2026.11.33"
+description: "Dagens AI-overblik har openclaw 2026.11.33 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-15
+lastUpdated: 2026-12-15
+heroImage:
+  src: "/images/ai-news/2026-12-15.jpg"
+  alt: "Redaktionel illustration om openclaw 2026.11.33"
+  caption: "Redaktionel illustration om openclaw 2026.11.33"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.11.33"
+  storyFingerprint: "10c6d2c34ab9161db49f08aa995fc85d08dd658ffcc0c72616449bd27b0d7590"
+  issueFingerprint: "28ef464f4f8855ada67ba3df397ea919e26cfd1a421815d5654de9768f0477a5"
+  sourceSetFingerprint: "923e08385e6520b2276ab4a0e6500979611f29d0e2aebe08aae7b70f61fa9f99"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.11.33"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+    - "https://openai.com/index/meet-skydive"
+    - "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research"
+sidebar:
+  label: "15. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="28ef464f4f8855ada67ba3df397ea919e26cfd1a421815d5654de9768f0477a5">Af SmartBolig.net Redaktionen · <time datetime="2026-12-15">15. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">OpenAI udruller Skydive, en ny grænseflade i ChatGPTs desktop-app til macOS, der omsætter skrevne eller talte instruktioner til handlinger på computeren, og som ifølge OpenAI kører over 10× hurtigere end ChatGPTs eksisterende computer use-muligheder. Dagens udgave handler også om Claude Code v2.1.347, der afviser at slette din hjemmemappe eller hele disken, også i et script, den gateway-only extended-stable-udgivelse OpenClaw 2026.11.33 og Policy Compass, en AI-forskningsassistent som Google Research designer sammen med Sydafrikas præsidentembede og Stellenbosch University.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenClaw releases: openclaw 2026.11.33
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 14. dec. 2026. OpenClaw 2026.11.33 er en gateway-only extended-stable-udgivelse, som kilden kalder den nuværende pendant til LTS. Den er OpenClaw fra slutningen af november 2026 plus kritiske sikkerhedsopdateringer, rettelser til driftssikkerhed og ydeevne samt funktioner som ny modelunderstøttelse. Den medfører akkumulerede forbedringer af Gateway og plugins siden 2026.10.34 og udvalgte vedligeholdelsesrettelser på den signerede 2026.11.13-baseline. Distributionen omfatter kerne-npm-pakken, matchende officielle npm-plugins og Gateway-Docker-images; native-app-udgivelser er ikke inkluderet.
+
+> Kort kildeuddrag: This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from the end…
+
+**Hvorfor det er relevant:** Udgivelsen er målrettet Gateway-installationer: den tilføjer sikrere håndtering af opdateringer, genoptagelse af samtaler efter Gateway-genstarter og nye forsøg fra webhook-udbydere, mens Gatewayen kommer sig efter gentagne opstartsfejl. Native-app-udgivelser er ikke inkluderet.
+
+**Sådan verificerer du det:** Kontroller, at den installerede OpenClaw-version er 2026.11.33, og at distributionen er kerne-npm-pakken, et matchende officielt npm-plugin eller et Gateway-Docker-image, da native-app-udgivelser ikke er inkluderet.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet, så den giver ikke den fulde liste over ændringer, de konkrete sikkerhedsrettelser, hvilke modeller der er omfattet af den nye modelunderstøttelse, eller en tidsplan for udrulning, regional tilgængelighed eller priser. Den siger heller ikke, om native-apps senere får disse ændringer.
+
+Kilde: [openclaw 2026.11.33](https://github.com/openclaw/openclaw/releases/tag/v2026.11.33)
+
+### 2. Claude Code releases: v2.1.347
+
+**Hvad ændrede sig:** Claude Code releases offentliggjorde opdateringen 14. dec. 2026. Claude Code v2.1.347 tilføjer et tjek på macOS, Linux og WSL, der afviser rm af din hjemmemappe, hele disken eller en systemmappe på topniveau, også i et script. Det tilføjer også en prompt om at tillade en handling, som auto-tilstand blokerede, hvor ctrl+x y altid tillader en terminalkommando, og ctrl+x o tillader den én gang. /desktop og claude --desktop er tilføjet til personer, der er logget ind med en API-nøgle eller en Console-konto.
+
+> Kort kildeuddrag: What's changed Added /eval-builder &#40;beta on paid Claude plans&#41; to test /code-review on your past pull requests and see if…
+
+**Hvorfor det er relevant:** Tjekket gælder for personer, der kører Claude Code på macOS, Linux og WSL, men ikke på self-hosted runners eller med en midlertidig konfigurationsmappe. Prompten om at tillade vises, når Claude stopper uden handlingen, og /desktop er til personer, der er logget ind med en API-nøgle eller en Console-konto.
+
+**Sådan verificerer du det:** Tjek, at den installerede version er v2.1.347, og se i release notes efter rm-tjekket og genvejene ctrl+x y og ctrl+x o, før du regner med dem.
+
+**Usikkerhed:** Teksten er afskåret, så resten af advarslen om Enterprise Admin Console-login er ukendt. Kilden siger ikke, hvornår prompten om konto og organisation er færdig med at rulle ud, eller hvilke kommandoer ud over rm det nye tjek dækker.
+
+Kilde: [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347)
+
+### 3. OpenAI News: Meet Skydive
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 14. dec. 2026. Skydive er en ny grænseflade i ChatGPTs desktop-app til macOS, der omsætter skrevne eller talte instruktioner til handlinger på computeren: den kan se skærmen og klikke, skrive og navigere i apps, mens brugeren følger med og retter den. OpenAI oplyser, at den kører over 10× hurtigere end ChatGPTs eksisterende computer use-muligheder, muliggjort af GPT-6-model familien. Den udrulles til alle Pro-brugere uden for EØS, Storbritannien og Schweiz samt alle Business Premium-brugere globalt.
+
+> Kort kildeuddrag: Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it…
+
+**Hvorfor det er relevant:** OpenAI beskriver gevinsten som hastighed og kontrol: Skydives fart lader dig arbejde i samme tempo som dine idéer, mens du tager de kreative beslutninger, og den klarer udførelsen. Den trækker på dine eksisterende ChatGPT- og Codex-forbrugsgrænser, når den handler eller lytter; OpenAI angiver 5 timer/uge for Pro 100 og Business Premium, 10 for Pro 200, 25 for Pro 500 ved Default-hastighed og 2,7 ved Fastest.
+
+**Sådan verificerer du det:** Hvis du har ChatGPTs desktop-app til macOS, kan du se efter det nye ikon i nederste venstre hjørne til højre for din profil, som OpenAI angiver som det første skridt. Du kan også tjekke, om din plan og region passer med udrulningen: Pro uden for EØS, Storbritannien og Schweiz eller Business Premium overalt.
+
+**Usikkerhed:** Teksten er afskåret der, hvor OpenAI begynder at beskrive yderligere tilpasning, så det fremgår ikke, hvad man ellers kan justere. Den siger heller ikke, hvornår Pro-brugere i EØS, Storbritannien og Schweiz eller Windows-brugere får Skydive, eller hvad Fastest koster, ud over at det er dyrere.
+
+Kilde: [Meet Skydive](https://openai.com/index/meet-skydive)
+
+### 4. Google AI Blog: We’re co-designing an AI research assistant for policymakers.
+
+**Hvad ændrede sig:** Google AI Blog offentliggjorde opdateringen 9. dec. 2026. Google Research er med til at designe Policy Compass sammen med Sydafrikas præsidentembede og Policy Innovation Lab ved Stellenbosch University. Det er en tidlig AI-forskningsassistent til beslutningstagere, der kører gennem et toårigt forskningspartnerskab og et living lab lanceret i Pretoria, hvor teamene arbejder sammen med embedsmænd fra præsidentembedet om konkrete policiesager.
+
+> Kort kildeuddrag: Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.…
+
+**Hvorfor det er relevant:** Arbejdet undersøger, hvordan beslutningstagere kan teste udkast til politik mod virkelige offentlige data og vurdere den mulige økonomiske effekt, før de når frem til beslutningstagerne. Google siger, at guardrails omfatter kun offentlige data, sporbare kilder til hver konklusion, og at hver beslutning bliver hos mennesker.
+
+**Sådan verificerer du det:** Kilden henviser læserne til Google Africa-bloggen for mere om Policy Compass og Googles bredere AI-initiativer i Sydafrika; læs det opslag for at se, hvad partnerskabet dækker ud over denne meddelelse.
+
+**Usikkerhed:** Teksten siger ikke, hvornår Policy Compass eventuelt bliver tilgængelig, om den bliver åben for beslutningstagere uden for partnerskabet, hvilke policiesager der er involveret, eller hvad den kommer til at koste.
+
+Kilde: [We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.11.33](https://github.com/openclaw/openclaw/releases/tag/v2026.11.33) | 14. dec. 2026 |
+| Claude Code releases | [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) | 14. dec. 2026 |
+| OpenAI News | [Meet Skydive](https://openai.com/index/meet-skydive) | 14. dec. 2026 |
+| Google AI Blog | [We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research) | 9. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
