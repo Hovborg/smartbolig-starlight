@@ -1,0 +1,129 @@
+---
+title: "AI News, 16 December 2026: openclaw 2026.12.15-beta.1"
+description: "Today's AI brief leads with openclaw 2026.12.15-beta.1 and draws on 5 official sources."
+date: 2026-12-16
+lastUpdated: 2026-12-16
+heroImage:
+  src: "/images/ai-news/2026-12-16.jpg"
+  alt: "Editorial illustration about openclaw 2026.12.15-beta.1"
+  caption: "Editorial illustration about openclaw 2026.12.15-beta.1"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.15-beta.1"
+  storyFingerprint: "a777f859fe7cfb02839b7a3bb30e7c4607fed56bf0b470bce5ba8efdf9daba7c"
+  issueFingerprint: "456851477672c8d31b119ad0fe432e322ee847146f29c3bf1a250bf740733247"
+  sourceSetFingerprint: "4aa1f98321162051de3b8cde498e061186510650031197f2f18b2e340f265641"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1"
+    - "https://github.com/openai/codex/releases/tag/rust-v0.178.0"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
+    - "https://openai.com/index/is-insurance-the-answer"
+    - "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science"
+sidebar:
+  label: "16 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="456851477672c8d31b119ad0fe432e322ee847146f29c3bf1a250bf740733247">By SmartBolig.net Editorial · <time datetime="2026-12-16">16 December 2026</time> · 5 selected sources</p>
+
+<p class="ai-news-lede">Google is expanding access to Gemini models in Google Antigravity for scientists, citing work in quantum physics, enzyme engineering and simulation software, including a proof formally verified in Lean 4 and improved AlphaFold 3 predictions. Codex 0.178.0 makes GPT-6.3 Astra the default for new chats on eligible consumer and business accounts with no model configured, and openclaw 2026.12.15-beta.1 adds Side Chat on iPhone.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. OpenClaw releases: openclaw 2026.12.15-beta.1
+
+**What changed:** OpenClaw releases published the update on 15 Dec 2026. The openclaw 2026.12.15-beta.1 release adds Side Chat on iPhone, opened from a saved chat to ask about the conversation without interrupting the agent's work. A local model can be downloaded directly from Settings → Models using llmman or Ollama on the Gateway host. When a reply fails, the Control UI explains what went wrong and offers recovery actions in the chat. A privacy fix stops custom log redaction patterns from disabling credential masking.
+
+> Short source excerpt: 2026.12.15-beta.1 Highlights On iPhone, open Side Chat from a saved chat to ask a question about the conversation without interrupting…
+
+**Why it matters:** For people running chats on iPhone, Side Chat lets them ask about a conversation while the agent keeps working. Downloading a local model from Settings → Models fetches the model on the Gateway host. When a reply fails, the Control UI explains what went wrong and offers recovery actions in the chat.
+
+**How to verify it:** On the Gateway host, open Settings → Models and check whether llmman or Ollama is offered as a way to download a local model. On iPhone, open a saved chat and look for Side Chat.
+
+**Uncertainty:** The provided text is truncated, so the full list of changes is unknown. The source does not say when this beta becomes a stable release, which plans or regions it applies to, or what it costs.
+
+Source: [openclaw 2026.12.15-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1)
+
+### 2. OpenAI Codex releases: 0.178.0
+
+**What changed:** OpenAI Codex releases published the update on 15 Dec 2026. Codex 0.178.0 sets GPT-6.3 Astra as the default for new chats on eligible consumer and business accounts that have no model configured; Try in this thread switches without changing the saved default. Windows users can open Cloud chats through the experimental /agents integration. /status shows monthly spending for supported providers and gateways and warns at 70% and 85% of the spending limit. codex exec --json now reports tool calls, hook prompts and subagent activity and labels warnings.
+
+> Short source excerpt: New Features New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try…
+
+**Why it matters:** For eligible consumer and business accounts that have no model configured, new chats start on GPT-6.3 Astra, and Try in this thread lets a user switch without changing the saved default. /status shows monthly spending for supported providers and gateways and warns at 70% and 85% of the spending limit.
+
+**How to verify it:** Check that the installed Codex version is 0.178.0, then open /status to see monthly spending for a supported provider or gateway and the 70% and 85% spending-limit warnings.
+
+**Uncertainty:** The text does not name which providers or gateways support /status, which accounts count as eligible for the GPT-6.3 Astra default, which regions are covered, or when the experimental /agents integration will leave experimental status.
+
+Source: [0.178.0](https://github.com/openai/codex/releases/tag/rust-v0.178.0)
+
+### 3. Claude Code releases: v2.1.348
+
+**What changed:** Claude Code releases published the update on 15 Dec 2026. Claude Code v2.1.348 adds attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image. It adds Shift+Left at an empty prompt to show a cursor for selecting text, and Ctrl+&#93; to open the link under it in fullscreen mode. It adds CLAUDE&#95;CODE&#95;RESTORE&#95;CONFIG&#95;FROM&#95;BACKUP, which makes claude -p restore a damaged ~/.claude.json from its newest good backup instead of exiting, and fixes several regressions from 2.1.347.
+
+> Short source excerpt: What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a…
+
+**Why it matters:** For users of UserPromptSubmit hooks, the hook input now includes the images and documents sent with the prompt, with a file path for each image. For claude -p, the new CLAUDE&#95;CODE&#95;RESTORE&#95;CONFIG&#95;FROM&#95;BACKUP setting restores a damaged ~/.claude.json from its newest good backup instead of exiting.
+
+**How to verify it:** Read the v2.1.348 release notes and confirm the entries for UserPromptSubmit hook attachments, the fullscreen keys Shift+Left and Ctrl+&#93;, and CLAUDE&#95;CODE&#95;RESTORE&#95;CONFIG&#95;FROM&#95;BACKUP.
+
+**Uncertainty:** The text does not say how v2.1.348 is rolled out, which plans or regions it applies to, or what limits apply to the new hook attachments. The provided text is truncated, so later release-note entries are not covered.
+
+Source: [v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348)
+
+### 4. OpenAI News: Is insurance the answer?
+
+**What changed:** OpenAI News published the update on 14 Dec 2026. Dean Ball argues in the post that insurers, rather than industry or government, could select independent technical assessors to price the risk of frontier AI development. He writes that an insurer has an incentive to pick credible, genuinely independent assessors, and that the post reflects his own views, not necessarily OpenAI's. The post states that no such insurance product currently exists.
+
+> Short source excerpt: Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents…
+
+**Why it matters:** The source addresses frontier AI developers, insurers and policymakers. It states that insurers have their own money at stake, so they are less likely to select assessors based on political objectives, and that industry capture is far less of a concern than when industry or government picks the assessors.
+
+**How to verify it:** Read the author's note at the top of the post, which states that the text reflects the author's own views and not necessarily the views of OpenAI or its other employees.
+
+**Uncertainty:** The provided text is truncated. It does not say how an insurance market for frontier AI would be created, what it would cost, which labs or regions it would cover, or when it might exist.
+
+Source: [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer)
+
+### 5. Google AI Blog: How Gemini 4 is helping scientists accelerate their research
+
+**What changed:** Google AI Blog published the update on 15 Dec 2026. Google says it is expanding access to Gemini models in Google Antigravity for scientists and has shared case studies in quantum physics, enzyme engineering and simulation software. In one case, Stanford physicist Professor Patrick Hayden used Gemini in Antigravity to establish a family of 3D local quantum models and formally verified the proof in Lean 4. In another, Gemini agents improved AlphaFold 3 predictions on 15 CASP17 targets, lifting average TM-score from 0.66 to 0.84.
+
+> Short source excerpt: See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation. How Gemini…
+
+**Why it matters:** The source presents this as a tool for scientists and researchers. It says agentic workflows help them verify mathematical proofs, increase the accuracy of protein structures and speed up open-source scientific tools, and that the updates help labs finish massive computer simulations in days instead of weeks.
+
+**How to verify it:** Compare the source's CASP17 figures with the full report it points to: 15 targets, average TM-score from 0.66 to 0.84, and near-experimental predictions rising from 5 to 10.
+
+**Uncertainty:** The text does not say when access opens beyond the free pilot, which regions are included, or what the tools cost after the pilot. The enzyme section is truncated, so its results are not stated here.
+
+Source: [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.15-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1) | 15 Dec 2026 |
+| OpenAI Codex releases | [0.178.0](https://github.com/openai/codex/releases/tag/rust-v0.178.0) | 15 Dec 2026 |
+| Claude Code releases | [v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) | 15 Dec 2026 |
+| OpenAI News | [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer) | 14 Dec 2026 |
+| Google AI Blog | [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) | 15 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.

@@ -1,0 +1,129 @@
+---
+title: "AI-nyheder, 16. december 2026: openclaw 2026.12.15-beta.1"
+description: "Dagens AI-overblik har openclaw 2026.12.15-beta.1 som hovedhistorie og bygger på 5 officielle kilder."
+date: 2026-12-16
+lastUpdated: 2026-12-16
+heroImage:
+  src: "/images/ai-news/2026-12-16.jpg"
+  alt: "Redaktionel illustration om openclaw 2026.12.15-beta.1"
+  caption: "Redaktionel illustration om openclaw 2026.12.15-beta.1"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.15-beta.1"
+  storyFingerprint: "a777f859fe7cfb02839b7a3bb30e7c4607fed56bf0b470bce5ba8efdf9daba7c"
+  issueFingerprint: "456851477672c8d31b119ad0fe432e322ee847146f29c3bf1a250bf740733247"
+  sourceSetFingerprint: "4aa1f98321162051de3b8cde498e061186510650031197f2f18b2e340f265641"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1"
+    - "https://github.com/openai/codex/releases/tag/rust-v0.178.0"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
+    - "https://openai.com/index/is-insurance-the-answer"
+    - "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science"
+sidebar:
+  label: "16. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="456851477672c8d31b119ad0fe432e322ee847146f29c3bf1a250bf740733247">Af SmartBolig.net Redaktionen · <time datetime="2026-12-16">16. december 2026</time> · 5 udvalgte kilder</p>
+
+<p class="ai-news-lede">Google udvider adgangen til Gemini-modeller i Google Antigravity for forskere og har delt casestudier inden for kvantefysik, enzymteknik og simuleringssoftware, herunder et bevis, der blev formelt verificeret i Lean 4, og forbedrede AlphaFold 3-forudsigelser. Codex 0.178.0 sætter GPT-6.3 Astra som standard for nye chats på kvalificerede forbruger- og virksomhedskonti uden en konfigureret model, og openclaw 2026.12.15-beta.1 tilføjer Side Chat på iPhone.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenClaw releases: openclaw 2026.12.15-beta.1
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 15. dec. 2026. Openclaw-udgivelsen 2026.12.15-beta.1 tilføjer Side Chat på iPhone, som åbnes fra en gemt chat for at stille spørgsmål om samtalen uden at afbryde agentens arbejde. En lokal model kan hentes direkte fra Settings → Models med llmman eller Ollama på Gateway-værten. Når et svar fejler, forklarer Control UI, hvad der gik galt, og tilbyder gendannelseshandlinger i chatten. En rettelse i privatlivsdelen forhindrer, at brugerdefinerede log-redaktionsmønstre slår maskering af legitimationsoplysninger fra.
+
+> Kort kildeuddrag: 2026.12.15-beta.1 Highlights On iPhone, open Side Chat from a saved chat to ask a question about the conversation without interrupting…
+
+**Hvorfor det er relevant:** For folk, der kører chats på iPhone, lader Side Chat dem stille spørgsmål om en samtale, mens agenten arbejder videre. Når en lokal model hentes fra Settings → Models, hentes den på selve Gateway-værten. Når et svar fejler, forklarer Control UI, hvad der gik galt, og tilbyder gendannelseshandlinger i chatten.
+
+**Sådan verificerer du det:** Åbn Settings → Models på Gateway-værten, og se, om llmman eller Ollama tilbydes som måde at hente en lokal model. Åbn en gemt chat på iPhone, og se efter Side Chat.
+
+**Usikkerhed:** Den medsendte tekst er afkortet, så den fulde liste over ændringer er ukendt. Kilden siger ikke, hvornår denne beta bliver en stabil udgivelse, hvilke planer eller regioner den gælder for, eller hvad den koster.
+
+Kilde: [openclaw 2026.12.15-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1)
+
+### 2. OpenAI Codex releases: 0.178.0
+
+**Hvad ændrede sig:** OpenAI Codex releases offentliggjorde opdateringen 15. dec. 2026. Codex 0.178.0 sætter GPT-6.3 Astra som standard for nye chats på kvalificerede forbruger- og virksomhedskonti, der ikke har en konfigureret model; Try in this thread skifter uden at ændre den gemte standard. Windows-brugere kan åbne Cloud-chats via den eksperimentelle /agents-integration. /status viser månedlige udgifter for understøttede udbydere og gateways og advarer ved 70% og 85% af udgiftsgrænsen. codex exec --json rapporterer nu værktøjskald, hook-prompter og subagentaktivitet og mærker advarsler.
+
+> Kort kildeuddrag: New Features New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try…
+
+**Hvorfor det er relevant:** For kvalificerede forbruger- og virksomhedskonti uden en konfigureret model starter nye chats på GPT-6.3 Astra, og med Try in this thread kan en bruger skifte uden at ændre den gemte standard. /status viser månedlige udgifter for understøttede udbydere og gateways og advarer ved 70% og 85% af udgiftsgrænsen.
+
+**Sådan verificerer du det:** Kontrollér, at den installerede Codex-version er 0.178.0, og åbn derefter /status for at se månedlige udgifter for en understøttet udbyder eller gateway og advarslerne ved 70% og 85% af udgiftsgrænsen.
+
+**Usikkerhed:** Teksten nævner ikke, hvilke udbydere eller gateways der understøtter /status, hvilke konti der er kvalificerede til standarden med GPT-6.3 Astra, hvilke regioner der er omfattet, eller hvornår den eksperimentelle /agents-integration forlader eksperimentel status.
+
+Kilde: [0.178.0](https://github.com/openai/codex/releases/tag/rust-v0.178.0)
+
+### 3. Claude Code releases: v2.1.348
+
+**Hvad ændrede sig:** Claude Code releases offentliggjorde opdateringen 15. dec. 2026. Claude Code v2.1.348 tilføjer vedhæftninger til inputtet i UserPromptSubmit-hooks: de billeder og dokumenter, der sendes med prompten, med en filsti for hvert billede. Det tilføjer Shift+Left ved en tom prompt for at vise en markør til at markere tekst og Ctrl+&#93; til at åbne linket under den i fuldskærmstilstand. Det tilføjer CLAUDE&#95;CODE&#95;RESTORE&#95;CONFIG&#95;FROM&#95;BACKUP, som får claude -p til at gendanne en beskadiget ~/.claude.json fra den nyeste gode backup i stedet for at afslutte, og retter flere regressioner fra 2.1.347.
+
+> Kort kildeuddrag: What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a…
+
+**Hvorfor det er relevant:** For brugere af UserPromptSubmit-hooks indeholder hook-inputtet nu de billeder og dokumenter, der sendes med prompten, med en filsti for hvert billede. For claude -p gendanner den nye indstilling CLAUDE&#95;CODE&#95;RESTORE&#95;CONFIG&#95;FROM&#95;BACKUP en beskadiget ~/.claude.json fra den nyeste gode backup i stedet for at afslutte.
+
+**Sådan verificerer du det:** Læs udgivelsesnoterne for v2.1.348, og bekræft punkterne om vedhæftninger til UserPromptSubmit-hooks, fuldskærmstasterne Shift+Left og Ctrl+&#93; samt CLAUDE&#95;CODE&#95;RESTORE&#95;CONFIG&#95;FROM&#95;BACKUP.
+
+**Usikkerhed:** Teksten siger ikke, hvordan v2.1.348 udrulles, hvilke planer eller regioner den gælder for, eller hvilke grænser der gælder for de nye hook-vedhæftninger. Den medfølgende tekst er afkortet, så senere punkter i udgivelsesnoterne er ikke dækket.
+
+Kilde: [v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348)
+
+### 4. OpenAI News: Is insurance the answer?
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 14. dec. 2026. Dean Ball argumenterer i indlægget for, at forsikringsselskaber – frem for branchen eller myndighederne – kan udvælge uafhængige tekniske vurderingsinstanser til at prissætte risikoen ved udvikling af frontier-AI. Han skriver, at et forsikringsselskab har incitament til at vælge troværdige og reelt uafhængige vurderingsinstanser, og at indlægget udtrykker hans egne synspunkter, ikke nødvendigvis OpenAIs. Indlægget oplyser, at der ikke findes et sådant forsikringsprodukt i dag.
+
+> Kort kildeuddrag: Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents…
+
+**Hvorfor det er relevant:** Kilden henvender sig til udviklere af frontier-AI, forsikringsselskaber og politikere. Den oplyser, at forsikringsselskaberne har deres egne penge på spil og derfor er mindre tilbøjelige til at vælge vurderingsinstanser ud fra politiske mål, og at branchens indflydelse er et langt mindre problem, end når branchen eller myndighederne vælger vurderingsinstanserne.
+
+**Sådan verificerer du det:** Læs forfatterens note øverst i indlægget, hvor der står, at teksten udtrykker forfatterens egne synspunkter og ikke nødvendigvis OpenAIs eller selskabets øvrige ansattes synspunkter.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet. Den siger ikke, hvordan et forsikringsmarked for frontier-AI skulle opstå, hvad det ville koste, hvilke laboratorier eller regioner det ville dække, eller hvornår det kunne findes.
+
+Kilde: [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer)
+
+### 5. Google AI Blog: How Gemini 4 is helping scientists accelerate their research
+
+**Hvad ændrede sig:** Google AI Blog offentliggjorde opdateringen 15. dec. 2026. Google siger, at de udvider adgangen til Gemini-modeller i Google Antigravity for forskere, og at de har delt casestudier inden for kvantefysik, enzymteknik og simuleringssoftware. I et af tilfældene brugte Stanford-fysikeren professor Patrick Hayden Gemini i Antigravity til at fastslå en familie af 3D-lokale kvantemodeller og formelt verificerede beviset i Lean 4. I et andet løftede Gemini-agenter AlphaFold 3-forudsigelser på 15 CASP17-mål og hævede den gennemsnitlige TM-score fra 0,66 til 0,84.
+
+> Kort kildeuddrag: See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation. How Gemini…
+
+**Hvorfor det er relevant:** Kilden præsenterer dette som et værktøj til forskere. Den siger, at agentiske arbejdsgange hjælper dem med at verificere matematiske beviser, øge nøjagtigheden af proteinstrukturer og gøre open source-videnskabelige værktøjer hurtigere, og at opdateringerne hjælper laboratorier med at færdiggøre store computersimuleringer på dage i stedet for uger.
+
+**Sådan verificerer du det:** Sammenlign kildens CASP17-tal med den fulde rapport, den henviser til: 15 mål, gennemsnitlig TM-score fra 0,66 til 0,84 og næsten-eksperimentelle forudsigelser, der stiger fra 5 til 10.
+
+**Usikkerhed:** Teksten siger ikke, hvornår adgangen åbner ud over den gratis pilot, hvilke regioner der er omfattet, eller hvad værktøjerne koster efter piloten. Afsnittet om enzymer er afskåret, så resultaterne fremgår ikke her.
+
+Kilde: [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.15-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1) | 15. dec. 2026 |
+| OpenAI Codex releases | [0.178.0](https://github.com/openai/codex/releases/tag/rust-v0.178.0) | 15. dec. 2026 |
+| Claude Code releases | [v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) | 15. dec. 2026 |
+| OpenAI News | [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer) | 14. dec. 2026 |
+| Google AI Blog | [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) | 15. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
