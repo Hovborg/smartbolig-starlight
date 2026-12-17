@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 17. december 2026: openclaw 2026.12.15-beta.3"
+description: "Dagens AI-overblik har openclaw 2026.12.15-beta.3 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-17
+lastUpdated: 2026-12-17
+heroImage:
+  src: "/images/ai-news/2026-12-17.jpg"
+  alt: "Redaktionel illustration om openclaw 2026.12.15-beta.3"
+  caption: "Redaktionel illustration om openclaw 2026.12.15-beta.3"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.15-beta.3"
+  storyFingerprint: "a77cb38aebe62274c02949e9b98455dc0fc5dee09fdf49c2daeff376b2b81afc"
+  issueFingerprint: "8751859803f56013cbe6f431a806eace750be5e6efaafbd53ffaf47ae2240df0"
+  sourceSetFingerprint: "248d319556cd4dd1dca61134d2f9751f2591f14107fcb651d6bcf9fb026169c1"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.3"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
+    - "https://github.com/ollama/ollama/releases/tag/v0.40.23"
+    - "https://openai.com/business/customer-stories/perfectted"
+sidebar:
+  label: "17. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="8751859803f56013cbe6f431a806eace750be5e6efaafbd53ffaf47ae2240df0">Af SmartBolig.net Redaktionen · <time datetime="2026-12-17">17. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">Dagens udgave handler om OpenClaws udgivelse 2026.12.15-beta.3, hvor Gateway starter pålideligt med store session stores, og modelskift ikke længere flytter chats væk fra gemte runtimes, samt Claude Code v2.1.349 og dens opt-in-beta for MCP-hændelser og pluginnet Claude Platform. Den handler også om Ollama v0.40.23, der tilføjer tre lokale beslutningsmodeller, og PerfectTeds brug af ChatGPT, Codex og OpenAI API i eventarbejdet.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenClaw releases: openclaw 2026.12.15-beta.3
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 17. dec. 2026. OpenClaw har udgivet version 2026.12.15-beta.3. Gateway starter pålideligt med store session stores og når baggrundsopvarmning afbryder klargøring af modeller. Redigering af en one-time watcher, mens den kører, får den ikke længere til at køre to gange, og en erstatningsplan træder stadig i kraft. Skift af model flytter ikke længere en chat stille væk fra dens gemte runtime; hvis runtimeen ikke er tilgængelig, siger OpenClaw det til dig. Udgivelsen indeholder også Codex 0.178.0 til app server og ACP.
+
+> Kort kildeuddrag: 2026.12.15-beta.3 Highlights The Gateway starts reliably with large session stores and when background prewarming interrupts model preparation. &#40; #223582 &#41;…
+
+**Hvorfor det er relevant:** Noterne beskriver effekter for dem, der kører denne beta: en chat bliver på sin gemte runtime, når du skifter model, og OpenClaw siger det, hvis runtimeen ikke er tilgængelig. Du kan fortsætte med at chatte, når en anden sessions transcript-eksport fejler, og en importeret agent gør færdig, selv om dens første svar er sent, så du kan åbne den gemte chat i stedet for at starte forfra.
+
+**Sådan verificerer du det:** Tjek hvilken build du har installeret, og sammenlign den med 2026.12.15-beta.3. Læs derefter udgivelsesnoterne for denne version, og se efter de punkter, der betyder noget for din opsætning, for eksempel Gateway-opstart med store session stores eller adfærden ved modelskift.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet, så senere punkter mangler. Den siger ikke, hvornår eller om denne beta bliver en stabil udgivelse, hvilke regioner eller planer den gælder for, hvad den koster, eller hvor længe betaen er tilgængelig.
+
+Kilde: [openclaw 2026.12.15-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.3)
+
+### 2. Claude Code releases: v2.1.349
+
+**Hvad ændrede sig:** Claude Code releases offentliggjorde opdateringen 16. dec. 2026. Claude Code v2.1.349 tilføjer en opt-in-beta på Pro, Max og Ultra for at abonnere på hændelser fra MCP-servere. Den tilføjer Claude Platform, et indbygget plugin, der søger i Claude API-dokumentationen, mens du bygger, på Pro, Max og Ultra i interaktive terminalsessioner; det kan slås fra i /plugin. Der vises nu en login-prompt, når en MCP-server eller en claude.ai-connector beder om godkendelse under et værktøjskald, og CLAUDE&#95;CODE&#95;WEB&#95;SEARCH&#95;MODEL vælger den model, der kører websøgninger og opsummerer resultaterne.
+
+> Kort kildeuddrag: What's changed Added subscribing to events from MCP servers &#40;opt-in beta on Pro, Max and Ultra&#41;. See https://<wbr/>code.claude.com/docs/en/mcp , and…
+
+**Hvorfor det er relevant:** Betaversionen og Claude Platform-pluginnet er for abonnenter på Pro, Max og Ultra, og pluginnet er tilgængeligt i interaktive terminalsessioner. Den nye variabel lader dig vælge, hvilken model der kører websøgninger og opsummerer resultaterne.
+
+**Sådan verificerer du det:** Tjek, at den installerede version er v2.1.349, og åbn /plugin for at se Claude Platform-pluginnet og slå det fra, hvis du ikke vil have det.
+
+**Usikkerhed:** Teksten er afkortet, så de resterende rettelser er ukendte. Den siger ikke, hvordan man tilvælger MCP-hændelsesbetaen, eller hvilke grænser, hvilken region eller hvilken pris der gælder.
+
+Kilde: [v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349)
+
+### 3. Ollama releases: v0.40.23
+
+**Hvad ændrede sig:** Ollama releases offentliggjorde opdateringen 17. dec. 2026. Ollama v0.40.23 tilføjer lokal support til tre beslutningsmodeller: NVIDIAs nemotron-3.5-decision, en download på 7.2 GB, der tager tekst ind og returnerer valg, ja/nej-sandsynligheder og scores; Cloudflares clef-2, en multimodal model på 35 GB bygget på Qwen4-35B-A3B, der læser tekst, JSON og billeder; og Semantic Router Labs' d3.1-nano, en 2.2B-model og en download på 2.6 GB. Udgivelsen gør desuden, at GGUF-modeller rapporterer en fejl, når et svar afbrydes, i stedet for at vise det som fuldført.
+
+> Kort kildeuddrag: Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It…
+
+**Hvorfor det er relevant:** Modellerne kører lokalt via Ollama og returnerer sandsynligheder eller scores for spørgsmål, som brugeren selv angiver, så outputtet er en beslutning frem for fri tekst. Kilden nævner, at clef-2 understøttes på Apple silicon i denne udgivelse.
+
+**Sådan verificerer du det:** Tjek den installerede version op mod v0.40.23, og kør derefter en af de dokumenterede kommandoer, for eksempel ollama run d3.1-nano med --ask- og --choice-flagene som vist i udgivelsesnoterne.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet, så resten af changeloggen er ukendt. Den angiver ikke hardwarekrav ud over downloadstørrelsen, om clef-2 kører på andre platforme end Apple silicon, eller om modellerne er previews.
+
+Kilde: [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23)
+
+### 4. OpenAI News: PerfectTed is making AI everyone’s advantage
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 17. dec. 2026. PerfectTed, et matcha-brand med omkring 90 ansatte, bruger ChatGPT, Codex og OpenAI API. Virksomhedens eventteam har bygget en formular, der er koblet til en agent, som anbefaler, hvilke events der skal støttes, og hvilke produkter der skal sendes, og Codex forbinder godkendte forespørgsler med varehus- og logistikværktøjer. PerfectTed rapporterer omkring 600 timer givet tilbage til eventarbejde og 84,000+ ChatGPT-interaktioner i 2026, hvor brugen mere end fordobledes mellem januar og november. Virksomheden oplyser, at kampagner nu kan planlægges og gennemføres på et antal uger.
+
+> Kort kildeuddrag: Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to…
+
+**Hvorfor det er relevant:** Kilden beskriver effekten for PerfectTeds eget team, en SMB i Europa og Storbritannien inden for fødevarer og drikkevarer. Den siger, at automatiseringen gav omkring 600 timer tilbage til eventarbejdet, at kampagner kan planlægges og gennemføres på uger, og at barriererne for at lave den slags kampagner er faldet. Den siger også, at nye medarbejdere får støtte til at løse et reelt forretningsproblem med teknologi.
+
+**Sådan verificerer du det:** Læs OpenAI-kundecasen, og tjek de tal, den tilskriver PerfectTed: omkring 600 timer givet tilbage til eventarbejde, 84,000+ ChatGPT-interaktioner i 2026 og et netværk af automatiseringsambassadører, der omfatter 10 % af organisationen.
+
+**Usikkerhed:** Teksten siger ikke, hvordan de 600 timer eller de 84,000+ interaktioner blev målt, hvad automatiseringen kostede, eller om de beskrevne værktøjer er tilgængelige uden for PerfectTed. Afsnittet med resultater er afkortet, så flere tal kan mangle.
+
+Kilde: [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.15-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.3) | 17. dec. 2026 |
+| Claude Code releases | [v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) | 16. dec. 2026 |
+| Ollama releases | [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23) | 17. dec. 2026 |
+| OpenAI News | [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) | 17. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.

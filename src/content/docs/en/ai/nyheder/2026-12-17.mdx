@@ -1,0 +1,113 @@
+---
+title: "AI News, 17 December 2026: openclaw 2026.12.15-beta.3"
+description: "Today's AI brief leads with openclaw 2026.12.15-beta.3 and draws on 4 official sources."
+date: 2026-12-17
+lastUpdated: 2026-12-17
+heroImage:
+  src: "/images/ai-news/2026-12-17.jpg"
+  alt: "Editorial illustration about openclaw 2026.12.15-beta.3"
+  caption: "Editorial illustration about openclaw 2026.12.15-beta.3"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.15-beta.3"
+  storyFingerprint: "a77cb38aebe62274c02949e9b98455dc0fc5dee09fdf49c2daeff376b2b81afc"
+  issueFingerprint: "8751859803f56013cbe6f431a806eace750be5e6efaafbd53ffaf47ae2240df0"
+  sourceSetFingerprint: "248d319556cd4dd1dca61134d2f9751f2591f14107fcb651d6bcf9fb026169c1"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.3"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
+    - "https://github.com/ollama/ollama/releases/tag/v0.40.23"
+    - "https://openai.com/business/customer-stories/perfectted"
+sidebar:
+  label: "17 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="8751859803f56013cbe6f431a806eace750be5e6efaafbd53ffaf47ae2240df0">By SmartBolig.net Editorial · <time datetime="2026-12-17">17 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">Today's issue covers OpenClaw's 2026.12.15-beta.3 release, where Gateway starts reliably with large session stores and model changes no longer move chats off saved runtimes, plus Claude Code v2.1.349's opt-in MCP event beta and Claude Platform plugin. It also covers Ollama v0.40.23 adding three local decision models and PerfectTed's use of ChatGPT, Codex and the OpenAI API in its events work.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. OpenClaw releases: openclaw 2026.12.15-beta.3
+
+**What changed:** OpenClaw releases published the update on 17 Dec 2026. OpenClaw released version 2026.12.15-beta.3. The Gateway starts reliably with large session stores and when background prewarming interrupts model preparation. Editing a one-time watcher while it runs no longer makes it fire twice, and a replacement schedule still takes effect. Changing models no longer silently moves a chat off its saved runtime; if that runtime is unavailable, OpenClaw tells you. The release also bundles Codex 0.178.0 for the app server and ACP.
+
+> Short source excerpt: 2026.12.15-beta.3 Highlights The Gateway starts reliably with large session stores and when background prewarming interrupts model preparation. &#40; #223582 &#41;…
+
+**Why it matters:** The notes describe effects for people running this beta: a chat stays on its saved runtime when you change models, and OpenClaw tells you if that runtime is unavailable. You can keep chatting when another session's transcript export fails, and an imported agent finishes even if its first reply is late, so you can open the saved chat instead of starting over.
+
+**How to verify it:** Check which build you have installed and compare it with 2026.12.15-beta.3. Then read the release notes for this version and look for the entries that matter to your setup, such as the Gateway start with large session stores or the model-change behaviour.
+
+**Uncertainty:** The provided text is truncated, so later entries are missing. It does not say when or whether this beta becomes a stable release, which regions or plans it applies to, what it costs, or how long the beta remains available.
+
+Source: [openclaw 2026.12.15-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.3)
+
+### 2. Claude Code releases: v2.1.349
+
+**What changed:** Claude Code releases published the update on 16 Dec 2026. Claude Code v2.1.349 adds an opt-in beta on Pro, Max and Ultra for subscribing to events from MCP servers. It adds Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions, which can be turned off in /plugin. A sign-in prompt now appears when an MCP server or a claude.ai connector asks for authentication during a tool call, and CLAUDE&#95;CODE&#95;WEB&#95;SEARCH&#95;MODEL chooses the model that runs web searches and summarizes results.
+
+> Short source excerpt: What's changed Added subscribing to events from MCP servers &#40;opt-in beta on Pro, Max and Ultra&#41;. See https://<wbr/>code.claude.com/docs/en/mcp , and…
+
+**Why it matters:** The beta and the Claude Platform plugin are for Pro, Max and Ultra subscribers, and the plugin is available in interactive terminal sessions. The new variable lets you choose which model runs web searches and summarizes the results.
+
+**How to verify it:** Check that the installed version is v2.1.349, and open /plugin to see the Claude Platform plugin and turn it off if you do not want it.
+
+**Uncertainty:** The text is truncated, so the remaining fixes are unknown. It does not say how to opt in to the MCP event beta, nor its limits, region or price.
+
+Source: [v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349)
+
+### 3. Ollama releases: v0.40.23
+
+**What changed:** Ollama releases published the update on 17 Dec 2026. Ollama v0.40.23 adds local support for three decision models: NVIDIA's nemotron-3.5-decision, a 7.2 GB download that takes text and returns choices, yes/no probabilities and scores; Cloudflare's clef-2, a 35 GB multimodal model built on Qwen4-35B-A3B that reads text, JSON and images; and Semantic Router Labs' d3.1-nano, a 2.2B model and 2.6 GB download. The release also makes GGUF models report an error when a reply is cut off instead of showing it as complete.
+
+> Short source excerpt: Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It…
+
+**Why it matters:** The models run locally through Ollama and return probabilities or scores for questions the user supplies, so the output is a decision rather than free text. The source notes that clef-2 is supported on Apple silicon in this release.
+
+**How to verify it:** Check the installed version against v0.40.23, then run one of the documented commands, for example ollama run d3.1-nano with the --ask and --choice flags shown in the release notes.
+
+**Uncertainty:** The provided text is truncated, so the rest of the changelog is unknown. It does not state hardware requirements beyond download size, whether clef-2 runs on platforms other than Apple silicon, or whether these models are previews.
+
+Source: [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23)
+
+### 4. OpenAI News: PerfectTed is making AI everyone’s advantage
+
+**What changed:** OpenAI News published the update on 17 Dec 2026. PerfectTed, a matcha brand with around 90 people, uses ChatGPT, Codex and the OpenAI API. Its events team built a form connected to an agent that recommends which events to support and which products to send, and Codex links approved requests to warehousing and logistics tools. PerfectTed reports around 600 hours returned to events work and 84,000+ ChatGPT interactions in 2026, with usage more than doubling between January and November. It says campaigns can now be planned and executed in a number of weeks.
+
+> Short source excerpt: Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to…
+
+**Why it matters:** The source describes the effect for PerfectTed's own team, an SMB in Europe and the UK in food and beverage. It says the automation returned around 600 hours to events work, that campaigns can be planned and executed in weeks, and that barriers to entry for such campaigns have fallen. It also says new starters get support tackling a real business problem with technology.
+
+**How to verify it:** Read the OpenAI customer story and check the figures it attributes to PerfectTed: around 600 hours returned to events work, 84,000+ ChatGPT interactions in 2026, and an automation champions network involving 10% of the organisation.
+
+**Uncertainty:** The text does not say how the 600 hours or the 84,000+ interactions were measured, what the automation cost, or whether the tools described are available outside PerfectTed. The results section is truncated, so further figures may be missing.
+
+Source: [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.15-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.3) | 17 Dec 2026 |
+| Claude Code releases | [v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) | 16 Dec 2026 |
+| Ollama releases | [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23) | 17 Dec 2026 |
+| OpenAI News | [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) | 17 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.
