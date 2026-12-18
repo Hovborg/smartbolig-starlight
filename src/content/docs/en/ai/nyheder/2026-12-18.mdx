@@ -1,0 +1,113 @@
+---
+title: "AI News, 18 December 2026: openclaw 2026.12.15"
+description: "Today's AI brief leads with openclaw 2026.12.15 and draws on 4 official sources."
+date: 2026-12-18
+lastUpdated: 2026-12-18
+heroImage:
+  src: "/images/ai-news/2026-12-18.jpg"
+  alt: "Editorial illustration about openclaw 2026.12.15"
+  caption: "Editorial illustration about openclaw 2026.12.15"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.15"
+  storyFingerprint: "70574a4dd129310f86eca23d55124df8754209459418fe68cdacd8081a77d085"
+  issueFingerprint: "deb282cc93651044c1fb280c0e729efaa82383e777a629704bb3b7dfb229f66f"
+  sourceSetFingerprint: "0dac5dad7c1ba29927127cb1c9a42f8ca8a001d6e0de11519e0c4fbe292f40ed"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+    - "https://github.com/openai/codex/releases/tag/rust-v0.179.0"
+    - "https://github.com/ollama/ollama/releases/tag/v0.40.24"
+sidebar:
+  label: "18 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="deb282cc93651044c1fb280c0e729efaa82383e777a629704bb3b7dfb229f66f">By SmartBolig.net Editorial · <time datetime="2026-12-18">18 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">Ollama v0.40.24 brings local support for Ai2's molmoweb2, a family of open browser agents in 2B, 4B, 9B and 27B sizes that complete tasks on websites by reading screenshots. The same release adds Clef 2 on Windows and Linux and fixes for tool calling through the OpenAI-compatible API. Also today: OpenClaw 2026.12.15 adds Side Chat on iPhone, Claude Code v2.1.352 reviews a branch and the branches it is stacked on in one run, and Codex 0.179.0 adds a shortcut to hide both sidebars.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. OpenClaw releases: openclaw 2026.12.15
+
+**What changed:** OpenClaw releases published the update on 18 Dec 2026. OpenClaw 2026.12.15 adds Side Chat on iPhone for asking about a saved conversation without interrupting the agent's work. A local model can be downloaded from Settings → Models with llmman or Ollama on the Gateway host. When a reply fails, the Control UI explains what happened and offers recovery actions in the chat. Editing a one-time watcher while it runs no longer makes it fire twice.
+
+> Short source excerpt: 2026.12.15 Highlights On iPhone, open Side Chat to ask about a saved conversation without interrupting the agent’s work. &#40; #220405…
+
+**Why it matters:** The notes describe workflow changes for OpenClaw users: on iPhone, Side Chat lets you ask about a saved conversation without interrupting the agent's work, and a failed reply in the Control UI now explains what happened and offers recovery actions in the chat.
+
+**How to verify it:** Check that the installed version is 2026.12.15, then open Settings → Models on the Gateway host to see whether llmman or Ollama is offered for downloading a local model.
+
+**Uncertainty:** The text is truncated, so the full list of changes is unknown. It does not state which plans or regions receive these features, or whether the iPhone additions require a specific app version.
+
+Source: [openclaw 2026.12.15](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15)
+
+### 2. Claude Code releases: v2.1.352
+
+**What changed:** Claude Code releases published the update on 17 Dec 2026. Claude Code v2.1.352 adds /code-review --stack, which reviews a branch and the branches it is stacked on in one run with findings grouped by branch; with --comment each finding goes to its own branch's pull request. Settings files can now hold deny and ask rules on one parameter of an MCP tool, and a pluginRedirects managed setting lets organizations move users to a vetted copy in a marketplace they manage. The release also lists fixes.
+
+> Short source excerpt: What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings…
+
+**Why it matters:** The source presents these as entries in the Claude Code release notes for v2.1.352 and does not state a cost, access or workflow consequence for private users.
+
+**How to verify it:** Check that the installed version is v2.1.352, then run /code-review --stack on a branch that is stacked on another and see whether findings are grouped by branch.
+
+**Uncertainty:** The text is truncated, so the full list of changes and fixes is unknown. It does not say when v2.1.352 rolls out, which plans include fast mode, or what the localhost port setting allows beyond specific ports.
+
+Source: [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352)
+
+### 3. OpenAI Codex releases: 0.179.0
+
+**What changed:** OpenAI Codex releases published the update on 17 Dec 2026. Codex 0.179.0 adds Ctrl+X then o to hide both sidebars and focus on the conversation without losing the draft, Vim-style motions for copying transcript text, and Enter to open links in select mode. Files can be opened and revealed in the desktop file manager from the TUI sidebar on macOS and Linux, and MCP server names autocomplete in /mcp login. Bug fixes require separate approval when retrying a sandboxed command without sandbox restrictions and preserve read-only sandbox restrictions through symlinks.
+
+> Short source excerpt: New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. &#40;…
+
+**Why it matters:** The source states that the sidebar shortcut keeps your draft while you focus on the conversation, that retrying a sandboxed command without sandbox restrictions requires separate approval, and that the bundled ripgrep binary makes file searches work on Alpine Linux.
+
+**How to verify it:** Check that the installed version is 0.179.0, then press Ctrl+X followed by o in the TUI to see whether both sidebars hide while your draft is kept.
+
+**Uncertainty:** The provided text is truncated, so it does not state the rollout plan, which platforms get each feature, or whether any of the changes are limited to specific plans or accounts.
+
+Source: [0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0)
+
+### 4. Ollama releases: v0.40.24
+
+**What changed:** Ollama releases published the update on 18 Dec 2026. Ollama v0.40.24 adds local support for Ai2's molmoweb2, a family of open browser agents in 2B, 4B, 9B and 27B sizes that complete tasks on websites by reading screenshots. The release notes give the command ollama pull molmoweb2:9b. The same release says Clef 2 now runs on Windows and Linux, ollama launch pi sets up Pi through the Ollama plugin, and it lists fixes for tool calling through the OpenAI-compatible API, Qwen malformed tool calls, a Qwen4 crash on Apple silicon and macOS memory tracking.
+
+> Short source excerpt: MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B,…
+
+**Why it matters:** MolmoWeb2 is for users who want a browser agent running locally in Ollama; it completes tasks on websites by reading screenshots and runs through Ai2's Chrome extension, with setup steps on the model page. The release also covers Clef 2 on Windows and Linux and more reliable tool calling through the OpenAI-compatible API.
+
+**How to verify it:** Check the installed Ollama version against v0.40.24, then read the release notes and the molmoweb2 model page, which the source says holds the setup steps for the Chrome extension.
+
+**Uncertainty:** The text does not say which platforms MolmoWeb2 runs on beyond the Chrome extension, what hardware the 27B size needs, or whether the listed fixes apply to all operating systems.
+
+Source: [v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.15](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15) | 18 Dec 2026 |
+| Claude Code releases | [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) | 17 Dec 2026 |
+| OpenAI Codex releases | [0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) | 17 Dec 2026 |
+| Ollama releases | [v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24) | 18 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.
