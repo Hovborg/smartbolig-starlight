@@ -1,0 +1,113 @@
+---
+title: "AI News, 19 December 2026: Claude Code v2.1.353"
+description: "Today's AI brief leads with Claude Code v2.1.353 and draws on 4 official sources."
+date: 2026-12-19
+lastUpdated: 2026-12-19
+heroImage:
+  src: "/images/ai-news/2026-12-19.jpg"
+  alt: "Editorial illustration about Claude Code v2.1.353"
+  caption: "Editorial illustration about Claude Code v2.1.353"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "Claude Code v2.1.353"
+  storyFingerprint: "7496c846078afca7ed58bb42b69fabb9f89cbb4eed6c951728e9019fc1f2b53e"
+  issueFingerprint: "7629e432d273927507111ed35d36ca37eddd1e8fea91ab0e89d1449158ec490a"
+  sourceSetFingerprint: "a0633190bf53d278e9e64ce26427969a0709782a9fb08ab28163d50071afb55c"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+    - "https://openai.com/index/introducing-gpt-live-1-2"
+    - "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed"
+    - "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0"
+sidebar:
+  label: "19 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="7629e432d273927507111ed35d36ca37eddd1e8fea91ab0e89d1449158ec490a">By SmartBolig.net Editorial · <time datetime="2026-12-19">19 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">Today's brief leads with OpenAI's GPT-Live-1.2, which adds full-duplex video and becomes the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT. It also covers Claude Code v2.1.353 making Skills from MCP servers generally available and fixing a macOS sandbox regression, plus Google's EmbeddingGemma for Biomedicine and Ollama's MolmoWeb2 browser-action update.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. Claude Code releases: v2.1.353
+
+**What changed:** Claude Code releases published the update on 18 Dec 2026. Claude Code v2.1.353 makes Skills from MCP servers generally available. It adds earlier&#95;results to claude -p --output-format json, ctrl+x d to deny a blocked site or command, and an &#123; asApp: true &#125; option to $.mcp.call for MCP tools marked app-only. Fullscreen gets image thumbnails in Ghostty and kitty, except on third-party providers, and can be turned off with CLAUDE&#95;CODE&#95;IMAGE&#95;THUMBNAILS=0. claude doctor gains a Claude in Chrome section and sandbox warnings. It also fixes an invalid managed sandbox value that blocked all sites on macOS.
+
+> Short source excerpt: What's changed Skills from MCP servers are now generally available Added earlier&#95;results to claude -p --output-format json : the answers…
+
+**Why it matters:** The release fixes a regression from 2.1.352 where an invalid managed sandbox value, such as false, turned the sandbox on and blocked all sites on macOS. Users still on Claude Opus 4.1 now get retirement warnings, since it retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026, and the source points to /model for switching.
+
+**How to verify it:** Run claude doctor and check that the new Claude in Chrome section appears and names the policy key when your organization's policy disables it. The same command shows the new warnings on macOS and Linux for Windows-style sandbox paths and for a managed sandbox.enabled: false.
+
+**Uncertainty:** The provided text is truncated mid-sentence, so the rest of the fix list is unknown. It does not say how or when the release reaches users, whether the Opus 4.1 retirement warnings appear on every provider, or what the app-only MCP tools do beyond staying hidden from the model.
+
+Source: [v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353)
+
+### 2. OpenAI News: Introducing GPT-Live-1.2 with full-duplex video
+
+**What changed:** OpenAI News published the update on 18 Dec 2026. OpenAI released GPT-Live-1.2 on 18 December 2026. It adds full-duplex video, so the model can listen, speak and see at the same time. It is the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT, with live video and screen sharing on iOS and Android. Free and Go users get GPT-Live-1.2 Quip as default. Developers can use it in the OpenAI API.
+
+> Short source excerpt: GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding…
+
+**Why it matters:** OpenAI says live video suits step-by-step guidance, proactive feedback and translating written text, such as assembling furniture or reading street signage while travelling. The camera is only active when you turn on live video. The new voices and the API access are aimed at developers and at the paid ChatGPT plans named in the post.
+
+**How to verify it:** Start a voice conversation in ChatGPT and click the video icon in the top right corner, as the post describes, to see whether a live video session starts on your device. You can also check which voice model your plan uses.
+
+**Uncertainty:** The post does not say when live video reaches regions or devices beyond iOS and Android, what it costs, or how the 41 ChatGPT voices and 40 API voices are distributed. The provided text is truncated, so parts of the evaluation details are missing.
+
+Source: [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)
+
+### 3. Google AI Blog: Introducing EmbeddingGemma for Biomedicine
+
+**What changed:** Google AI Blog published the update on 17 Dec 2026. Google announced the release of EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model for health AI developers and researchers. It maps medical images, clinical text and single-cell gene expression profiles into a shared embedding space for local search, classification, clustering and agentic applications.
+
+> Short source excerpt: Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine. Introducing EmbeddingGemma for Biomedicine…
+
+**Why it matters:** For health AI developers and researchers, the source says it supports private, local search, classification, clustering and agentic applications, and on-premises RAG with MedGemma 2 so sensitive records need not leave an organization's environment.
+
+**How to verify it:** Open the EmbeddingGemma for Biomedicine model card and check the benchmark results and evaluation protocols that the source points to.
+
+**Uncertainty:** The text does not state pricing, licensing terms, regional availability, exact hardware requirements, or regulatory or clinical validation status. It also does not give the full contents of the truncated demos section.
+
+Source: [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed)
+
+### 4. Ollama releases: v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions &#40; 20604&#41;
+
+**What changed:** Ollama releases published the update on 17 Dec 2026. Ollama's v0.40.24-rc0 release note says MolmoWeb2 prompts are rendered with thinking disabled, and browser actions are preserved as assistant text so the agent can replay them verbatim. Literal markup in typed text is kept, and generic tools or thinking inherited from Qwen3.5 are not advertised.
+
+> Short source excerpt: Render MolmoWeb2 prompts with thinking disabled and preserve browser actions as assistant text so the agent can replay them verbatim.…
+
+**Why it matters:** The note concerns setups that run MolmoWeb2 through Ollama for browser actions: preserving the actions as assistant text lets the agent replay them verbatim, and thinking is disabled when the prompt is rendered. The source does not describe effects for other models.
+
+**How to verify it:** Check which Ollama version is installed and confirm it is v0.40.24-rc0, then read the release note for pull request #20604 to see the described rendering of MolmoWeb2 prompts.
+
+**Uncertainty:** The text does not say when or whether v0.40.24-rc0 becomes a stable release, which platforms it covers, or whether the rendering changes affect models other than MolmoWeb2.
+
+Source: [v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions &#40; 20604&#41;](https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| Claude Code releases | [v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) | 18 Dec 2026 |
+| OpenAI News | [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) | 18 Dec 2026 |
+| Google AI Blog | [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed) | 17 Dec 2026 |
+| Ollama releases | [v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions &#40; 20604&#41;](https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0) | 17 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.

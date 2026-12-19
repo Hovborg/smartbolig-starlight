@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 19. december 2026: Claude Code v2.1.353"
+description: "Dagens AI-overblik har Claude Code v2.1.353 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-19
+lastUpdated: 2026-12-19
+heroImage:
+  src: "/images/ai-news/2026-12-19.jpg"
+  alt: "Redaktionel illustration om Claude Code v2.1.353"
+  caption: "Redaktionel illustration om Claude Code v2.1.353"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "Claude Code v2.1.353"
+  storyFingerprint: "7496c846078afca7ed58bb42b69fabb9f89cbb4eed6c951728e9019fc1f2b53e"
+  issueFingerprint: "7629e432d273927507111ed35d36ca37eddd1e8fea91ab0e89d1449158ec490a"
+  sourceSetFingerprint: "a0633190bf53d278e9e64ce26427969a0709782a9fb08ab28163d50071afb55c"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+    - "https://openai.com/index/introducing-gpt-live-1-2"
+    - "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed"
+    - "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0"
+sidebar:
+  label: "19. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="7629e432d273927507111ed35d36ca37eddd1e8fea91ab0e89d1449158ec490a">Af SmartBolig.net Redaktionen · <time datetime="2026-12-19">19. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">Dagens brief indledes med OpenAIs GPT-Live-1.2, som tilføjer full-duplex video og bliver standardstemmemodel for Plus-, Pro-, Business- og Enterprise-brugere i ChatGPT. Den dækker også Claude Code v2.1.353, der gør Skills fra MCP-servere generelt tilgængelige og retter en macOS-sandbox-regression, samt Googles EmbeddingGemma for Biomedicine og Ollamas MolmoWeb2-opdatering til browserhandlinger.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. Claude Code releases: v2.1.353
+
+**Hvad ændrede sig:** Claude Code releases offentliggjorde opdateringen 18. dec. 2026. Claude Code v2.1.353 gør Skills fra MCP-servere generelt tilgængelige. Versionen tilføjer earlier&#95;results til claude -p --output-format json, ctrl+x d for at afvise et blokeret websted eller en kommando og en &#123; asApp: true &#125;-indstilling til $.mcp.call for MCP-værktøjer markeret som app-only. Fuldskærm får billedminiaturer i Ghostty og kitty, undtagen hos tredjepartsudbydere, og de kan slås fra med CLAUDE&#95;CODE&#95;IMAGE&#95;THUMBNAILS=0. claude doctor får et Claude in Chrome-afsnit og advarsler om sandbox. Den retter også en ugyldig managed sandbox-værdi, der blokerede alle websteder på macOS.
+
+> Kort kildeuddrag: What's changed Skills from MCP servers are now generally available Added earlier&#95;results to claude -p --output-format json : the answers…
+
+**Hvorfor det er relevant:** Versionen retter en regression fra 2.1.352, hvor en ugyldig managed sandbox-værdi, for eksempel false, slog sandboxen til og blokerede alle websteder på macOS. Brugere, der stadig kører Claude Opus 4.1, får nu advarsler om udfasning, da den udfases på Bedrock den 8. januar 2027 og blev udfaset på Vertex den 14. september 2026, og kilden henviser til /model for at skifte.
+
+**Sådan verificerer du det:** Kør claude doctor og kontrollér, at det nye Claude in Chrome-afsnit vises og angiver policy-nøglen, når din organisations politik deaktiverer det. Samme kommando viser de nye advarsler på macOS og Linux om Windows-lignende sandbox-stier og om en managed sandbox.enabled: false.
+
+**Usikkerhed:** Den medfølgende tekst er afskåret midt i en sætning, så resten af rettelseslisten er ukendt. Den siger ikke, hvordan eller hvornår versionen når brugerne, om advarslerne om Claude Opus 4.1 vises hos alle udbydere, eller hvad de app-only MCP-værktøjer gør ud over at være skjult for modellen.
+
+Kilde: [v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353)
+
+### 2. OpenAI News: Introducing GPT-Live-1.2 with full-duplex video
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 18. dec. 2026. OpenAI udgav GPT-Live-1.2 den 18. december 2026. Den tilføjer full-duplex video, så modellen kan lytte, tale og se samtidig. Den er standardstemmemodel for Plus-, Pro-, Business- og Enterprise-brugere i ChatGPT, med livevideo og skærmdeling på iOS og Android. Free- og Go-brugere får GPT-Live-1.2 Quip som standard. Udviklere kan bruge den i OpenAI API.
+
+> Kort kildeuddrag: GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding…
+
+**Hvorfor det er relevant:** OpenAI skriver, at livevideo passer til trinvis vejledning, proaktiv feedback og oversættelse af skrevet tekst, for eksempel når du samler møbler, eller når du læser vejskilte i udlandet. Kameraet er kun aktivt, når du selv slår livevideo til. De nye stemmer og adgangen via API er rettet mod udviklere og mod de betalte ChatGPT-abonnementer, som opslaget nævner.
+
+**Sådan verificerer du det:** Start en stemmesamtale i ChatGPT, og klik på videoikonet i øverste højre hjørne, som opslaget beskriver, for at se, om der starter en livevideosession på din enhed. Du kan også tjekke, hvilken stemmemodel dit abonnement bruger.
+
+**Usikkerhed:** Opslaget siger ikke, hvornår livevideo når regioner eller enheder ud over iOS og Android, hvad det koster, eller hvordan de 41 ChatGPT-stemmer og 40 API-stemmer fordeler sig. Den medfølgende tekst er afskåret, så dele af evalueringsdetaljerne mangler.
+
+Kilde: [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)
+
+### 3. Google AI Blog: Introducing EmbeddingGemma for Biomedicine
+
+**Hvad ændrede sig:** Google AI Blog offentliggjorde opdateringen 17. dec. 2026. Google har annonceret udgivelsen af EmbeddingGemma for Biomedicine, en åben, letvægts multimodal embedding-model til udviklere af sundheds-AI og forskere. Den mapper medicinske billeder, klinisk tekst og enkeltcelle-genudtryksprofiler til et fælles embedding-rum til lokal søgning, klassificering, klyngedannelse og agentiske anvendelser.
+
+> Kort kildeuddrag: Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine. Introducing EmbeddingGemma for Biomedicine…
+
+**Hvorfor det er relevant:** For udviklere af sundheds-AI og forskere siger kilden, at modellen understøtter privat, lokal søgning, klassificering, klyngedannelse og agentiske anvendelser samt on-premises RAG med MedGemma 2, så følsomme journaler ikke behøver at forlade organisationens miljø.
+
+**Sådan verificerer du det:** Åbn modelkortet for EmbeddingGemma for Biomedicine, og kontrollér de benchmarkresultater og evalueringsprotokoller, som kilden henviser til.
+
+**Usikkerhed:** Teksten angiver ikke pris, licensvilkår, regional tilgængelighed, præcise hardwarekrav eller regulatorisk eller klinisk valideringsstatus. Den giver heller ikke det fulde indhold af det afkortede afsnit med demoer.
+
+Kilde: [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed)
+
+### 4. Ollama releases: v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions &#40; 20604&#41;
+
+**Hvad ændrede sig:** Ollama releases offentliggjorde opdateringen 17. dec. 2026. Ollama skriver i release note for v0.40.24-rc0, at MolmoWeb2-prompts gengives med thinking slået fra, og at browserhandlinger bevares som assistenttekst, så agenten kan afspille dem ordret. Literal markup i indtastet tekst bevares, og generiske værktøjer eller thinking, der stammer fra Qwen3.5, annonceres ikke.
+
+> Kort kildeuddrag: Render MolmoWeb2 prompts with thinking disabled and preserve browser actions as assistant text so the agent can replay them verbatim.…
+
+**Hvorfor det er relevant:** Noten handler om opsætninger, der kører MolmoWeb2 gennem Ollama til browserhandlinger: når handlingerne bevares som assistenttekst, kan agenten afspille dem ordret, og thinking er slået fra, når prompten gengives. Kilden beskriver ikke effekter for andre modeller.
+
+**Sådan verificerer du det:** Tjek, hvilken Ollama-version der er installeret, og bekræft, at det er v0.40.24-rc0, og læs derefter release note for pull request #20604 for at se den beskrevne gengivelse af MolmoWeb2-prompts.
+
+**Usikkerhed:** Teksten siger ikke, hvornår eller om v0.40.24-rc0 bliver en stabil udgivelse, hvilke platforme den dækker, eller om ændringerne i gengivelsen påvirker andre modeller end MolmoWeb2.
+
+Kilde: [v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions &#40; 20604&#41;](https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| Claude Code releases | [v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) | 18. dec. 2026 |
+| OpenAI News | [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) | 18. dec. 2026 |
+| Google AI Blog | [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed) | 17. dec. 2026 |
+| Ollama releases | [v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions &#40; 20604&#41;](https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0) | 17. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
