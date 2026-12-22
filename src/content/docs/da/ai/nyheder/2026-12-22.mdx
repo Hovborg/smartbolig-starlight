@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 22. december 2026: openclaw 2026.11.34"
+description: "Dagens AI-overblik har openclaw 2026.11.34 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-22
+lastUpdated: 2026-12-22
+heroImage:
+  src: "/images/ai-news/2026-12-22.jpg"
+  alt: "Redaktionel illustration om openclaw 2026.11.34"
+  caption: "Redaktionel illustration om openclaw 2026.11.34"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.11.34"
+  storyFingerprint: "a52ae5e1bfadec05d0dbf75b975bbbb1ac79988dd05585e4c93702e789807f49"
+  issueFingerprint: "6dc4af9fcd82f8a94468edc535a143cbe939d04725435b64c92f6af99e77031b"
+  sourceSetFingerprint: "1eb5ff13ac78bd68e0d8dc45f14c4223887c559a5e8330839565caab1b831b92"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
+    - "https://www.home-assistant.io/blog/2026/12/21/meet-the-home-assistant-installer"
+    - "https://openai.com/index/introducing-gpt-6-2-cyber"
+sidebar:
+  label: "22. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="6dc4af9fcd82f8a94468edc535a143cbe939d04725435b64c92f6af99e77031b">Af SmartBolig.net Redaktionen · <time datetime="2026-12-22">22. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">Dagens nyhedsbrev dækker OpenAIs GPT-6.2 Cyber til sårbarhedsforskning og binær reverse engineering, tilgængelig for udvalgte kunder gennem Daybreak Red, sammen med Claude Codes tilføjelse af Opus 5.6 og Sonnet 5.6 som standardmodeller på de fleste planer og hos de fleste udbydere. Det dækker også Home Assistants nye installer til Windows, macOS og Linux samt OpenClaw 2026.11.34, en extended-stable gateway-udgivelse med sikkerhedsopdateringer og understøttelse af nye modeller.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenClaw releases: openclaw 2026.11.34
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 21. dec. 2026. OpenClaw 2026.11.34 er en gateway-only extended-stable-udgivelse, beskrevet som den nuværende pendant til LTS. Det er OpenClaw fra slutningen af november 2026 plus kritiske sikkerhedsopdateringer, rettelser til driftssikkerhed og ydeevne samt understøttelse af nye modeller. Kilden nævner sikrere nulstillinger, der beskytter workspace-filer og agentdatabaser, selv når stier overlapper de filer, der ryddes, Google AI Ultra-login til understøttede Gemini-modeller og Gemini-websearch uden en separat API-nøgle, hvor piloten understøtter det, samt GPT-6.3 Astra via eksisterende OpenAI- og Codex-ruter.
+
+> Kort kildeuddrag: This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from the end…
+
+**Hvorfor det er relevant:** For brugere af denne gateway-only-udgivelse siger kilden, at nulstilling af konfigurationen eller rydning af legitimationsoplysninger og sessioner nu beskytter workspace-filer og agentdatabaser, selv når deres stier overlapper de filer, der ryddes. For brugere i Google AI Ultra-piloten virker Gemini-websearch uden en separat API-nøgle, hvor piloten understøtter det; en konfigureret søgenøgle har stadig forrang, og planchat skifter ikke til betalt API-nøgle-inferens.
+
+**Sådan verificerer du det:** Kontroller, at den installerede OpenClaw-version er 2026.11.34; kilden beskriver den som en gateway-only extended-stable-udgivelse og siger, at den nyeste version på det tidspunkt var 2026.12.17.
+
+**Usikkerhed:** Teksten er afkortet, så den fulde liste over ændringer er ukendt. Den siger ikke, hvilke regioner eller planer Google AI Ultra-piloten dækker, hvad den koster, eller hvor bredt udgivelsen rulles ud.
+
+Kilde: [openclaw 2026.11.34](https://github.com/openclaw/openclaw/releases/tag/v2026.11.34)
+
+### 2. Claude Code releases: v2.1.354
+
+**Hvad ændrede sig:** Claude Code releases offentliggjorde opdateringen 21. dec. 2026. Claude Code v2.1.354 tilføjer Claude Opus 5.6 &#40;claude-opus-5-6&#41; og Claude Sonnet 5.6 &#40;claude-sonnet-5-6&#41;. Kilden skriver, at de nu er standardmodellerne for Opus og Sonnet på de fleste planer og hos de fleste udbydere, med 1M kontekst, til $4/$20 pr. Mtok for Opus og $2/$10 pr. Mtok for Sonnet. Gemte valg af Opus 5.5 og Sonnet 5.5 flyttes til 5.6, på Enterprise når en administrator tillader det. Effort starter på medium.
+
+> Kort kildeuddrag: What's changed Added Claude Opus 5.6 &#40; claude-opus-5-6 &#41;, now the default Opus model on most plans and providers —…
+
+**Hvorfor det er relevant:** Kilden skriver, at standard-Opus nu kræver dataopbevaring, medmindre din organisation er bekræftet til nul dataopbevaring med den; for at blive på Opus 5.5 skal du sætte ANTHROPIC&#95;DEFAULT&#95;OPUS&#95;MODEL. På Enterprise-planer er Opus 5.6 og Sonnet 5.6 slået fra i starten, og en administrator kan slå dem til, og standarden bliver på Opus 5.5 indtil videre.
+
+**Sådan verificerer du det:** Kilden nævner /model claude-opus-5-5 for at gå tilbage til Opus 5.5 og /effort eller /autocompact for at sætte effort igen, fordi et niveau eller auto-compact-vindue, du gemte for Opus 5.5 eller Sonnet 5.5, ikke følger med. Tjek, hvilken model og hvilket effort-niveau din session bruger.
+
+**Usikkerhed:** Teksten er afkortet. Den siger ikke, hvornår Opus 5.6 og Sonnet 5.6 kommer til Amazon Bedrocks Mantle-endpoint, og afsnittet om Claude apps-gatewayen er klippet af. Den siger heller ikke, hvor længe Enterprise-standarden bliver på Opus 5.5.
+
+Kilde: [v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)
+
+### 3. Home Assistant Blog: Meet the Home Assistant Installer
+
+**Hvad ændrede sig:** Home Assistant Blog offentliggjorde opdateringen 21. dec. 2026. Home Assistant har udgivet Home Assistant Installer, en gratis open source-app til Windows, macOS og Linux. Den installerer Home Assistant på en Raspberry Pi, mini-PC, Proxmox-server eller en virtuel maskine på en Mac og guider brugeren frem til første login. Den vælger den rigtige download, skriver Home Assistant OS med Home Assistant inkluderet og overvåger netværket, indtil den nye installation er online.
+
+> Kort kildeuddrag: TL;DR: Today we’re releasing the Home Assistant Installer: a free, open source app for Windows, macOS, and Linux that installs…
+
+**Hvorfor det er relevant:** Kilden siger, at det første skridt var det sværeste for nye brugere, som ikke er udviklere eller systemadministratorer: de skulle bruge den rigtige download, et separat værktøj til at skrive image og en tur gennem routeren for at finde enhedens IP-adresse. Installer fjerner de trin, og ifølge kilden betyder det, at når flere kommer i gang, bliver flere hjem private, lokale og ejet af dem, der bor i dem.
+
+**Sådan verificerer du det:** Åbn Installer på din egen computer, og kontrollér, at den viser en Home Assistant, der allerede kører på dit netværk, og at den tilbyder de mål, kilden nævner: Raspberry Pi og andre boards, mini-PC'er, Proxmox og en virtuel maskine på en Mac.
+
+**Usikkerhed:** Den medfølgende tekst er afskåret i Proxmox-afsnittet og i afsnittene om, hvad der kommer næste gang, så den siger ikke, hvilke Proxmox-indstillinger der udfyldes, hvilke boards ud over Raspberry Pi og ODROID der understøttes, eller hvilke systemkrav appen har.
+
+Kilde: [Meet the Home Assistant Installer](https://www.home-assistant.io/blog/2026/12/21/meet-the-home-assistant-installer)
+
+### 4. OpenAI News: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 21. dec. 2026. OpenAI introducerer GPT‑6.2 Cyber, sin nyeste cybersikkerhedsmodel til sårbarhedsforskning og binær reverse engineering, med tidlig adgang gennem Daybreak Red. Modellen er tilgængelig for udvalgte kunder, blandt andet via Amazon Bedrock, og alle Daybreak Red-kunder får GPT‑6.3 Astra med færre afvisninger. Daybreak Blue inviterer flere enkeltpersoner og virksomheder til at teste GPT‑6 Astra og GPT‑6.1 Sol med færre afvisninger.
+
+> Kort kildeuddrag: Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.…
+
+**Hvorfor det er relevant:** OpenAI siger, at målet er at hjælpe forsvarere med at finde og fjerne eksploitkæder med stor effekt, som sofistikerede angribere kan bruge i den virkelige verden. Modellen kan identificere sårbarheder i kompileret software og firmware, patche binære filer direkte og teste sine rettelser på fysiske enheder eller i emulatorer, den selv har bygget.
+
+**Sådan verificerer du det:** Læs GPT‑6.2 Cyber-systemkortet, som kilden henviser til, for de fulde resultater af kapabilitets- og alignment-evalueringerne, og undersøg, om din organisation er beskrevet som Daybreak Red- eller Daybreak Blue-kunde.
+
+**Usikkerhed:** Teksten siger ikke, hvornår adgangen udvides ud over de nuværende grupper, hvad modellerne koster, hvilke regioner der er dækket, eller hvilke brugsgrænser der gælder for godkendte brugere. Den angiver heller ikke, hvilke kunder der er i den udvalgte Daybreak Red-gruppe.
+
+Kilde: [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.11.34](https://github.com/openclaw/openclaw/releases/tag/v2026.11.34) | 21. dec. 2026 |
+| Claude Code releases | [v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) | 21. dec. 2026 |
+| Home Assistant Blog | [Meet the Home Assistant Installer](https://www.home-assistant.io/blog/2026/12/21/meet-the-home-assistant-installer) | 21. dec. 2026 |
+| OpenAI News | [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) | 21. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.

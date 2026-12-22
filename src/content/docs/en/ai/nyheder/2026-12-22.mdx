@@ -1,0 +1,113 @@
+---
+title: "AI News, 22 December 2026: openclaw 2026.11.34"
+description: "Today's AI brief leads with openclaw 2026.11.34 and draws on 4 official sources."
+date: 2026-12-22
+lastUpdated: 2026-12-22
+heroImage:
+  src: "/images/ai-news/2026-12-22.jpg"
+  alt: "Editorial illustration about openclaw 2026.11.34"
+  caption: "Editorial illustration about openclaw 2026.11.34"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.11.34"
+  storyFingerprint: "a52ae5e1bfadec05d0dbf75b975bbbb1ac79988dd05585e4c93702e789807f49"
+  issueFingerprint: "6dc4af9fcd82f8a94468edc535a143cbe939d04725435b64c92f6af99e77031b"
+  sourceSetFingerprint: "1eb5ff13ac78bd68e0d8dc45f14c4223887c559a5e8330839565caab1b831b92"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34"
+    - "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
+    - "https://www.home-assistant.io/blog/2026/12/21/meet-the-home-assistant-installer"
+    - "https://openai.com/index/introducing-gpt-6-2-cyber"
+sidebar:
+  label: "22 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="6dc4af9fcd82f8a94468edc535a143cbe939d04725435b64c92f6af99e77031b">By SmartBolig.net Editorial · <time datetime="2026-12-22">22 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">Today's brief covers OpenAI's GPT-6.2 Cyber for vulnerability research and binary reverse engineering, available to select customers through Daybreak Red, alongside Claude Code's addition of Opus 5.6 and Sonnet 5.6 as default models on most plans and providers. It also covers Home Assistant's new installer for Windows, macOS and Linux, and OpenClaw 2026.11.34, an extended-stable gateway release with security updates and new model support.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. OpenClaw releases: openclaw 2026.11.34
+
+**What changed:** OpenClaw releases published the update on 21 Dec 2026. OpenClaw 2026.11.34 is a gateway-only extended-stable release, described as the current equivalent to LTS. It is OpenClaw from the end of November 2026 plus critical security updates, reliability and performance fixes, and new model support. The source lists safer resets that protect workspace files and agent databases even when paths overlap the files being cleared, Google AI Ultra sign-in for supported Gemini models and Gemini web search without a separate API key where the pilot supports it, and GPT-6.3 Astra through existing OpenAI and Codex routes.
+
+> Short source excerpt: This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from the end…
+
+**Why it matters:** For users of this gateway-only release, the source says resetting configuration or clearing credentials and sessions now protects workspace files and agent databases even when their paths overlap the files being cleared. For Google AI Ultra pilot users, Gemini web search works without a separate API key where the pilot supports it; a configured search key still takes precedence, and plan chat does not switch to paid API-key inference.
+
+**How to verify it:** Check that the installed OpenClaw version is 2026.11.34; the source describes it as a gateway-only extended-stable release and says the latest version at that time was 2026.12.17.
+
+**Uncertainty:** The text is truncated, so the full list of changes is unknown. It does not say which regions or plans the Google AI Ultra pilot covers, what it costs, or how widely the release is rolled out.
+
+Source: [openclaw 2026.11.34](https://github.com/openclaw/openclaw/releases/tag/v2026.11.34)
+
+### 2. Claude Code releases: v2.1.354
+
+**What changed:** Claude Code releases published the update on 21 Dec 2026. Claude Code v2.1.354 adds Claude Opus 5.6 &#40;claude-opus-5-6&#41; and Claude Sonnet 5.6 &#40;claude-sonnet-5-6&#41;. The source says they are now the default Opus and Sonnet models on most plans and providers, with 1M context, at $4/$20 per Mtok for Opus and $2/$10 per Mtok for Sonnet. Saved Opus 5.5 and Sonnet 5.5 picks move to 5.6, on Enterprise once an admin allows it. Effort starts at medium.
+
+> Short source excerpt: What's changed Added Claude Opus 5.6 &#40; claude-opus-5-6 &#41;, now the default Opus model on most plans and providers —…
+
+**Why it matters:** The source states the default Opus now requires data retention unless your organization is confirmed for zero data retention with it; to stay on Opus 5.5, set ANTHROPIC&#95;DEFAULT&#95;OPUS&#95;MODEL. On Enterprise plans, Opus 5.6 and Sonnet 5.6 are off at first and an admin can turn them on, and the default stays on Opus 5.5 for now.
+
+**How to verify it:** The source names /model claude-opus-5-5 for going back to Opus 5.5, and /effort or /autocompact for setting effort again, because a level or auto-compact window saved for Opus 5.5 or Sonnet 5.5 does not carry over. Check which model and effort level your session uses.
+
+**Uncertainty:** The text is truncated. It does not say when Opus 5.6 and Sonnet 5.6 arrive on Amazon Bedrock's Mantle endpoint, and the entry about the Claude apps gateway is cut off. It also does not say how long the Enterprise default stays on Opus 5.5.
+
+Source: [v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)
+
+### 3. Home Assistant Blog: Meet the Home Assistant Installer
+
+**What changed:** Home Assistant Blog published the update on 21 Dec 2026. Home Assistant released the Home Assistant Installer, a free, open source app for Windows, macOS and Linux. It installs Home Assistant on a Raspberry Pi, mini PC, Proxmox server or a virtual machine on a Mac, and guides the user to first login. It picks the right download, writes Home Assistant OS with Home Assistant included, and watches the network until the new installation comes online.
+
+> Short source excerpt: TL;DR: Today we’re releasing the Home Assistant Installer: a free, open source app for Windows, macOS, and Linux that installs…
+
+**Why it matters:** The source says the first step was the hardest for newcomers who are not developers or sysadmins: they needed the right download, a separate flashing tool and a router search for the device's IP address. The Installer removes those steps, and the source says more people getting started means more homes become private, local and owned by the people living in them.
+
+**How to verify it:** Open the Installer on your own computer and check that it shows any Home Assistant already running on your network, and that it offers the targets the source names: Raspberry Pi and other boards, mini PCs, Proxmox and a virtual machine on a Mac.
+
+**Uncertainty:** The provided text is truncated in the Proxmox section and in the sections on what comes next, so it does not say which Proxmox settings are completed, which boards beyond Raspberry Pi and ODROID are supported, or what system requirements the app has.
+
+Source: [Meet the Home Assistant Installer](https://www.home-assistant.io/blog/2026/12/21/meet-the-home-assistant-installer)
+
+### 4. OpenAI News: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+
+**What changed:** OpenAI News published the update on 21 Dec 2026. OpenAI introduces GPT‑6.2 Cyber, its newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red. It is available to select customers, including through Amazon Bedrock, and all Daybreak Red customers get GPT‑6.3 Astra with fewer refusals. Daybreak Blue is inviting a larger set of individuals and companies to test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals.
+
+> Short source excerpt: Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.…
+
+**Why it matters:** OpenAI says the goal is to help defenders find and eliminate high-impact exploit chains that sophisticated attackers could use in the wild. The model can identify vulnerabilities in compiled software and firmware, patch binaries directly and test its fixes on physical devices or in emulators it built itself.
+
+**How to verify it:** Read the GPT‑6.2 Cyber system card that the source names for full capability and alignment evaluation results, and check whether your organization is described as a Daybreak Red or Daybreak Blue customer.
+
+**Uncertainty:** The text does not say when access will expand beyond the current groups, what the models cost, which regions are covered, or what usage limits apply to approved users. It also does not list which customers are in the select Daybreak Red group.
+
+Source: [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.11.34](https://github.com/openclaw/openclaw/releases/tag/v2026.11.34) | 21 Dec 2026 |
+| Claude Code releases | [v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) | 21 Dec 2026 |
+| Home Assistant Blog | [Meet the Home Assistant Installer](https://www.home-assistant.io/blog/2026/12/21/meet-the-home-assistant-installer) | 21 Dec 2026 |
+| OpenAI News | [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) | 21 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.
