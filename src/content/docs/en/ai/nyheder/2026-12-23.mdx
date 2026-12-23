@@ -1,0 +1,113 @@
+---
+title: "AI News, 23 December 2026: OpenAI Codex 0.180.0"
+description: "Today's AI brief leads with OpenAI Codex 0.180.0 and draws on 4 official sources."
+date: 2026-12-23
+lastUpdated: 2026-12-23
+heroImage:
+  src: "/images/ai-news/2026-12-23.jpg"
+  alt: "Editorial illustration about OpenAI Codex 0.180.0"
+  caption: "Editorial illustration about OpenAI Codex 0.180.0"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "OpenAI Codex 0.180.0"
+  storyFingerprint: "7a3fe63b11b531d43e6cc8862f40b57fe3a2221480b311de0d6ac0ac05f233b6"
+  issueFingerprint: "da19ceebc86838af9e05ec20d51c8d1e060023f3e1626adde3dd95b4a9422614"
+  sourceSetFingerprint: "cc8982880f2f7da9eaf225fbb5cc22c524480e1da587359dd8e1e2319a18e6a3"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+    - "https://openai.com/index/chatgpt-financial-services-updates"
+    - "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+    - "https://mistral.ai/news/mistral-discovery"
+sidebar:
+  label: "23 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="da19ceebc86838af9e05ec20d51c8d1e060023f3e1626adde3dd95b4a9422614">By SmartBolig.net Editorial · <time datetime="2026-12-23">23 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">Today's brief leads with OpenAI's update to ChatGPT for Financial Services, now using GPT-6.3 Astra with Company Screeners, LSEG consensus estimates and Grata Intelligence data. It also covers Google DeepMind's early assessment of a security oversight agent for AI agents, Mistral AI's new Mistral Discovery research team, and Codex 0.180.0's new command-line controls and support for long-running MCP tasks.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. OpenAI Codex releases: 0.180.0
+
+**What changed:** OpenAI Codex releases published the update on 23 Dec 2026. Codex 0.180.0 adds --effort to codex exec and codex review, and local runs also support --verbosity and --reasoning-summary. Service tier, approval reviewer, web search and memory reads can be controlled directly from local codex exec commands. Eligible workspace-write sessions now default to automatic approval review, while explicit reviewer choices and managed policies are respected. Codex can follow long-running MCP tasks to completion and display live progress in the TUI and codex exec.
+
+> Short source excerpt: New Features Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and…
+
+**Why it matters:** The source states that automatic context compaction now accounts for incoming prompt text before a turn starts, which reduces context overflows. Reopening a disconnected Cloud thread avoids resending confirmed messages and preserves interrupted input for review, and /export no longer silently omits messages when conversation history was only partially loaded.
+
+**How to verify it:** Check the installed version against 0.180.0, and read the release notes for the flags --effort, --verbosity and --reasoning-summary in codex exec and codex review.
+
+**Uncertainty:** The text does not say which plans, regions or account types are eligible for the automatic approval review default, what limits apply to long-running MCP tasks, or how the truncated Linux sandbox permission fix behaves.
+
+Source: [0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0)
+
+### 2. OpenAI News: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+
+**What changed:** OpenAI News published the update on 22 Dec 2026. OpenAI has updated ChatGPT for Financial Services with GPT-6.3 Astra, adding Company Screeners, a new financial search index built on the same infrastructure that powers ChatGPT's web search, consensus estimates from LSEG and private company data from Grata Intelligence. Email with ChatGPT can compare original and revised term sheets side by side. OpenAI says it is also updating its Excel, Word and PowerPoint add-ins. On 56 internal investment banking tasks, GPT-6.3 Astra scored 50.9% on average against 46.8% for Claude Fable 5.2.
+
+> Short source excerpt: Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and…
+
+**Why it matters:** OpenAI says the update helps financial professionals evaluate more opportunities in greater depth, letting investors build shortlists of companies that match their investment criteria and bankers identify terms worth discussing with their clients. It reports GPT-6.3 Astra at approximately 70% lower cost per task than Claude Fable 5.2 on its internal evaluation.
+
+**How to verify it:** A reader with access to ChatGPT for Financial Services can look for Company Screeners, the LSEG consensus estimates and the Grata Intelligence private company data in the product, and check whether the Excel, Word and PowerPoint add-ins have been updated.
+
+**Uncertainty:** The text is truncated at the add-in update, so what changes in Excel, Word and PowerPoint is not stated. It also does not say when the update becomes available, in which regions, or what it costs.
+
+Source: [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
+
+### 3. Google DeepMind Blog: Bringing real-time security oversight to AI agents
+
+**What changed:** Google DeepMind Blog published the update on 22 Dec 2026. Google DeepMind published an early assessment of its built-in security oversight agent and a white paper on defending agents against prompt injection. The agent inspects an autonomous agent's real actions across multi-step workflows before it acts: routine work passes silently, detected threats are designed to be blocked automatically, and high-stakes moves such as sending data to an unfamiliar site are designed to pause for approval or stop.
+
+> Short source excerpt: An early assessment of Google DeepMind’s built-in security oversight agent. December 21, 2026 Responsibility &amp; Safety Bringing real-time security oversight…
+
+**Why it matters:** The source says the initial rollout for individuals covers Google Antigravity's Auto mode, starting with running commands and accessing web links, and code execution in the Gemini app. For those users it describes routine work passing silently, detected threats designed to be blocked automatically, and high-stakes moves designed to pause for approval or stop.
+
+**How to verify it:** If you use Google Antigravity, check whether it is running in Auto mode, and in the Gemini app check whether code execution is in use, since the source names those as the surfaces in the initial rollout. The source also points to a technical white paper with the architecture and benchmark results.
+
+**Uncertainty:** The text does not say when the rollout will reach more people, which regions or other products it covers, or what it costs. It also does not say how the reported results apply to the individual rollout, and the page text is truncated.
+
+Source: [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents)
+
+### 4. Mistral AI News: Mistral Discovery: Frontier AI in the hands of scientists
+
+**What changed:** Mistral AI News published the update on 22 Dec 2026. Mistral AI has announced Mistral Discovery, a new research team and partnership inside the company dedicated to scientific discovery. It combines domain scientists, AI researchers and engineers, numbers a dozen scientists, and has already been operating for a few months doing fundamental research in physics.
+
+> Short source excerpt: Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry…
+
+**Why it matters:** Mistral says the goal is frontier reasoning that is open, fast and cheap enough to run on academic hardware, even a single laptop, and that it releases methodologies, datasets and thinking traces so scientists can reproduce and extend its methods.
+
+**How to verify it:** The source says Mistral releases the methodologies, datasets and thinking traces behind its results; readers can look for those releases, for example the full report on how Mistral Large 4 was trained, and check the stated benchmark results for Mistral 5 Flash and Nano.
+
+**Uncertainty:** The text does not say when the models, datasets or tools will be released, what they will cost, which regions they cover, or how much the team will grow; the final part of the page is truncated.
+
+Source: [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| OpenAI Codex releases | [0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) | 23 Dec 2026 |
+| OpenAI News | [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) | 22 Dec 2026 |
+| Google DeepMind Blog | [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents) | 22 Dec 2026 |
+| Mistral AI News | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery) | 22 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.

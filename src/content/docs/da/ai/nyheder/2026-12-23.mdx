@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 23. december 2026: OpenAI Codex 0.180.0"
+description: "Dagens AI-overblik har OpenAI Codex 0.180.0 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-23
+lastUpdated: 2026-12-23
+heroImage:
+  src: "/images/ai-news/2026-12-23.jpg"
+  alt: "Redaktionel illustration om OpenAI Codex 0.180.0"
+  caption: "Redaktionel illustration om OpenAI Codex 0.180.0"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "OpenAI Codex 0.180.0"
+  storyFingerprint: "7a3fe63b11b531d43e6cc8862f40b57fe3a2221480b311de0d6ac0ac05f233b6"
+  issueFingerprint: "da19ceebc86838af9e05ec20d51c8d1e060023f3e1626adde3dd95b4a9422614"
+  sourceSetFingerprint: "cc8982880f2f7da9eaf225fbb5cc22c524480e1da587359dd8e1e2319a18e6a3"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+    - "https://openai.com/index/chatgpt-financial-services-updates"
+    - "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+    - "https://mistral.ai/news/mistral-discovery"
+sidebar:
+  label: "23. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="da19ceebc86838af9e05ec20d51c8d1e060023f3e1626adde3dd95b4a9422614">Af SmartBolig.net Redaktionen · <time datetime="2026-12-23">23. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">Dagens udgave indledes med OpenAIs opdatering af ChatGPT for Financial Services, som nu bruger GPT-6.3 Astra med Company Screeners, konsensusestimater fra LSEG og data fra Grata Intelligence. Den dækker også Google DeepMinds tidlige vurdering af en sikkerhedsovervågningsagent til AI-agenter, Mistral AIs nye forskningsteam Mistral Discovery og at Codex 0.180.0 nu har ny kommandolinjestyring og understøttelse af langvarige MCP-opgaver.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenAI Codex releases: 0.180.0
+
+**Hvad ændrede sig:** OpenAI Codex releases offentliggjorde opdateringen 23. dec. 2026. Codex 0.180.0 tilføjer --effort til codex exec og codex review, og lokale kørsler understøtter også --verbosity og --reasoning-summary. Service tier, approval reviewer, web search og memory reads kan styres direkte fra lokale codex exec-kommandoer. Egnede workspace-write-sessioner bruger nu automatisk approval review som standard, mens eksplicitte reviewer-valg og managed policies respekteres. Codex kan følge langvarige MCP-opgaver til afslutning og vise løbende fremdrift i TUI og codex exec.
+
+> Kort kildeuddrag: New Features Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and…
+
+**Hvorfor det er relevant:** Kilden angiver, at automatisk context compaction nu tager højde for indgående prompt-tekst, før en turn starter, hvilket reducerer context overflows. Genåbning af en afbrudt Cloud-tråd undgår at gensende bekræftede beskeder og bevarer afbrudt input til gennemsyn, og /export udelader ikke længere beskeder i det skjulte, når samtalehistorikken kun var delvist indlæst.
+
+**Sådan verificerer du det:** Tjek den installerede version mod 0.180.0, og læs release notes for flagene --effort, --verbosity og --reasoning-summary i codex exec og codex review.
+
+**Usikkerhed:** Teksten angiver ikke, hvilke planer, regioner eller kontotyper der er kvalificerede til standarden med automatisk approval review, hvilke grænser der gælder for langvarige MCP-opgaver, eller hvordan det afkortede fix til Linux-sandbox-tilladelser opfører sig.
+
+Kilde: [0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0)
+
+### 2. OpenAI News: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 22. dec. 2026. OpenAI har opdateret ChatGPT for Financial Services med GPT-6.3 Astra og tilføjet Company Screeners, et nyt finansielt søgeindeks bygget på den samme infrastruktur, som driver ChatGPTs websøgning, konsensusestimater fra LSEG og private virksomhedsdata fra Grata Intelligence. Email with ChatGPT kan sammenligne oprindelige og reviderede term sheets side om side. OpenAI oplyser, at selskabet også opdaterer sine Excel-, Word- og PowerPoint-add-ins. På 56 interne investmentbankopgaver scorede GPT-6.3 Astra 50.9% i gennemsnit mod 46.8% for Claude Fable 5.2.
+
+> Kort kildeuddrag: Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and…
+
+**Hvorfor det er relevant:** OpenAI oplyser, at opdateringen hjælper finansielle fagfolk med at vurdere flere muligheder i større dybde, så investorer kan lave lister over selskaber, der matcher deres investeringskriterier, og investmentbankfolk kan finde vilkår, der er værd at drøfte med deres kunder. Selskabet angiver, at GPT-6.3 Astra har cirka 70% lavere omkostning pr. opgave end Claude Fable 5.2 i deres interne evaluering.
+
+**Sådan verificerer du det:** En læser med adgang til ChatGPT for Financial Services kan se efter Company Screeners, LSEG-konsensusestimaterne og de private virksomhedsdata fra Grata Intelligence i produktet og tjekke, om Excel-, Word- og PowerPoint-add-ins er blevet opdateret.
+
+**Usikkerhed:** Teksten er afskåret ved opdateringen af add-ins, så det fremgår ikke, hvad der ændres i Excel, Word og PowerPoint. Det fremgår heller ikke, hvornår opdateringen bliver tilgængelig, i hvilke regioner eller hvad den koster.
+
+Kilde: [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
+
+### 3. Google DeepMind Blog: Bringing real-time security oversight to AI agents
+
+**Hvad ændrede sig:** Google DeepMind Blog offentliggjorde opdateringen 22. dec. 2026. Google DeepMind har offentliggjort en tidlig vurdering af sin indbyggede sikkerhedsovervågningsagent og et white paper om forsvar mod prompt injection. Agenten inspicerer en autonom agents faktiske handlinger i flertrinsarbejdsgange, før den handler: rutinearbejde passerer lydløst, opdagede trusler er designet til at blive blokeret automatisk, og handlinger med høj risiko, som at sende data til et ukendt websted, er designet til at pause for godkendelse eller stoppe.
+
+> Kort kildeuddrag: An early assessment of Google DeepMind’s built-in security oversight agent. December 21, 2026 Responsibility &amp; Safety Bringing real-time security oversight…
+
+**Hvorfor det er relevant:** Kilden siger, at den første udrulning til privatpersoner dækker Auto-tilstand i Google Antigravity, startende med handlinger som at køre kommandoer og åbne web links, samt kodekørsel i Gemini-appen. For de brugere beskriver den, at rutinearbejde passerer lydløst, at opdagede trusler er designet til at blive blokeret automatisk, og at handlinger med høj risiko er designet til at pause for godkendelse eller stoppe.
+
+**Sådan verificerer du det:** Hvis du bruger Google Antigravity, kan du tjekke, om den kører i Auto-tilstand, og i Gemini-appen kan du tjekke, om kodekørsel er i brug, da kilden nævner disse som de flader, den første udrulning omfatter. Kilden henviser også til et teknisk white paper med arkitektur og benchmarkresultater.
+
+**Usikkerhed:** Teksten siger ikke, hvornår udrulningen når flere brugere, hvilke regioner eller andre produkter den omfatter, eller hvad den koster. Den siger heller ikke, hvordan de rapporterede resultater gælder for den udrulning til privatpersoner, og sideteksten er afkortet.
+
+Kilde: [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents)
+
+### 4. Mistral AI News: Mistral Discovery: Frontier AI in the hands of scientists
+
+**Hvad ændrede sig:** Mistral AI News offentliggjorde opdateringen 22. dec. 2026. Mistral AI har annonceret Mistral Discovery, et nyt forskningsteam og partnerskab internt i virksomheden, der er dedikeret til videnskabelig opdagelse. Det samler domæneforskere, AI-forskere og ingeniører, tæller et dusin forskere og har allerede været i gang i nogle måneder med grundforskning i fysik.
+
+> Kort kildeuddrag: Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry…
+
+**Hvorfor det er relevant:** Mistral siger, at målet er frontier-resonnering, der er åben, hurtig og billig nok til at køre på akademisk hardware, endda en enkelt laptop, og at virksomheden udgiver metoder, datasæt og thinking traces, så forskere kan reproducere og udvide metoderne.
+
+**Sådan verificerer du det:** Kilden siger, at Mistral udgiver metoderne, datasættene og thinking traces bag resultaterne; læseren kan lede efter disse udgivelser, for eksempel den fulde rapport om, hvordan Mistral Large 4 blev trænet, og tjekke de angivne benchmark-resultater for Mistral 5 Flash og Nano.
+
+**Usikkerhed:** Teksten siger ikke, hvornår modellerne, datasættene eller værktøjerne udgives, hvad de kommer til at koste, hvilke regioner de dækker, eller hvor meget teamet vokser; den sidste del af siden er afskåret.
+
+Kilde: [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenAI Codex releases | [0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) | 23. dec. 2026 |
+| OpenAI News | [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) | 22. dec. 2026 |
+| Google DeepMind Blog | [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents) | 22. dec. 2026 |
+| Mistral AI News | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery) | 22. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
