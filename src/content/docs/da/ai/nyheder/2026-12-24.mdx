@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 24. december 2026: Ollama v0.40.26"
+description: "Dagens AI-overblik har Ollama v0.40.26 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-24
+lastUpdated: 2026-12-24
+heroImage:
+  src: "/images/ai-news/2026-12-24.jpg"
+  alt: "Redaktionel illustration om Ollama v0.40.26"
+  caption: "Redaktionel illustration om Ollama v0.40.26"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "Ollama v0.40.26"
+  storyFingerprint: "7d5c5575a0df332a05280008b4b62e7538a003f73babfcf06e977912eb0bfbea"
+  issueFingerprint: "d83dcea8edbe5d4d76867ff412928c97b5f8c7e2408d348e3919916bc6a7f15d"
+  sourceSetFingerprint: "9bef50e4c0dcb6e8d4d64fa4b48333208a92622171828c468f2a43c8e7ecbc3d"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1"
+    - "https://openai.com/index/gpt-ada-physics"
+    - "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026"
+    - "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf"
+sidebar:
+  label: "24. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="d83dcea8edbe5d4d76867ff412928c97b5f8c7e2408d348e3919916bc6a7f15d">Af SmartBolig.net Redaktionen · <time datetime="2026-12-24">24. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">OpenAI skriver, at to preprints beskriver fysikere, der bruger GPT-Ada, den første model tilgængelig gennem OpenAI Voyager-programmet, til at gøre fremskridt med problemer, som fysikere har arbejdet på i årtier, herunder den hidtil enkleste model for stabil, accelererende udvidelse i M-teori og et principbevis på et rumligt gitter. Dagens brief dækker også Ollama v0.40.26s native agent-runtime og gemning og indlæsning af chats som JSON, Googles samling af 70 tips og prompts fra 2026 samt fire rettelser i en nightly-build af Gemini CLI.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. Ollama releases: v0.40.26
+
+**Hvad ændrede sig:** Ollama releases offentliggjorde opdateringen 24. dec. 2026. Ollama v0.40.26 tilføjer en native agent-runtime til Ollama og lader ollama run -x gemme og indlæse chats som JSON. Den bufferer også streamet tekst og reasoning fra Responses API pr. item, accepterer tomme argumenter i tool calls, omskriver Muse Glimmer tool calling og retter startstien for macOS-installationsappen.
+
+> Kort kildeuddrag: What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @<wbr/>jmorganca in #20734 openai: buffer streamed…
+
+**Hvorfor det er relevant:** Ændringsloggen grupperer arbejdet under mlxrunner, openai, parsers, cmd, agent, integration og ci og nævner @<wbr/>BeauDevCode som ny bidragyder i #16640. Den beskriver ikke nogen effekt af ændringerne.
+
+**Sådan verificerer du det:** Sammenlign den installerede version med v0.40.26, start derefter ollama run -x, og tjek, om chats kan gemmes og indlæses som JSON, som changelog-punktet for #20819 beskriver.
+
+**Usikkerhed:** Teksten er afskåret efter changelog-linket, så den siger ikke, hvilke platforme den native agent-runtime understøtter, hvor JSON-chatfilerne gemmes, eller hvilke grænser der gælder for agent-runtimeen.
+
+Kilde: [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1)
+
+### 2. OpenAI News: GPT-Ada helps physicists make progress on decades-old problems
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 21. dec. 2026. OpenAI skriver, at to preprints beskriver fysikere, der bruger GPT-Ada, den første model tilgængelig gennem OpenAI Voyager-programmet, til at gøre fremskridt med problemer, som fysikere har arbejdet på i årtier. Det ene preprint præsenterer den hidtil enkleste model for stabil, accelererende udvidelse i M-teori. Det andet opstiller teorien på et rumligt gitter med kontinuerlig tid og præsenterer et principbevis for, at omhyggeligt udformede interaktioner kan forhindre uønskede partnere i at opstå.
+
+> Kort kildeuddrag: In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard…
+
+**Hvorfor det er relevant:** Kilden fremstiller arbejdet som fremskridt for fysikere: det ene preprint giver en mere præcis måde at studere accelereret udvidelse inden for en teori om kvantegravitation, og det andet bringer fysikere tættere på at simulere i realtid, hvordan alle partikler i Standardmodellen interagerer.
+
+**Sådan verificerer du det:** Læs preprintet af De Luca, Silverstein og Torroba, og kontroller de stabilitetstjek, det beskriver for ekstradimensionerne.
+
+**Usikkerhed:** Teksten er afkortet og siger ikke, om preprintene er fagfællebedømte, hvor stor en del af arbejdet GPT-Ada udførte, eller hvilken tilgængelighed Voyager-programmet har ud over kildens beskrivelse.
+
+Kilde: [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics)
+
+### 3. Google AI Blog: 70 of our most helpful tips and prompts of 2026
+
+**Hvad ændrede sig:** Google AI Blog offentliggjorde opdateringen 21. dec. 2026. Google har offentliggjort en samling på 70 tips og prompts fra 2026 til Gemini, AI Mode i Search, Google Photos og andre værktøjer. Blandt de ændringer, den beskriver: realtidsoversættelse af tale i Google Meet på tværs af enhver kombination af 63 sprog, Fill with Gemini og =AI-funktionen i Google Sheets, der håndterer op til 3.000 celler pr. anmodning med kildehenvisninger på celleniveau, native Markdown-forhåndsvisning og -redigering i Google Docs og Drive samt Skills i Chrome på desktop, der kan køre en gemt prompt igen.
+
+> Kort kildeuddrag: Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in…
+
+**Hvorfor det er relevant:** Kilden beskriver disse ting som måder at få mere ud af værktøjerne: kildehenvisninger på celleniveau i Sheets lader dig tjekke fakta hurtigt, Markdown-understøttelse fjerner filkonverteringer, og Skills i Chrome undgår at skrive den samme prompt igen på hver side. Den siger også, at Meet-oversættelse lader enhver deltager slå oversat lyd og undertekster til uden at afbryde alle andre.
+
+**Sådan verificerer du det:** I Google Vids kan du tjekke, om din konto viser den højere månedlige grænse på 25 AI-videoer i stedet for 4, som kilden siger gælder til 31. januar 2027 for alle med en Google-konto.
+
+**Usikkerhed:** Sideteksten er afskåret efter tip 14, så de resterende tips er ukendte. Kilden siger ikke, hvilke abonnementer eller regioner der får hver funktion, om Vids-grænsen vender tilbage til 4 efter 31. januar 2027, eller hvad funktionerne koster.
+
+Kilde: [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026)
+
+### 4. Gemini CLI releases: Release v0.76.0-nightly.20261218.gd2cc59adf
+
+**Hvad ændrede sig:** Gemini CLI releases offentliggjorde opdateringen 18. dec. 2026. Nightly-builden v0.76.0-nightly.20261218.gd2cc59adf oplister fire rettelser: fail fast ved MCP-discovery-fejl og separat discovery-timeout &#40;#30835&#41;, håndhævelse af byte-grænse for værktøjsoutput på JSON-escapet UTF-8-længde &#40;#30893&#41;, respekt for settings.json-overstyringer for Browser Agent &#40;#30894&#41; og håndtering af registry-porte ved udledning af sandbox-containernavne &#40;#30909&#41;.
+
+> Kort kildeuddrag: What's Changed fix&#40;core&#41;: fail fast on MCP discovery error and separate discovery timeout by @<wbr/>urielefrenvirtusa in #30835 fix&#40;core&#41;: enforce tool…
+
+**Hvorfor det er relevant:** Ændringsloggen er rettet mod personer, der kører nightly-builds af Gemini CLI. Den nævner fire rettelser, men angiver ingen konsekvens for brugerne, så kilden beskriver ingen praktisk effekt af dem.
+
+**Sådan verificerer du det:** Tjek, hvilken Gemini CLI-version du har installeret, og sammenlign den med v0.76.0-nightly.20261218.gd2cc59adf, og læs derefter ændringslog-indlægget for hver af de fire pull requests.
+
+**Usikkerhed:** Teksten siger ikke, hvornår eller om rettelserne når en stabil udgivelse, hvilke platforme eller regioner de dækker, eller hvad rettelserne ændrer ud over deres titler.
+
+Kilde: [Release v0.76.0-nightly.20261218.gd2cc59adf](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| Ollama releases | [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1) | 24. dec. 2026 |
+| OpenAI News | [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) | 21. dec. 2026 |
+| Google AI Blog | [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026) | 21. dec. 2026 |
+| Gemini CLI releases | [Release v0.76.0-nightly.20261218.gd2cc59adf](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf) | 18. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
