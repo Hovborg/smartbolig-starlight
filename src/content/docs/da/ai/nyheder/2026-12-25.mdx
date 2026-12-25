@@ -1,0 +1,113 @@
+---
+title: "AI-nyheder, 25. december 2026: openclaw 2026.12.21-beta.3"
+description: "Dagens AI-overblik har openclaw 2026.12.21-beta.3 som hovedhistorie og bygger på 4 officielle kilder."
+date: 2026-12-25
+lastUpdated: 2026-12-25
+heroImage:
+  src: "/images/ai-news/2026-12-25.jpg"
+  alt: "Redaktionel illustration om openclaw 2026.12.21-beta.3"
+  caption: "Redaktionel illustration om openclaw 2026.12.21-beta.3"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.21-beta.3"
+  storyFingerprint: "245e86ee32b6f9fb61ace9523b072d2ee2dc48e7ac8615160ca93164e2fb46d8"
+  issueFingerprint: "e0b32a0f07866327f56ff4e96b960df2017005df25bdaed13ee5f4c22ee00fdc"
+  sourceSetFingerprint: "bbffd28769c42facd4e772808edc285f77a897ffc3c3bf20ea8d53df68f8fe07"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3"
+    - "https://github.com/ollama/ollama/releases/tag/v0.40.26"
+    - "https://openai.com/index/human-oversight-of-ai-research"
+    - "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+sidebar:
+  label: "25. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="e0b32a0f07866327f56ff4e96b960df2017005df25bdaed13ee5f4c22ee00fdc">Af SmartBolig.net Redaktionen · <time datetime="2026-12-25">25. december 2026</time> · 4 udvalgte kilder</p>
+
+<p class="ai-news-lede">Anthropic har lanceret Claude Opus 5.6 og Claude Sonnet 5.6, hvor Sonnet 5.6 nu er standard på Free-planen på claude.ai, og begge har samme pris som deres forgængere. OpenAI har offentliggjort en undersøgelse af, hvordan selskabets forskere fører tilsyn med designbeslutninger truffet af Codex-agenter, og fandt, at 20 procent af forskningspersonalets samtaler på tværs af 150.000 interne kontekstvinduer indeholdt mindst én agentdrevet designbeslutning. OpenClaw 2026.12.21-beta.3 og Ollama v0.40.26 bringer ændringer i shell-godkendelser, værktøjskald og streaming.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenClaw releases: openclaw 2026.12.21-beta.3
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 24. dec. 2026. OpenClaw 2026.12.21-beta.3 holder shell-godkendelser bundet til det program og script, der kører, og dækker nu også selvstændige tildelinger og aritmetiske løkker. Skrivebeskyttede anmodninger forbliver skrivebeskyttede gennem Gateway-genstarter, og afbrudte ture kan genoptages efter en genstart, selv om adgangskontroller stadig er ved at starte. Chat beholder kladder, du skriver offline, og hvis Telegram afviser et foto eller en fil, leverer OpenClaw stadig resten af svaret. Buildet indeholder Codex CLI og ACP version 0.180.0.
+
+> Kort kildeuddrag: 2026.12.21-beta.3 Highlights Shell approvals stay tied to the program and script that run, and now also cover standalone assignments and…
+
+**Hvorfor det er relevant:** Kilden oplyser, at arbejde, der kører under dine tilladelser, stopper, hvis du mister adgang, og at skrivebeskyttede anmodninger forbliver skrivebeskyttede gennem Gateway-genstarter. Den siger også, at chat beholder kladder, du skriver offline eller mens din konto opretter forbindelse, og at et afvist Telegram-foto eller -fil ikke stopper resten af svaret.
+
+**Sådan verificerer du det:** Tjek, at den installerede build er 2026.12.21-beta.3, bekræft at de medfølgende Codex CLI og ACP rapporterer version 0.180.0, og se efter valget af plan og region, når du tilføjer en Qwen-nøgle.
+
+**Usikkerhed:** Teksten er afkortet og siger ikke, hvornår betaen når en generel udgivelse, hvilke platforme eller regioner der får hver ændring, eller om valget af plan og region til Qwen gælder for alle konti. Den siger heller ikke, hvordan eksisterende installationer påvirkes.
+
+Kilde: [openclaw 2026.12.21-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3)
+
+### 2. Ollama releases: v0.40.26
+
+**Hvad ændrede sig:** Ollama releases offentliggjorde opdateringen 25. dec. 2026. Ollama v0.40.26 ændrer værktøjskald med Muse Glimmer 1.0 og 1.5, som noterne beskriver som mere pålidelige. På MLX-runneren er svarene i Claude Code hurtigere, fordi prompt-cachen bevares, når en klient redigerer et svar, før det sendes tilbage. Lange svar streamer hurtigere gennem den OpenAI-kompatible Responses API. /v1/chat/completions returnerer ikke længere en fejl, når et tidligere værktøjskald har tomme argumenter. macOS-installationsscriptet fejler ikke længere med at starte Ollama på nogle systemer, og dokumentationen til godkendelse af cloud-modeller er tydeligere.
+
+> Kort kildeuddrag: What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 &#40; #20728 , #20855 &#41; Faster responses in…
+
+**Hvorfor det er relevant:** Noterne fremstiller det som ændringer i pålidelighed og hastighed: værktøjskald med Muse Glimmer 1.0 og 1.5 er mere pålidelige, lange svar streamer hurtigere gennem den OpenAI-kompatible Responses API, og /v1/chat/completions returnerer ikke længere en fejl, når et tidligere værktøjskald har tomme argumenter. Kilden nævner ingen målgruppe for disse ændringer.
+
+**Sådan verificerer du det:** Tjek hvilken Ollama-version der er installeret, og sammenlign den med v0.40.26, og læs derefter udgivelsesnoterne for de pull requests, kilden nævner, for eksempel #20855 for ændringen af prompt-cachen og #20595 for fejlen med tomme argumenter.
+
+**Usikkerhed:** Teksten siger ikke, hvilke Ollama-versioner eller platforme der får disse ændringer ud over noten om macOS-installationsscriptet, om rettelserne udrulles gradvist, eller hvad dokumentationen til godkendelse af cloud-modeller nu siger.
+
+Kilde: [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26)
+
+### 3. OpenAI News: Staying in the loop: Measuring human oversight of agent-mediated AI research
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 18. dec. 2026. OpenAI har offentliggjort en undersøgelse af, hvordan selskabets forskere fører tilsyn med de designbeslutninger, Codex-agenter træffer. Uden bulk-arbejdsgange steg antallet af designbeslutninger fra Codex 16× fra april til november, mod en stigning i trafikken på 8×. På tværs af 150.000 interne kontekstvinduer fra 1. april til 30. november indeholdt 20 procent af forskningspersonalets samtaler mindst én agentdrevet designbeslutning.
+
+> Kort kildeuddrag: OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can…
+
+**Hvorfor det er relevant:** Kilden beskriver dette for OpenAIs egne forskere og medarbejdere, der træffer beslutninger med konsekvenser. Forskerne kan have svært ved at forstå, hvad deres agenter gjorde: for de beslutninger, de selv vurderede som vigtigst, identificerede de korrekt agentens handling 51 procent af gangene mod en tilfældig baseline på 33 procent. Medarbejdere, der træffer beslutninger med konsekvenser, sagde, at agenter lod dem indsamle relevant information, mens de beholdt ansvaret.
+
+**Sådan verificerer du det:** Læs den offentliggjorte undersøgelse, og se, hvordan den definerer de fem beslutningsniveauer fra individuel vurdering på L1 til forskningsretning på L5, og hvilke beslutninger multiple-choice-testen spurgte forskerne om.
+
+**Usikkerhed:** Teksten er afkortet, så resten af tallene for, hvornår forskerne gjorde indsigelse, mangler. Kilden siger ikke, hvordan klassificeringen blev valideret, om resultaterne rækker ud over OpenAIs interne forskning, eller hvilke ændringer OpenAI eventuelt planlægger i sine værktøjer.
+
+Kilde: [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)
+
+### 4. Anthropic News: Introducing Claude Opus 5.6 and Claude Sonnet 5.6
+
+**Hvad ændrede sig:** Anthropic News offentliggjorde opdateringen 21. dec. 2026. Anthropic har lanceret Claude Opus 5.6 og Claude Sonnet 5.6, som de beskriver som mere intelligente modeller til kodning, analyse og design. Opus 5.6 koster det samme som Opus 5.5; Sonnet 5.6 har samme pris per token som Sonnet 5.5 og er nu standardmodellen på Free-planen på claude.ai. Begge leveres med sikkerhedsforanstaltninger, der sender visse forespørgsler inden for biologi, cybersikkerhed, kryptografi og en snæver del af AI-forskning videre til en tidligere model.
+
+> Kort kildeuddrag: We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards…
+
+**Hvorfor det er relevant:** At Sonnet 5.6 nu er standard på Free-planen giver ifølge Anthropic alle Claude-konti adgang til nær-frontier-intelligens, og begge modeller beholder deres forgængeres priser. Anthropic siger, at sikkerhedsforanstaltningerne er konservative, og at de kan forhindre nogle brugere i at udføre værdifuldt arbejde.
+
+**Sådan verificerer du det:** Tjek, hvilken model din claude.ai-konto viser som standard, da kilden siger, at Sonnet 5.6 nu er standard på Free-planen, og læs systemkortet for Opus 5.6 og Sonnet 5.6 for sikkerhedstestene.
+
+**Usikkerhed:** Teksten er afkortet og henviser til et afsnit om tilgængelighed, som ikke er med, så det fremgår ikke, hvornår Claude Duet og Claude 3D Builds rulles ud, hvilke betalte planer der får de op til 2x højere grænser, eller hvilke lande der er omfattet.
+
+Kilde: [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.21-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3) | 24. dec. 2026 |
+| Ollama releases | [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) | 25. dec. 2026 |
+| OpenAI News | [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) | 18. dec. 2026 |
+| Anthropic News | [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | 21. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.

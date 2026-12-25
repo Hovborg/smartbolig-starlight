@@ -1,0 +1,113 @@
+---
+title: "AI News, 25 December 2026: openclaw 2026.12.21-beta.3"
+description: "Today's AI brief leads with openclaw 2026.12.21-beta.3 and draws on 4 official sources."
+date: 2026-12-25
+lastUpdated: 2026-12-25
+heroImage:
+  src: "/images/ai-news/2026-12-25.jpg"
+  alt: "Editorial illustration about openclaw 2026.12.21-beta.3"
+  caption: "Editorial illustration about openclaw 2026.12.21-beta.3"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.21-beta.3"
+  storyFingerprint: "245e86ee32b6f9fb61ace9523b072d2ee2dc48e7ac8615160ca93164e2fb46d8"
+  issueFingerprint: "e0b32a0f07866327f56ff4e96b960df2017005df25bdaed13ee5f4c22ee00fdc"
+  sourceSetFingerprint: "bbffd28769c42facd4e772808edc285f77a897ffc3c3bf20ea8d53df68f8fe07"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3"
+    - "https://github.com/ollama/ollama/releases/tag/v0.40.26"
+    - "https://openai.com/index/human-oversight-of-ai-research"
+    - "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+sidebar:
+  label: "25 December 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="e0b32a0f07866327f56ff4e96b960df2017005df25bdaed13ee5f4c22ee00fdc">By SmartBolig.net Editorial · <time datetime="2026-12-25">25 December 2026</time> · 4 selected sources</p>
+
+<p class="ai-news-lede">Anthropic has launched Claude Opus 5.6 and Claude Sonnet 5.6, with Sonnet 5.6 now the default on the Free plan on claude.ai and both priced the same as their predecessors. OpenAI published an investigation of how its researchers oversee design decisions made by Codex agents, finding that 20 percent of research staff conversations across 150,000 internal context windows contained at least one agent-driven design decision. OpenClaw 2026.12.21-beta.3 and Ollama v0.40.26 bring changes to shell approvals, tool calling and streaming.</p>
+
+<Aside type="note" title="Editorial method">
+Candidates are checked against recent URL, topic, and source-set duplicates. The original sources remain authoritative.
+</Aside>
+
+## Today's Stories
+
+### 1. OpenClaw releases: openclaw 2026.12.21-beta.3
+
+**What changed:** OpenClaw releases published the update on 24 Dec 2026. OpenClaw 2026.12.21-beta.3 keeps shell approvals tied to the program and script that run and now also covers standalone assignments and arithmetic loops. Read-only requests stay read-only across Gateway restarts, and interrupted turns can resume after a restart even if access checks are still starting. Chat keeps drafts typed offline, and if Telegram rejects one photo or file, OpenClaw still delivers the rest of the reply. The build bundles Codex CLI and ACP version 0.180.0.
+
+> Short source excerpt: 2026.12.21-beta.3 Highlights Shell approvals stay tied to the program and script that run, and now also cover standalone assignments and…
+
+**Why it matters:** The source states that work running under your permissions stops if you lose access, and that read-only requests stay read-only across Gateway restarts. It also says chat keeps drafts you type offline or while your account connects, and that a rejected Telegram photo or file does not stop the rest of the reply.
+
+**How to verify it:** Check that the installed build is 2026.12.21-beta.3, confirm that the bundled Codex CLI and ACP report version 0.180.0, and look for the plan and region choice when adding a Qwen key.
+
+**Uncertainty:** The text is truncated and does not say when the beta reaches general release, which platforms or regions get each change, or whether the Qwen plan and region choice applies to all accounts. It also does not say how existing installations are affected.
+
+Source: [openclaw 2026.12.21-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3)
+
+### 2. Ollama releases: v0.40.26
+
+**What changed:** Ollama releases published the update on 25 Dec 2026. Ollama v0.40.26 changes tool calling with Muse Glimmer 1.0 and 1.5, which the notes describe as more reliable. On the MLX runner, Claude Code responses are faster because the prompt cache is kept when a client edits a reply before sending it back. Long responses stream faster through the OpenAI-compatible Responses API. /v1/chat/completions no longer returns an error when an earlier tool call has empty arguments. The macOS install script no longer fails to launch Ollama on some systems, and cloud model authentication docs are clearer.
+
+> Short source excerpt: What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 &#40; #20728 , #20855 &#41; Faster responses in…
+
+**Why it matters:** The notes present these as reliability and speed changes: tool calling with Muse Glimmer 1.0 and 1.5 is more reliable, long responses stream faster through the OpenAI-compatible Responses API, and /v1/chat/completions no longer returns an error when an earlier tool call has empty arguments. The source names no audience for these changes.
+
+**How to verify it:** Check which Ollama version is installed and compare it with v0.40.26, then read the release notes for the pull requests the source lists, for example #20855 for the prompt cache change and #20595 for the empty-arguments error.
+
+**Uncertainty:** The text does not say which Ollama versions or platforms receive these changes beyond the macOS install script note, whether the fixes are rolled out gradually, or what the cloud model authentication docs now say.
+
+Source: [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26)
+
+### 3. OpenAI News: Staying in the loop: Measuring human oversight of agent-mediated AI research
+
+**What changed:** OpenAI News published the update on 18 Dec 2026. OpenAI published an investigation of how its researchers oversee the design decisions Codex agents make. Excluding bulk workflows, the number of research design decisions Codex made rose 16× from April to November, against an 8× increase in traffic. Across 150,000 internal context windows from April 1 to November 30, 20 percent of research staff conversations contained at least one agent-driven design decision.
+
+> Short source excerpt: OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can…
+
+**Why it matters:** The source frames this for OpenAI's own researchers and staff who make consequential decisions. Researchers can struggle to understand what their agents did: for the decisions they rated most important, they correctly identified the agent's action 51 percent of the time, against a 33 percent random baseline. Employees making consequential decisions said agents let them gather relevant information while retaining accountability.
+
+**How to verify it:** Read the published investigation and check how it defines the five decision levels, from individual judgment at L1 to research direction at L5, and which decisions the multiple-choice quiz asked researchers about.
+
+**Uncertainty:** The text is truncated, so the rest of the objection-timing figures are missing. The source does not say how the classifier was validated, whether the findings extend beyond OpenAI's internal research, or what changes, if any, OpenAI plans for its tooling.
+
+Source: [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)
+
+### 4. Anthropic News: Introducing Claude Opus 5.6 and Claude Sonnet 5.6
+
+**What changed:** Anthropic News published the update on 21 Dec 2026. Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6, which it describes as more intelligent models for coding, analysis and design. Opus 5.6 costs the same as Opus 5.5; Sonnet 5.6 is priced the same per token as Sonnet 5.5 and is now the default model on the Free plan on claude.ai. Both ship with safeguards that redirect some requests in biology, cybersecurity, cryptography and a narrow slice of AI research to an earlier model.
+
+> Short source excerpt: We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards…
+
+**Why it matters:** Sonnet 5.6 becoming the default on the Free plan brings what Anthropic calls near-frontier intelligence to all Claude accounts, and both models keep their predecessors' prices. Anthropic says the safeguards are conservative and might prevent some users from doing valuable work.
+
+**How to verify it:** Check which model your claude.ai account shows as the default, since the source says Sonnet 5.6 is now the default on the Free plan, and read the Opus 5.6 and Sonnet 5.6 System Card for the safety tests.
+
+**Uncertainty:** The text is truncated and refers to an Availability section that is not included, so rollout timing for Claude Duet and Claude 3D Builds, which paid plans get the 2x limits, and regional availability are not stated.
+
+Source: [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+## Why It Matters
+
+- The focus is changes that can affect AI products, models, browser experiences, agents, API usage, privacy, pricing, or security.
+- A new feature is useful in the home only after access, logging, and rollback have been tested.
+- The article separates documented information from editorial judgment and open questions.
+
+## Sources and Further Reading
+
+| Publisher | Source | Date |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.21-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3) | 24 Dec 2026 |
+| Ollama releases | [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) | 25 Dec 2026 |
+| OpenAI News | [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) | 18 Dec 2026 |
+| Anthropic News | [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | 21 Dec 2026 |
+
+## Editorial Note
+
+SmartBolig.net used automated research, deduplication, and drafting for this issue. Editorial rules require a primary source, verifiable links, and explicit uncertainty.
