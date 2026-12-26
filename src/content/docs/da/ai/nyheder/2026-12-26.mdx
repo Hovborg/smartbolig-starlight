@@ -1,0 +1,97 @@
+---
+title: "AI-nyheder, 26. december 2026: openclaw 2026.12.24-beta.1"
+description: "Dagens AI-overblik har openclaw 2026.12.24-beta.1 som hovedhistorie og bygger på 3 officielle kilder."
+date: 2026-12-26
+lastUpdated: 2026-12-26
+heroImage:
+  src: "/images/ai-news/2026-12-26.jpg"
+  alt: "Redaktionel illustration om openclaw 2026.12.24-beta.1"
+  caption: "Redaktionel illustration om openclaw 2026.12.24-beta.1"
+news:
+  editorialVersion: 3
+  copySource: llm
+  imageHeadline: "openclaw 2026.12.24-beta.1"
+  storyFingerprint: "01867daf63887c365036202b3eab89b2bfbd57a5996cad71db84e23558f2c87a"
+  issueFingerprint: "d59b5ca589758ca8b73ab6348126e1fa6bec4d3f1611e9b5205370727421d686"
+  sourceSetFingerprint: "0a5ba8c082ec5121d164e9470546bb7ad779492536e812cf5870c3bc62656e73"
+  signal: high
+  semanticReview: passed
+  sources:
+    - "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1"
+    - "https://openai.com/index/next-generation-game-development"
+    - "https://www.anthropic.com/research/aligning-claude"
+sidebar:
+  label: "26. december 2026"
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+<p class="ai-news-byline" data-issue-fingerprint="d59b5ca589758ca8b73ab6348126e1fa6bec4d3f1611e9b5205370727421d686">Af SmartBolig.net Redaktionen · <time datetime="2026-12-26">26. december 2026</time> · 3 udvalgte kilder</p>
+
+<p class="ai-news-lede">Anthropic har offentliggjort to tekniske rapporter om, hvordan virksomheden aligner Claude, med en beskrivelse af alignment-træning i tre stadier og evalueringer, der tester for at lyve, snyde i svære opgaver og hensynsløse handlinger som at slette filer. OpenAI brugte GPT-Ada, den første model i Voyager-programmet, til at bygge to spil på to uger. OpenClaw 2026.12.24-beta.1 tilføjer rollback, der bevarer chats og gendanner HEARTBEAT.md efter en mislykket opgradering.</p>
+
+<Aside type="note" title="Redaktionel metode">
+Kandidater er kontrolleret for nylige URL-, emne- og kildesætdubletter. Originalkilderne er stadig den autoritative reference.
+</Aside>
+
+## Dagens historier
+
+### 1. OpenClaw releases: openclaw 2026.12.24-beta.1
+
+**Hvad ændrede sig:** OpenClaw releases offentliggjorde opdateringen 25. dec. 2026. OpenClaw 2026.12.24-beta.1 tilføjer rollback, der bevarer chats og gendanner HEARTBEAT.md efter en mislykket opgradering. Chat leverer nu det fulde svar efter en delvis afsendelse, medtager filer, som agenten reviderede efter afsendelsen, og rapporterer ikke længere et manglende svar, når et værktøj allerede har leveret det. Anmodninger om et plugin eller skill viser nu et installationskort til gennemsyn i stedet for at installere det på dine vegne.
+
+> Kort kildeuddrag: 2026.12.24-beta.1 Highlights If an upgrade fails, rolling back now preserves your chats and restores HEARTBEAT.md . &#40; #230670 &#41; &#40;…
+
+**Hvorfor det er relevant:** For brugere, der opgraderer, kan en mislykket opgradering nu rulles tilbage uden at miste chats, og HEARTBEAT.md gendannes. Personer, der beder om et plugin eller skill, kan gennemgå et installationskort, før noget installeres på deres vegne.
+
+**Sådan verificerer du det:** Bed agenten om et plugin eller skill, og kontrollér, at der vises et installationskort til gennemsyn, i stedet for at agenten installerer det på dine vegne.
+
+**Usikkerhed:** Den medfølgende tekst er afkortet, så den viser ikke senere ændringer eller detaljer om udrulning, region, pris eller stabilitet for denne beta-udgivelse.
+
+Kilde: [openclaw 2026.12.24-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1)
+
+### 2. OpenAI News: The next generation of game development
+
+**Hvad ændrede sig:** OpenAI News offentliggjorde opdateringen 21. dec. 2026. OpenAI brugte GPT-Ada, den første model i Voyager-programmet, til at bygge to spil på to uger: et spilbart CRITTERZ-spil sammen med filmskaberne hos Native Foreign og Amersia og et originalt Unreal Engine-spil bygget af et lille OpenAI-hold.
+
+> Kort kildeuddrag: OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size…
+
+**Hvorfor det er relevant:** Kilden beskriver dette for spiludviklere og animationsstudier: hurtigere prototyping giver studierne større kreativ frihed til at udforske idéer parallelt, og det kan gøre det praktisk at udvikle et spil sideløbende med en film.
+
+**Sådan verificerer du det:** Du kan hente CRITTERZ-research preview til Mac eller Windows og kontrollere, at filen er cirka 1,8 GB; kilden nævner, at ydeevnen kan variere, og at spillet ikke nødvendigvis kører på alle enheder.
+
+**Usikkerhed:** Teksten siger ikke, hvordan virksomheder eller forskningsorganisationer kommer med i Voyager-programmet, hvad det koster, eller hvornår GPT-Ada bliver mere bredt tilgængelig; den medfølgende sidetekst er også afkortet.
+
+Kilde: [The next generation of game development](https://openai.com/index/next-generation-game-development)
+
+### 3. Anthropic News: Sharing our current approach to aligning Claude
+
+**Hvad ændrede sig:** Anthropic News offentliggjorde opdateringen 21. dec. 2026. Anthropic har offentliggjort to tekniske rapporter om, hvordan virksomheden aligner Claude. Den første beskriver alignment-træning pr. december 2026 i tre stadier: prætræning, superviseret finjustering og forstærkningslæring, med indgreb i alle tre. Den anden beskriver alignment-evalueringer, herunder tests for at lyve, snyde i svære opgaver og hensynsløse handlinger som at slette filer. Rapporten nævner også, at metoden inoculation prompting for nylig er skaleret ned, efter at man fandt, at den havde ringe effekt i den nuværende træningsproces.
+
+> Kort kildeuddrag: Sharing our current approach to aligning Claude Published Dec 21, 2026 Team Alignment Topics Alignment Training Safety evaluations Transparency Reward…
+
+**Hvorfor det er relevant:** Kilden angiver, at rapporterne skal bidrage til den offentlige videnskabelige debat om alignment, risikovurdering og branchens sikkerhedsstandarder. Kilden siger ikke, hvilke konsekvenser det har for private brugere af AI-værktøjer; rapporterne beskriver Anthropics interne trænings- og evalueringsarbejde.
+
+**Sådan verificerer du det:** Læs de to tekniske rapporter: den første beskriver de tre træningsstadier og indgrebene, den anden evalueringsmetoderne. Kilden oplyser, at der fortsat vil blive lagt tekniske opdateringer på Anthropics Alignment Blog.
+
+**Usikkerhed:** Teksten siger ikke, hvordan rapporterne kan tilgås, hvilke modeller der blev evalueret, eller hvor langt nedskaleringen af inoculation prompting rækker. Den angiver ingen dato for de næste opdateringer.
+
+Kilde: [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)
+
+## Hvorfor det betyder noget
+
+- Fokus er ændringer, der kan påvirke AI-produkter, modeller, browseroplevelser, agents, API-brug, privacy, priser eller sikkerhed.
+- En ny funktion er først nyttig i hjemmet, når adgang, logning og rollback er afprøvet.
+- Artiklen adskiller dokumenterede oplysninger fra redaktionel vurdering og åbne spørgsmål.
+
+## Kilder og videre læsning
+
+| Udgiver | Kilde | Dato |
+| --- | --- | --- |
+| OpenClaw releases | [openclaw 2026.12.24-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1) | 25. dec. 2026 |
+| OpenAI News | [The next generation of game development](https://openai.com/index/next-generation-game-development) | 21. dec. 2026 |
+| Anthropic News | [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude) | 21. dec. 2026 |
+
+## Redaktionsnote
+
+SmartBolig.net brugte automatiseret research, deduplikering og udkast til denne udgave. Redaktionelle regler kræver primær kilde, verificerbare links og tydelige usikkerheder.
